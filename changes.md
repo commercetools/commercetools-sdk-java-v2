@@ -70,3 +70,11 @@
 - added property `attributedTo` to type `ModifiedBy`
 </details>
 
+**Checkout changes**
+
+<details>
+<summary>Added Type(s)</summary>
+
+- added type `CartInvalidStateError`
+</details>
+

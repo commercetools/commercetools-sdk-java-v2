@@ -1,4 +1,113 @@
 
+# 20.5.0 (2026-12-04)
+
+## What's Changed
+* Add beam-me-up-team to CODEOWNERS by @emuzych in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1173
+* Update changelog by @ct-sdks[bot] in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1172
+* Update generated SDKs by @ct-sdks[bot] in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1168
+* Updating pom dependencies, because warnings field was added to Category by @ShipilA in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1179
+* Update generated SDKs by @ct-sdks[bot] in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1177
+
+## New Contributors
+* @emuzych made their first contribution in https://github.com/commercetools/commercetools-sdk-java-v2/pull/1173
+
+**Api changes**
+
+<details>
+<summary>Added Type(s)</summary>
+
+- added type `AgentMissingCurrencyError`
+- added type `AgentShoppingListUnresolvedError`
+- added type `GraphQLAgentMissingCurrencyError`
+- added type `GraphQLAgentShoppingListUnresolvedError`
+</details>
+
+
+<details>
+<summary>Required Property(s)</summary>
+
+- changed property `prompt` of type `AgentResponsesRequest` to be optional
+</details>
+
+
+<details>
+<summary>Removed Property(s)</summary>
+
+- :warning: removed property `oldbusinessUnit` from type `OrderBusinessUnitSetMessage`
+- :warning: removed property `oldbusinessUnit` from type `OrderBusinessUnitSetMessagePayload`
+</details>
+
+
+<details>
+<summary>Added Property(s)</summary>
+
+- added property `shoppingList` to type `AgentResponsesPayload`
+- added property `shoppingList` to type `AgentResponsesRequest`
+- added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessage`
+- added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessagePayload`
+</details>
+
+
+<details>
+<summary>Changed Property(s)</summary>
+
+- :warning: changed property `count` of type `ReviewRatingStatistics` from type `integer` to `number`
+</details>
+
+
+<details>
+<summary>Added Resource(s)</summary>
+
+- added resource `/{projectKey}/extensions/validate`
+</details>
+
+
+<details>
+<summary>Added Method(s)</summary>
+
+- added method `apiRoot.withProjectKey().extensions().validate().post()`
+</details>
+
+**History changes**
+
+<details>
+<summary>Added Type(s)</summary>
+
+- added type `Attribution`
+- added type `AttributionSource`
+</details>
+
+
+<details>
+<summary>Added Enum(s)</summary>
+
+- added enum `Import` to type `Source`
+- added enum `Export` to type `Source`
+- added enum `IntakeAgent` to type `Source`
+- added enum `PromotionsAgent` to type `Source`
+- added enum `ManagedCommerceMCP` to type `Source`
+- added enum `ProductEnrichmentAgent` to type `Source`
+</details>
+
+
+<details>
+<summary>Added Property(s)</summary>
+
+- added property `externalUserId` to type `ModifiedBy`
+- added property `attributedTo` to type `ModifiedBy`
+</details>
+
+**Checkout changes**
+
+<details>
+<summary>Added Type(s)</summary>
+
+- added type `CartInvalidStateError`
+</details>
+
+
+**Full Changelog**: https://github.com/commercetools/commercetools-sdk-java-v2/compare/20.3.0...20.5.0
+
 # 20.4.0 (2026-11-02)
 
 ## What's Changed

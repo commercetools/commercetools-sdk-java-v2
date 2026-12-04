@@ -91,6 +91,7 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="../../../../io/vrap/rmf/base/client/StringBodyApiMethod.html" title="class in io.vrap.rmf.base.client">StringBodyApiMethod</a>&lt;<a href="ByProjectKeyPricesImportContainersByImportContainerKeyPostString.html" title="class in com.commercetools.importapi.client">ByProjectKeyPricesImportContainersByImportContainerKeyPostString</a>,<wbr><a href="../models/importrequests/ImportResponse.html" title="interface in com.commercetools.importapi.models.importrequests">ImportResponse</a>&gt;
 implements <a href="Secured_by_manage_productsTrait.html" title="interface in com.commercetools.importapi.client">Secured_by_manage_productsTrait</a>&lt;<a href="ByProjectKeyPricesImportContainersByImportContainerKeyPostString.html" title="class in com.commercetools.importapi.client">ByProjectKeyPricesImportContainersByImportContainerKeyPostString</a>&gt;</span></div>
 <div class="block"><p>Creates an Import Request for Embedded Prices.</p>
+  <p>When updating an existing Embedded Price, optional values omitted from a <a href="https://docs.commercetools.com/apis/ctp:import:type:PriceImport" rel="nofollow">PriceImport</a>, such as <code>country</code>, <code>channel</code>, <code>customerGroup</code>, <code>validFrom</code>, <code>validUntil</code>, <code>tiers</code>, <code>discounted</code>, and <code>custom</code>, are removed. Include all existing values you want to keep. Other Prices of the ProductVariant are not changed.</p>
 
  <hr>
  <div class=code-example>

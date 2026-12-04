@@ -73,7 +73,7 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>All Known Subinterfaces:</dt>
-<dd><code><a href="RecurrencePolicySetDescriptionAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetDescriptionAction</a></code>, <code><a href="RecurrencePolicySetKeyAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetKeyAction</a></code>, <code><a href="RecurrencePolicySetNameAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetNameAction</a></code>, <code><a href="RecurrencePolicySetScheduleAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetScheduleAction</a></code></dd>
+<dd><code><a href="RecurrencePolicySetDescriptionAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetDescriptionAction</a></code>, <code><a href="RecurrencePolicySetKeyAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetKeyAction</a></code>, <code><a href="RecurrencePolicySetMinDaysBetweenOrdersAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetMinDaysBetweenOrdersAction</a></code>, <code><a href="RecurrencePolicySetNameAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetNameAction</a></code>, <code><a href="RecurrencePolicySetScheduleAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetScheduleAction</a></code></dd>
 </dl>
 <hr>
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">RecurrencePolicyUpdateAction</span></div>
@@ -122,24 +122,29 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1">
 <div class="block">builder for setKey subtype</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="RecurrencePolicySetNameActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetNameActionBuilder</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#setNameBuilder()" class="member-name-link">setNameBuilder</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="RecurrencePolicySetMinDaysBetweenOrdersActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetMinDaysBetweenOrdersActionBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#setMinDaysBetweenOrdersBuilder()" class="member-name-link">setMinDaysBetweenOrdersBuilder</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
+<div class="block">builder for setMinDaysBetweenOrders subtype</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="RecurrencePolicySetNameActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetNameActionBuilder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#setNameBuilder()" class="member-name-link">setNameBuilder</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
 <div class="block">builder for setName subtype</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="RecurrencePolicySetScheduleActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetScheduleActionBuilder</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#setScheduleBuilder()" class="member-name-link">setScheduleBuilder</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="RecurrencePolicySetScheduleActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetScheduleActionBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#setScheduleBuilder()" class="member-name-link">setScheduleBuilder</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
 <div class="block">builder for setSchedule subtype</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static tools.jackson.core.type.TypeReference&lt;<a href="RecurrencePolicyUpdateAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicyUpdateAction</a>&gt;</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#typeReference()" class="member-name-link">typeReference</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static tools.jackson.core.type.TypeReference&lt;<a href="RecurrencePolicyUpdateAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicyUpdateAction</a>&gt;</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#typeReference()" class="member-name-link">typeReference</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
 <div class="block">gives a TypeReference for usage with Jackson DataBind</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default &lt;T&gt;&nbsp;T</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#withRecurrencePolicyUpdateAction(java.util.function.Function)" class="member-name-link">withRecurrencePolicyUpdateAction</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="RecurrencePolicyUpdateAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicyUpdateAction</a>,<wbr>T&gt;&nbsp;helper)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default &lt;T&gt;&nbsp;T</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#withRecurrencePolicyUpdateAction(java.util.function.Function)" class="member-name-link">withRecurrencePolicyUpdateAction</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="RecurrencePolicyUpdateAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicyUpdateAction</a>,<wbr>T&gt;&nbsp;helper)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5">
 <div class="block">accessor map function</div>
 </div>
 </div>
@@ -204,6 +209,17 @@ loadScripts(document, 'script');</script>
 <h3>setKeyBuilder</h3>
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="RecurrencePolicySetKeyActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetKeyActionBuilder</a></span>&nbsp;<span class="element-name">setKeyBuilder</span>()</div>
 <div class="block">builder for setKey subtype</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setMinDaysBetweenOrdersBuilder()">
+<h3>setMinDaysBetweenOrdersBuilder</h3>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="RecurrencePolicySetMinDaysBetweenOrdersActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetMinDaysBetweenOrdersActionBuilder</a></span>&nbsp;<span class="element-name">setMinDaysBetweenOrdersBuilder</span>()</div>
+<div class="block">builder for setMinDaysBetweenOrders subtype</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>builder</dd>

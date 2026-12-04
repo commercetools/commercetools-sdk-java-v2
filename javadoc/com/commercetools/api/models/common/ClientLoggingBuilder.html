@@ -188,6 +188,16 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block"><span>External user ID</span> provided by <code>X-External-User-ID</code> HTTP Header.</div>
 </div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getIsPlatformClient()" class="member-name-link">getIsPlatformClient</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ClientLoggingBuilder.html" title="class in com.commercetools.api.models.common">ClientLoggingBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isPlatformClient(java.lang.Boolean)" class="member-name-link">isPlatformClient</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;isPlatformClient)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="ClientLoggingBuilder.html" title="class in com.commercetools.api.models.common">ClientLoggingBuilder</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#of()" class="member-name-link">of</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
@@ -239,6 +249,20 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <section class="method-details" id="method-detail">
 <h2>Method Details</h2>
 <ul class="member-list">
+<li>
+<section class="detail" id="isPlatformClient(java.lang.Boolean)">
+<h3>isPlatformClient</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ClientLoggingBuilder.html" title="class in com.commercetools.api.models.common">ClientLoggingBuilder</a></span>&nbsp;<span class="element-name">isPlatformClient</span><wbr><span class="parameters">(@Nullable
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;isPlatformClient)</span></div>
+<div class="block"><p>If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>. Otherwise, it was created or modified by an <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClient" rel="nofollow">API Client</a> of your Project.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>isPlatformClient</code> - value to be set</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
 <li>
 <section class="detail" id="clientId(java.lang.String)">
 <h3>clientId</h3>
@@ -358,6 +382,18 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <dd><code>associate</code> - value to be set</dd>
 <dt>Returns:</dt>
 <dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getIsPlatformClient()">
+<h3>getIsPlatformClient</h3>
+<div class="member-signature"><span class="annotations">@Nullable
+</span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a></span>&nbsp;<span class="element-name">getIsPlatformClient</span>()</div>
+<div class="block"><p>If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>. Otherwise, it was created or modified by an <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClient" rel="nofollow">API Client</a> of your Project.</p></div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>isPlatformClient</dd>
 </dl>
 </section>
 </li>

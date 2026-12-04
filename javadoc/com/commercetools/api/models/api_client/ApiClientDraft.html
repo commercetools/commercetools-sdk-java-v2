@@ -245,7 +245,11 @@ extends <a href="../../../../../io/vrap/rmf/base/client/Draft.html" title="inter
 <section class="detail" id="getAccessTokenValiditySeconds()">
 <h3>getAccessTokenValiditySeconds</h3>
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a></span>&nbsp;<span class="element-name">getAccessTokenValiditySeconds</span>()</div>
-<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. If not set the default value applies.</p></div>
+<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. If not set, the default depends on the flow used to obtain the access token.</p>
+  <ul>
+   <li><code>10 800</code> seconds (3 hours) for <span>anonymous sessions</span>.</li>
+   <li><code>172 800</code> seconds (48 hours) for other flows.</li>
+  </ul></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>accessTokenValiditySeconds</dd>
@@ -300,7 +304,11 @@ extends <a href="../../../../../io/vrap/rmf/base/client/Draft.html" title="inter
 <section class="detail" id="setAccessTokenValiditySeconds(java.lang.Integer)">
 <h3>setAccessTokenValiditySeconds</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAccessTokenValiditySeconds</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>&nbsp;accessTokenValiditySeconds)</span></div>
-<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. If not set the default value applies.</p></div>
+<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. If not set, the default depends on the flow used to obtain the access token.</p>
+  <ul>
+   <li><code>10 800</code> seconds (3 hours) for <span>anonymous sessions</span>.</li>
+   <li><code>172 800</code> seconds (48 hours) for other flows.</li>
+  </ul></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>accessTokenValiditySeconds</code> - value to be set</dd>

@@ -79,6 +79,9 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">ProductVariantImport</span><span class="extends-implements">
 extends <a href="../common/ImportResource.html" title="interface in com.commercetools.importapi.models.common">ImportResource</a></span></div>
 <div class="block"><p>Represents the data used to import a ProductVariant. Once imported, this data is persisted as a <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductVariant" rel="nofollow">ProductVariant</a> in the Project.</p>
+  <p>When updating an existing ProductVariant, the import replaces its <code>sku</code>, <code>attributes</code>, <code>images</code>, and <code>assets</code> with the imported values. Values omitted from the import are removed from the ProductVariant, so a request that contains only <code>images</code> also removes all Attributes and Assets. Include all existing values you want to keep.</p>
+  <p>ProductVariantImport does not change the Embedded Prices of an existing ProductVariant. A new ProductVariant created by this import has no Embedded Prices. Import them separately with <a href="https://docs.commercetools.com/apis/ctp:import:type:PriceImport" rel="nofollow">PriceImport</a>. StandalonePrices are not affected.</p>
+  <p>To change only some Attribute values, use <a href="https://docs.commercetools.com/apis/ctp:import:type:ProductVariantPatch" rel="nofollow">ProductVariantPatch</a>. For more information, see <span>Omitted values are removed on update</span>.</p>
 
  <hr>
  Example to create an instance using the builder pattern
@@ -285,7 +288,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="getSku()">
 <h3>getSku</h3>
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getSku</span>()</div>
-<div class="block"><p>Maps to <code>ProductVariant.sku</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.sku</code>.</p>
+  <p>If the ProductVariant already has a <code>sku</code> and this field is omitted, the <code>sku</code> is removed.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>sku</dd>
@@ -312,7 +316,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <h3>getAttributes</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Attribute.html" title="interface in com.commercetools.importapi.models.productvariants">Attribute</a>&gt;</span>&nbsp;<span class="element-name">getAttributes</span>()</div>
-<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p>
+  <p>The imported Attributes replace the existing Attributes of the ProductVariant. Existing Attributes omitted from this array are removed. To change only some Attributes, use <a href="https://docs.commercetools.com/apis/ctp:import:type:ProductVariantPatch" rel="nofollow">ProductVariantPatch</a>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>attributes</dd>
@@ -324,7 +329,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <h3>getImages</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/Image.html" title="interface in com.commercetools.importapi.models.common">Image</a>&gt;</span>&nbsp;<span class="element-name">getImages</span>()</div>
-<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p>
+  <p>The imported images replace the existing images of the ProductVariant. If this field is omitted, all existing images are removed.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>images</dd>
@@ -336,7 +342,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <h3>getAssets</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/Asset.html" title="interface in com.commercetools.importapi.models.common">Asset</a>&gt;</span>&nbsp;<span class="element-name">getAssets</span>()</div>
-<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p>
+  <p>The imported Assets replace the existing Assets of the ProductVariant. If this field is omitted, all existing Assets are removed.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>assets</dd>
@@ -387,7 +394,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setSku(java.lang.String)">
 <h3>setSku</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setSku</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;sku)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.sku</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.sku</code>.</p>
+  <p>If the ProductVariant already has a <code>sku</code> and this field is omitted, the <code>sku</code> is removed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>sku</code> - value to be set</dd>
@@ -412,7 +420,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAttributes(com.commercetools.importapi.models.productvariants.Attribute...)">
 <h3>setAttributes</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAttributes</span><wbr><span class="parameters">(<a href="Attribute.html" title="interface in com.commercetools.importapi.models.productvariants">Attribute</a>...&nbsp;attributes)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p>
+  <p>The imported Attributes replace the existing Attributes of the ProductVariant. Existing Attributes omitted from this array are removed. To change only some Attributes, use <a href="https://docs.commercetools.com/apis/ctp:import:type:ProductVariantPatch" rel="nofollow">ProductVariantPatch</a>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>attributes</code> - values to be set</dd>
@@ -423,7 +432,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAttributes(java.util.List)">
 <h3>setAttributes</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAttributes</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Attribute.html" title="interface in com.commercetools.importapi.models.productvariants">Attribute</a>&gt;&nbsp;attributes)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.attributes</code>. The referenced attribute must be defined in an already existing ProductType in the project, or the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be <code>unresolved</code>.</p>
+  <p>The imported Attributes replace the existing Attributes of the ProductVariant. Existing Attributes omitted from this array are removed. To change only some Attributes, use <a href="https://docs.commercetools.com/apis/ctp:import:type:ProductVariantPatch" rel="nofollow">ProductVariantPatch</a>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>attributes</code> - values to be set</dd>
@@ -434,7 +444,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setImages(com.commercetools.importapi.models.common.Image...)">
 <h3>setImages</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setImages</span><wbr><span class="parameters">(<a href="../common/Image.html" title="interface in com.commercetools.importapi.models.common">Image</a>...&nbsp;images)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p>
+  <p>The imported images replace the existing images of the ProductVariant. If this field is omitted, all existing images are removed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>images</code> - values to be set</dd>
@@ -445,7 +456,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setImages(java.util.List)">
 <h3>setImages</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setImages</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/Image.html" title="interface in com.commercetools.importapi.models.common">Image</a>&gt;&nbsp;images)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.images</code>.</p>
+  <p>The imported images replace the existing images of the ProductVariant. If this field is omitted, all existing images are removed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>images</code> - values to be set</dd>
@@ -456,7 +468,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAssets(com.commercetools.importapi.models.common.Asset...)">
 <h3>setAssets</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAssets</span><wbr><span class="parameters">(<a href="../common/Asset.html" title="interface in com.commercetools.importapi.models.common">Asset</a>...&nbsp;assets)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p>
+  <p>The imported Assets replace the existing Assets of the ProductVariant. If this field is omitted, all existing Assets are removed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>assets</code> - values to be set</dd>
@@ -467,7 +480,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAssets(java.util.List)">
 <h3>setAssets</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAssets</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/Asset.html" title="interface in com.commercetools.importapi.models.common">Asset</a>&gt;&nbsp;assets)</span></div>
-<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p></div>
+<div class="block"><p>Maps to <code>ProductVariant.assets</code>.</p>
+  <p>The imported Assets replace the existing Assets of the ProductVariant. If this field is omitted, all existing Assets are removed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>assets</code> - values to be set</dd>

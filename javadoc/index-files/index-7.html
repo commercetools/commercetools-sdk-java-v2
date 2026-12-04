@@ -856,11 +856,11 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/extension/AWSLambdaDestination.html#getAccessKey()" class="member-name-link">getAccessKey()</a> - Method in interface com.commercetools.api.models.extension.<a href="../com/commercetools/api/models/extension/AWSLambdaDestination.html" title="interface in com.commercetools.api.models.extension">AWSLambdaDestination</a></dt>
 <dd>
-<div class="block">Partially hidden on retrieval for security reasons.</div>
+<div class="block">AWS access key ID.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/extension/AWSLambdaDestinationBuilder.html#getAccessKey()" class="member-name-link">getAccessKey()</a> - Method in class com.commercetools.api.models.extension.<a href="../com/commercetools/api/models/extension/AWSLambdaDestinationBuilder.html" title="class in com.commercetools.api.models.extension">AWSLambdaDestinationBuilder</a></dt>
 <dd>
-<div class="block">Partially hidden on retrieval for security reasons.</div>
+<div class="block">AWS access key ID.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/AzureEventGridDestination.html#getAccessKey()" class="member-name-link">getAccessKey()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/AzureEventGridDestination.html" title="interface in com.commercetools.api.models.subscription">AzureEventGridDestination</a></dt>
 <dd>
@@ -6326,6 +6326,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Indicates if the resource was modified indirectly.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change_history/ModifiedBy.html#getAttributedTo()" class="member-name-link">getAttributedTo()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedBy.html" title="interface in com.commercetools.history.models.change_history">ModifiedBy</a></dt>
+<dd>
+<div class="block">Indicates if the change was made indirectly, for example by an agent acting on behalf of a user.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/ModifiedByBuilder.html#getAttributedTo()" class="member-name-link">getAttributedTo()</a> - Method in class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedByBuilder.html" title="class in com.commercetools.history.models.change_history">ModifiedByBuilder</a></dt>
+<dd>
+<div class="block">Indicates if the change was made indirectly, for example by an agent acting on behalf of a user.</div>
+</dd>
 <dt><a href="../com/commercetools/graphql/api/GraphQLData.html#getAttributeGroup()" class="member-name-link">getAttributeGroup()</a> - Method in interface com.commercetools.graphql.api.<a href="../com/commercetools/graphql/api/GraphQLData.html" title="interface in com.commercetools.graphql.api">GraphQLData</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/graphql/api/GraphQLData.html#getAttributeGroups()" class="member-name-link">getAttributeGroups()</a> - Method in interface com.commercetools.graphql.api.<a href="../com/commercetools/graphql/api/GraphQLData.html" title="interface in com.commercetools.graphql.api">GraphQLData</a></dt>
@@ -6551,6 +6559,14 @@ loadScripts(document, 'script');</script>
 <div class="block">Name of the updated <a href="https://docs.commercetools.com/apis/ctp:api:type:AttributeDefinition" rel="nofollow">AttributeDefinition</a>.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/ChangePlainEnumValueOrderChangeBuilder.html#getAttributeName()" class="member-name-link">getAttributeName()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangePlainEnumValueOrderChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangePlainEnumValueOrderChangeBuilder</a></dt>
+<dd>
+<div class="block">Name of the updated <a href="https://docs.commercetools.com/apis/ctp:api:type:AttributeDefinition" rel="nofollow">AttributeDefinition</a>.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html#getAttributeName()" class="member-name-link">getAttributeName()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html" title="interface in com.commercetools.history.models.change">ChangeSavedToLineItemChange</a></dt>
+<dd>
+<div class="block">Name of the updated <a href="https://docs.commercetools.com/apis/ctp:api:type:AttributeDefinition" rel="nofollow">AttributeDefinition</a>.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html#getAttributeName()" class="member-name-link">getAttributeName()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeSavedToLineItemChangeBuilder</a></dt>
 <dd>
 <div class="block">Name of the updated <a href="https://docs.commercetools.com/apis/ctp:api:type:AttributeDefinition" rel="nofollow">AttributeDefinition</a>.</div>
 </dd>
@@ -6887,10 +6903,12 @@ loadScripts(document, 'script');</script>
 <div class="block">Maps to <code>ProductVariantTailoring.attributes</code>.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImport.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in interface com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImport.html" title="interface in com.commercetools.importapi.models.productdrafts">ProductDraftImport</a></dt>
-<dd>&nbsp;</dd>
+<dd>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
+</dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in class com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html" title="class in com.commercetools.importapi.models.productdrafts">ProductDraftImportBuilder</a></dt>
 <dd>
-<div class="block">value of attributes}</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImport.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in interface com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImport.html" title="interface in com.commercetools.importapi.models.productdrafts">ProductVariantDraftImport</a></dt>
 <dd>
@@ -6901,10 +6919,12 @@ loadScripts(document, 'script');</script>
 <div class="block">Attributes according to the respective AttributeDefinition.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/products/ProductImport.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in interface com.commercetools.importapi.models.products.<a href="../com/commercetools/importapi/models/products/ProductImport.html" title="interface in com.commercetools.importapi.models.products">ProductImport</a></dt>
-<dd>&nbsp;</dd>
+<dd>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
+</dd>
 <dt><a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in class com.commercetools.importapi.models.products.<a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html" title="class in com.commercetools.importapi.models.products">ProductImportBuilder</a></dt>
 <dd>
-<div class="block">value of attributes}</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/producttypes/ProductTypeImport.html#getAttributes()" class="member-name-link">getAttributes()</a> - Method in interface com.commercetools.importapi.models.producttypes.<a href="../com/commercetools/importapi/models/producttypes/ProductTypeImport.html" title="interface in com.commercetools.importapi.models.producttypes">ProductTypeImport</a></dt>
 <dd>
@@ -7613,6 +7633,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsPost.html#getBody()" class="member-name-link">getBody()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsPost.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsPost</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsPostString.html#getBody()" class="member-name-link">getBody()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsPostString.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsPostString</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePost.html#getBody()" class="member-name-link">getBody()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePost.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidatePost</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePostString.html#getBody()" class="member-name-link">getBody()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePostString.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidatePostString</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyGraphqlPost.html#getBody()" class="member-name-link">getBody()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyGraphqlPost.html" title="class in com.commercetools.api.client">ByProjectKeyGraphqlPost</a></dt>
 <dd>&nbsp;</dd>
@@ -10595,6 +10619,12 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">value of change}</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html" title="interface in com.commercetools.history.models.change">ChangeSavedToLineItemChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeSavedToLineItemChangeBuilder</a></dt>
+<dd>
+<div class="block">value of change}</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html" title="interface in com.commercetools.history.models.change">ChangeShipmentStateChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShipmentStateChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShipmentStateChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeShipmentStateChangeBuilder</a></dt>
@@ -11549,6 +11579,24 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">value of change}</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block">value of change}</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomTypeChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block">value of change}</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChangeBuilder</a></dt>
+<dd>
+<div class="block">value of change}</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoInterfaceChangeBuilder</a></dt>
@@ -11564,6 +11612,12 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoNameChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoNameChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoNameChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoNameChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoNameChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoNameChangeBuilder</a></dt>
+<dd>
+<div class="block">value of change}</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoTokenChange.html#getChange()" class="member-name-link">getChange()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoTokenChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoTokenChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoTokenChangeBuilder.html#getChange()" class="member-name-link">getChange()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoTokenChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoTokenChangeBuilder</a></dt>
 <dd>
 <div class="block">value of change}</div>
 </dd>
@@ -12763,6 +12817,14 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/client/ByProjectKeyGet.html#getClientId()" class="member-name-link">getClientId()</a> - Method in class com.commercetools.history.client.<a href="../com/commercetools/history/client/ByProjectKeyGet.html" title="class in com.commercetools.history.client">ByProjectKeyGet</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Attribution.html#getClientId()" class="member-name-link">getClientId()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Attribution.html" title="interface in com.commercetools.history.models.change_history">Attribution</a></dt>
+<dd>
+<div class="block"><span>ID</span> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClient" rel="nofollow">API Client</a> that made the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionBuilder.html#getClientId()" class="member-name-link">getClientId()</a> - Method in class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionBuilder.html" title="class in com.commercetools.history.models.change_history">AttributionBuilder</a></dt>
+<dd>
+<div class="block"><span>ID</span> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClient" rel="nofollow">API Client</a> that made the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change_history/ModifiedBy.html#getClientId()" class="member-name-link">getClientId()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedBy.html" title="interface in com.commercetools.history.models.change_history">ModifiedBy</a></dt>
 <dd>
 <div class="block"><span>ID</span> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClient" rel="nofollow">API Client</a> that made the change.</div>
@@ -12807,6 +12869,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentMissingCountryError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCountryError.html" title="interface in com.commercetools.api.models.agent">AgentMissingCountryError</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentMissingCurrencyError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCurrencyError.html" title="interface in com.commercetools.api.models.agent">AgentMissingCurrencyError</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailError.html" title="interface in com.commercetools.api.models.agent">AgentMissingCustomerEmailError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentMissingEntityTypeError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingEntityTypeError.html" title="interface in com.commercetools.api.models.agent">AgentMissingEntityTypeError</a></dt>
@@ -12827,6 +12891,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedError.html" title="interface in com.commercetools.api.models.agent">AgentShoppingListCreationFailedError</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedError.html" title="interface in com.commercetools.api.models.agent">AgentShoppingListUnresolvedError</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentStoreAmbiguousError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentStoreAmbiguousError.html" title="interface in com.commercetools.api.models.agent">AgentStoreAmbiguousError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentStoreDistributionChannelsUnsupportedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentStoreDistributionChannelsUnsupportedError.html" title="interface in com.commercetools.api.models.agent">AgentStoreDistributionChannelsUnsupportedError</a></dt>
@@ -12845,6 +12911,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCountryError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCountryError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingCountryError</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingCurrencyError</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCustomerEmailError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCustomerEmailError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingCustomerEmailError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingEntityTypeError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingEntityTypeError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingEntityTypeError</a></dt>
@@ -12862,6 +12930,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentQuoteRequestCreationFailedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentQuoteRequestCreationFailedError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentQuoteRequestCreationFailedError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentShoppingListCreationFailedError</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentShoppingListUnresolvedError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentStoreAmbiguousError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentStoreAmbiguousError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentStoreAmbiguousError</a></dt>
 <dd>&nbsp;</dd>
@@ -13163,6 +13233,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLSyntaxErrorError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLSyntaxErrorError.html" title="interface in com.commercetools.api.models.error">GraphQLSyntaxErrorError</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsError.html" title="interface in com.commercetools.api.models.error">GraphQLTooManyRequestsError</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLUnauthorizedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLUnauthorizedError.html" title="interface in com.commercetools.api.models.error">GraphQLUnauthorizedError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLValidityLockConflictError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLValidityLockConflictError.html" title="interface in com.commercetools.api.models.error">GraphQLValidityLockConflictError</a></dt>
@@ -13265,6 +13337,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/SyntaxErrorError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/SyntaxErrorError.html" title="interface in com.commercetools.api.models.error">SyntaxErrorError</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/error/TooManyRequestsError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/TooManyRequestsError.html" title="interface in com.commercetools.api.models.error">TooManyRequestsError</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/UnauthorizedError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/UnauthorizedError.html" title="interface in com.commercetools.api.models.error">UnauthorizedError</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/ValidityLockConflictError.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/ValidityLockConflictError.html" title="interface in com.commercetools.api.models.error">ValidityLockConflictError</a></dt>
@@ -13300,6 +13374,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/warning/CannotUpdateReservationWarning.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/CannotUpdateReservationWarning.html" title="interface in com.commercetools.api.models.warning">CannotUpdateReservationWarning</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/warning/ImageProcessingOngoingWarning.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/ImageProcessingOngoingWarning.html" title="interface in com.commercetools.api.models.warning">ImageProcessingOngoingWarning</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarning.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarning.html" title="interface in com.commercetools.api.models.warning">StoreSettingOngoingWarning</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/warning/WarningObject.html#getCode()" class="member-name-link">getCode()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/WarningObject.html" title="interface in com.commercetools.api.models.warning">WarningObject</a></dt>
 <dd>
@@ -16661,6 +16737,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Date and time (UTC) the Message was generated.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getCreatedAt()" class="member-name-link">getCreatedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Date and time (UTC) the Message was generated.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getCreatedAt()" class="member-name-link">getCreatedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Date and time (UTC) the Message was generated.</div>
@@ -17133,11 +17213,11 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html#getCreatedAt()" class="member-name-link">getCreatedAt()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html" title="interface in com.commercetools.api.models.subscription">MessageDeliveryPayload</a></dt>
 <dd>
-<div class="block">Date and time (UTC) the resource was initially created.</div>
+<div class="block">Date and time (UTC) the message was generated.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html#getCreatedAt()" class="member-name-link">getCreatedAt()</a> - Method in class com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html" title="class in com.commercetools.api.models.subscription">MessageDeliveryPayloadBuilder</a></dt>
 <dd>
-<div class="block">Date and time (UTC) the resource was initially created.</div>
+<div class="block">Date and time (UTC) the message was generated.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/Subscription.html#getCreatedAt()" class="member-name-link">getCreatedAt()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/Subscription.html" title="interface in com.commercetools.api.models.subscription">Subscription</a></dt>
 <dd>
@@ -18528,6 +18608,10 @@ loadScripts(document, 'script');</script>
 <div class="block">IDs and references that created the Message.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html#getCreatedBy()" class="member-name-link">getCreatedBy()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderKeySetMessageBuilder</a></dt>
+<dd>
+<div class="block">IDs and references that created the Message.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getCreatedBy()" class="member-name-link">getCreatedBy()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
 <dd>
 <div class="block">IDs and references that created the Message.</div>
 </dd>
@@ -22912,6 +22996,14 @@ loadScripts(document, 'script');</script>
 <div class="block"><code>id</code> of the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Type" rel="nofollow">Type</a>.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomFieldChangeBuilder.html#getCustomTypeId()" class="member-name-link">getCustomTypeId()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetItemShippingAddressCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>id</code> of the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Type" rel="nofollow">Type</a>.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getCustomTypeId()" class="member-name-link">getCustomTypeId()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>
+<div class="block"><code>id</code> of the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Type" rel="nofollow">Type</a>.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#getCustomTypeId()" class="member-name-link">getCustomTypeId()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
 <dd>
 <div class="block"><code>id</code> of the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Type" rel="nofollow">Type</a>.</div>
 </dd>
@@ -29870,6 +29962,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block"><span>External user ID</span> provided by the <code>X-External-User-ID</code> HTTP Header or <code>external_user_id:{externalUserId}</code> <span>scope</span>.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change_history/ModifiedBy.html#getExternalUserId()" class="member-name-link">getExternalUserId()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedBy.html" title="interface in com.commercetools.history.models.change_history">ModifiedBy</a></dt>
+<dd>
+<div class="block"><span>External user ID</span> of the user who made the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/ModifiedByBuilder.html#getExternalUserId()" class="member-name-link">getExternalUserId()</a> - Method in class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedByBuilder.html" title="class in com.commercetools.history.models.change_history">ModifiedByBuilder</a></dt>
+<dd>
+<div class="block"><span>External user ID</span> of the user who made the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/common/ClientLogging.html#getExternalUserId()" class="member-name-link">getExternalUserId()</a> - Method in interface com.commercetools.history.models.common.<a href="../com/commercetools/history/models/common/ClientLogging.html" title="interface in com.commercetools.history.models.common">ClientLogging</a></dt>
 <dd>
 <div class="block"><span>External user ID</span> provided by <code>X-External-User-ID</code> HTTP Header.</div>
@@ -34118,6 +34218,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Unique identifier of the Message.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getId()" class="member-name-link">getId()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Unique identifier of the Message.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getId()" class="member-name-link">getId()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Unique identifier of the Message.</div>
@@ -38085,6 +38189,22 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Indicates whether a Product Variant is in stock in a specified <a href="https://docs.commercetools.com/apis/ctp:api:type:Channel" rel="nofollow">Channel</a>.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/common/ClientLogging.html#getIsPlatformClient()" class="member-name-link">getIsPlatformClient()</a> - Method in interface com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/ClientLogging.html" title="interface in com.commercetools.api.models.common">ClientLogging</a></dt>
+<dd>
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/common/ClientLoggingBuilder.html#getIsPlatformClient()" class="member-name-link">getIsPlatformClient()</a> - Method in class com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/ClientLoggingBuilder.html" title="class in com.commercetools.api.models.common">ClientLoggingBuilder</a></dt>
+<dd>
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/common/CreatedByBuilder.html#getIsPlatformClient()" class="member-name-link">getIsPlatformClient()</a> - Method in class com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/CreatedByBuilder.html" title="class in com.commercetools.api.models.common">CreatedByBuilder</a></dt>
+<dd>
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/common/LastModifiedByBuilder.html#getIsPlatformClient()" class="member-name-link">getIsPlatformClient()</a> - Method in class com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/LastModifiedByBuilder.html" title="class in com.commercetools.api.models.common">LastModifiedByBuilder</a></dt>
+<dd>
+<div class="block">If <code>true</code>, the resource was created or modified by an internal process or the <span>Merchant Center</span>.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change_history/ModifiedBy.html#getIsPlatformClient()" class="member-name-link">getIsPlatformClient()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ModifiedBy.html" title="interface in com.commercetools.history.models.change_history">ModifiedBy</a></dt>
 <dd>
 <div class="block">Whether the change was made using the Merchant Center.</div>
@@ -39169,6 +39289,12 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/type/TypeTextInputHint.TypeTextInputHintEnum.html#getJsonName()" class="member-name-link">getJsonName()</a> - Method in enum class com.commercetools.api.models.type.<a href="../com/commercetools/api/models/type/TypeTextInputHint.TypeTextInputHintEnum.html" title="enum class in com.commercetools.api.models.type">TypeTextInputHint.TypeTextInputHintEnum</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html#getJsonName()" class="member-name-link">getJsonName()</a> - Method in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html" title="enum class in com.commercetools.history.models.change_history">AttributionSource.AttributionSourceEnum</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.html#getJsonName()" class="member-name-link">getJsonName()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.html" title="interface in com.commercetools.history.models.change_history">AttributionSource</a></dt>
+<dd>
+<div class="block">the JSON value</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change_history/ChangeHistoryResourceType.ChangeHistoryResourceTypeEnum.html#getJsonName()" class="member-name-link">getJsonName()</a> - Method in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ChangeHistoryResourceType.ChangeHistoryResourceTypeEnum.html" title="enum class in com.commercetools.history.models.change_history">ChangeHistoryResourceType.ChangeHistoryResourceTypeEnum</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change_history/ChangeHistoryResourceType.html#getJsonName()" class="member-name-link">getJsonName()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/ChangeHistoryResourceType.html" title="interface in com.commercetools.history.models.change_history">ChangeHistoryResourceType</a></dt>
@@ -44828,6 +44954,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value of <code>createdAt</code>.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getLastModifiedAt()" class="member-name-link">getLastModifiedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Value of <code>createdAt</code>.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getLastModifiedAt()" class="member-name-link">getLastModifiedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Value of <code>createdAt</code>.</div>
@@ -45268,11 +45398,11 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html#getLastModifiedAt()" class="member-name-link">getLastModifiedAt()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html" title="interface in com.commercetools.api.models.subscription">MessageDeliveryPayload</a></dt>
 <dd>
-<div class="block">Date and time (UTC) the resource was last modified.</div>
+<div class="block">Date and time (UTC) the message was last modified.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html#getLastModifiedAt()" class="member-name-link">getLastModifiedAt()</a> - Method in class com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html" title="class in com.commercetools.api.models.subscription">MessageDeliveryPayloadBuilder</a></dt>
 <dd>
-<div class="block">Date and time (UTC) the resource was last modified.</div>
+<div class="block">Date and time (UTC) the message was last modified.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/Subscription.html#getLastModifiedAt()" class="member-name-link">getLastModifiedAt()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/Subscription.html" title="interface in com.commercetools.api.models.subscription">Subscription</a></dt>
 <dd>
@@ -46617,6 +46747,10 @@ loadScripts(document, 'script');</script>
 <div class="block">IDs and references that last modified the Message.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html#getLastModifiedBy()" class="member-name-link">getLastModifiedBy()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderKeySetMessageBuilder</a></dt>
+<dd>
+<div class="block">IDs and references that last modified the Message.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getLastModifiedBy()" class="member-name-link">getLastModifiedBy()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
 <dd>
 <div class="block">IDs and references that last modified the Message.</div>
 </dd>
@@ -50522,6 +50656,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Plain text description of the error.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentMissingCurrencyError.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCurrencyError.html" title="interface in com.commercetools.api.models.agent">AgentMissingCurrencyError</a></dt>
+<dd>
+<div class="block">Plain text description of the error.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentMissingCurrencyErrorBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCurrencyErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentMissingCurrencyErrorBuilder</a></dt>
+<dd>
+<div class="block">Plain text description of the error.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailError.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailError.html" title="interface in com.commercetools.api.models.agent">AgentMissingCustomerEmailError</a></dt>
 <dd>
 <div class="block">Plain text description of the error.</div>
@@ -50607,6 +50749,14 @@ loadScripts(document, 'script');</script>
 <div class="block">Plain text description of the error.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedErrorBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentShoppingListCreationFailedErrorBuilder</a></dt>
+<dd>
+<div class="block">Plain text description of the error.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedError.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedError.html" title="interface in com.commercetools.api.models.agent">AgentShoppingListUnresolvedError</a></dt>
+<dd>
+<div class="block">Plain text description of the error.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedErrorBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentShoppingListUnresolvedErrorBuilder</a></dt>
 <dd>
 <div class="block">Plain text description of the error.</div>
 </dd>
@@ -51370,6 +51520,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block"><code>"Syntax error while parsing $fieldDefinition."</code></div>
 </dd>
+<dt><a href="../com/commercetools/api/models/error/TooManyRequestsError.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/TooManyRequestsError.html" title="interface in com.commercetools.api.models.error">TooManyRequestsError</a></dt>
+<dd>
+<div class="block"><code>"Too many requests.</code></div>
+</dd>
+<dt><a href="../com/commercetools/api/models/error/TooManyRequestsErrorBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/TooManyRequestsErrorBuilder.html" title="class in com.commercetools.api.models.error">TooManyRequestsErrorBuilder</a></dt>
+<dd>
+<div class="block"><code>"Too many requests.</code></div>
+</dd>
 <dt><a href="../com/commercetools/api/models/error/UnauthorizedError.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/UnauthorizedError.html" title="interface in com.commercetools.api.models.error">UnauthorizedError</a></dt>
 <dd>
 <div class="block"><code>"Customer reference expansion not permitted on my business unit"</code> or <code>"Not allowed to edit this CartDiscount."</code></div>
@@ -51433,6 +51591,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/warning/ImageProcessingOngoingWarningBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/ImageProcessingOngoingWarningBuilder.html" title="class in com.commercetools.api.models.warning">ImageProcessingOngoingWarningBuilder</a></dt>
 <dd>
 <div class="block"><code>"The image processing is still ongoing."</code></div>
+</dd>
+<dt><a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarning.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarning.html" title="interface in com.commercetools.api.models.warning">StoreSettingOngoingWarning</a></dt>
+<dd>
+<div class="block"><code>"The store setting is still ongoing."</code></div>
+</dd>
+<dt><a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarningBuilder.html#getMessage()" class="member-name-link">getMessage()</a> - Method in class com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/StoreSettingOngoingWarningBuilder.html" title="class in com.commercetools.api.models.warning">StoreSettingOngoingWarningBuilder</a></dt>
+<dd>
+<div class="block"><code>"The store setting is still ongoing."</code></div>
 </dd>
 <dt><a href="../com/commercetools/api/models/warning/WarningObject.html#getMessage()" class="member-name-link">getMessage()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/WarningObject.html" title="interface in com.commercetools.api.models.warning">WarningObject</a></dt>
 <dd>
@@ -52315,6 +52481,30 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/cart_discount/CountOnLineItemUnitsBuilder.html#getMinCount()" class="member-name-link">getMinCount()</a> - Method in class com.commercetools.api.models.cart_discount.<a href="../com/commercetools/api/models/cart_discount/CountOnLineItemUnitsBuilder.html" title="class in com.commercetools.api.models.cart_discount">CountOnLineItemUnitsBuilder</a></dt>
 <dd>
 <div class="block">Minimum number of units of a Line Item that match the predicate.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicy.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in interface com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicy.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicy</a></dt>
+<dd>
+<div class="block">Minimum number of days that must pass since the last Order of a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">Recurring Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action is allowed.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyBuilder.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in class com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicyBuilder</a></dt>
+<dd>
+<div class="block">Minimum number of days that must pass since the last Order of a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">Recurring Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action is allowed.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyDraft.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in interface com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyDraft.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicyDraft</a></dt>
+<dd>
+<div class="block">Minimum number of days that must pass since the last Order of a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">Recurring Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action is allowed.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyDraftBuilder.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in class com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicyDraftBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicyDraftBuilder</a></dt>
+<dd>
+<div class="block">Minimum number of days that must pass since the last Order of a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">Recurring Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action is allowed.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicySetMinDaysBetweenOrdersAction.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in interface com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicySetMinDaysBetweenOrdersAction.html" title="interface in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetMinDaysBetweenOrdersAction</a></dt>
+<dd>
+<div class="block">Value to set.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicySetMinDaysBetweenOrdersActionBuilder.html#getMinDaysBetweenOrders()" class="member-name-link">getMinDaysBetweenOrders()</a> - Method in class com.commercetools.api.models.recurrence_policy.<a href="../com/commercetools/api/models/recurrence_policy/RecurrencePolicySetMinDaysBetweenOrdersActionBuilder.html" title="class in com.commercetools.api.models.recurrence_policy">RecurrencePolicySetMinDaysBetweenOrdersActionBuilder</a></dt>
+<dd>
+<div class="block">Value to set.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/shipping_method/CartValueTier.html#getMinimumCentAmount()" class="member-name-link">getMinimumCentAmount()</a> - Method in interface com.commercetools.api.models.shipping_method.<a href="../com/commercetools/api/models/shipping_method/CartValueTier.html" title="interface in com.commercetools.api.models.shipping_method">CartValueTier</a></dt>
 <dd>
@@ -55262,6 +55452,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Name of the <span>Custom Field</span>.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getName()" class="member-name-link">getName()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>
+<div class="block">Name of the <span>Custom Field</span>.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#getName()" class="member-name-link">getName()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block">Name of the <span>Custom Field</span>.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/SetOrderLineItemCustomFieldChange.html#getName()" class="member-name-link">getName()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetOrderLineItemCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetOrderLineItemCustomFieldChange</a></dt>
 <dd>
 <div class="block">Name of the <span>Custom Field</span>.</div>
@@ -56889,6 +57087,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value after the change.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html" title="interface in com.commercetools.history.models.change">ChangeSavedToLineItemChange</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeSavedToLineItemChangeBuilder</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html" title="interface in com.commercetools.history.models.change">ChangeShipmentStateChange</a></dt>
 <dd>
 <div class="block">Value after the change.</div>
@@ -57986,6 +58192,30 @@ loadScripts(document, 'script');</script>
 <div class="block">Value after the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetMetaTitleChangeBuilder.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMetaTitleChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMetaTitleChangeBuilder</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomTypeChange</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChange</a></dt>
+<dd>
+<div class="block">Value after the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html#getNextValue()" class="member-name-link">getNextValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChangeBuilder</a></dt>
 <dd>
 <div class="block">Value after the change.</div>
 </dd>
@@ -60167,19 +60397,19 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Available quantity for the <a href="https://docs.commercetools.com/apis/ctp:api:type:InventoryEntry" rel="nofollow">InventoryEntry</a> before the quantity was updated.</div>
 </dd>
-<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessage.html#getOldbusinessUnit()" class="member-name-link">getOldbusinessUnit()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessage.html" title="interface in com.commercetools.api.models.message">OrderBusinessUnitSetMessage</a></dt>
+<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessage.html#getOldBusinessUnit()" class="member-name-link">getOldBusinessUnit()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessage.html" title="interface in com.commercetools.api.models.message">OrderBusinessUnitSetMessage</a></dt>
 <dd>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> on the <a href="https://docs.commercetools.com/apis/ctp:api:type:Order" rel="nofollow">Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Orders or <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedOrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Order Edits.</div>
 </dd>
-<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessageBuilder.html#getOldbusinessUnit()" class="member-name-link">getOldbusinessUnit()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessageBuilder.html" title="class in com.commercetools.api.models.message">OrderBusinessUnitSetMessageBuilder</a></dt>
+<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessageBuilder.html#getOldBusinessUnit()" class="member-name-link">getOldBusinessUnit()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessageBuilder.html" title="class in com.commercetools.api.models.message">OrderBusinessUnitSetMessageBuilder</a></dt>
 <dd>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> on the <a href="https://docs.commercetools.com/apis/ctp:api:type:Order" rel="nofollow">Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Orders or <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedOrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Order Edits.</div>
 </dd>
-<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayload.html#getOldbusinessUnit()" class="member-name-link">getOldbusinessUnit()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayload.html" title="interface in com.commercetools.api.models.message">OrderBusinessUnitSetMessagePayload</a></dt>
+<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayload.html#getOldBusinessUnit()" class="member-name-link">getOldBusinessUnit()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayload.html" title="interface in com.commercetools.api.models.message">OrderBusinessUnitSetMessagePayload</a></dt>
 <dd>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> on the <a href="https://docs.commercetools.com/apis/ctp:api:type:Order" rel="nofollow">Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Orders or <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedOrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Order Edits.</div>
 </dd>
-<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayloadBuilder.html#getOldbusinessUnit()" class="member-name-link">getOldbusinessUnit()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayloadBuilder.html" title="class in com.commercetools.api.models.message">OrderBusinessUnitSetMessagePayloadBuilder</a></dt>
+<dt><a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayloadBuilder.html#getOldBusinessUnit()" class="member-name-link">getOldBusinessUnit()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/OrderBusinessUnitSetMessagePayloadBuilder.html" title="class in com.commercetools.api.models.message">OrderBusinessUnitSetMessagePayloadBuilder</a></dt>
 <dd>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> on the <a href="https://docs.commercetools.com/apis/ctp:api:type:Order" rel="nofollow">Order</a> before the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Orders or <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedOrderSetBusinessUnitAction" rel="nofollow">Set Business Unit</a> update action on Order Edits.</div>
 </dd>
@@ -63768,6 +63998,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderKeySetMessageExpansionBuilderDsl.html#getPath()" class="member-name-link">getPath()</a> - Method in class com.commercetools.api.predicates.expansion.message.<a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderKeySetMessageExpansionBuilderDsl.html" title="class in com.commercetools.api.predicates.expansion.message">RecurringOrderKeySetMessageExpansionBuilderDsl</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderNowRequestedMessageExpansionBuilderDsl.html#getPath()" class="member-name-link">getPath()</a> - Method in class com.commercetools.api.predicates.expansion.message.<a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderNowRequestedMessageExpansionBuilderDsl.html" title="class in com.commercetools.api.predicates.expansion.message">RecurringOrderNowRequestedMessageExpansionBuilderDsl</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderScheduleSetMessageExpansionBuilderDsl.html#getPath()" class="member-name-link">getPath()</a> - Method in class com.commercetools.api.predicates.expansion.message.<a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderScheduleSetMessageExpansionBuilderDsl.html" title="class in com.commercetools.api.predicates.expansion.message">RecurringOrderScheduleSetMessageExpansionBuilderDsl</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderStartsAtSetMessageExpansionBuilderDsl.html#getPath()" class="member-name-link">getPath()</a> - Method in class com.commercetools.api.predicates.expansion.message.<a href="../com/commercetools/api/predicates/expansion/message/RecurringOrderStartsAtSetMessageExpansionBuilderDsl.html" title="class in com.commercetools.api.predicates.expansion.message">RecurringOrderStartsAtSetMessageExpansionBuilderDsl</a></dt>
@@ -66219,6 +66451,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html" title="interface in com.commercetools.history.models.change">ChangeSavedToLineItemChange</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeSavedToLineItemChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html" title="interface in com.commercetools.history.models.change">ChangeShipmentStateChange</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
@@ -67448,6 +67688,30 @@ loadScripts(document, 'script');</script>
 <div class="block">Value before the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetMetaTitleChangeBuilder.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMetaTitleChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMetaTitleChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomTypeChange</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChange</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html#getPreviousValue()" class="member-name-link">getPreviousValue()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
@@ -71719,6 +71983,10 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsPostString.html#getProjectKey()" class="member-name-link">getProjectKey()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsPostString.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsPostString</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePost.html#getProjectKey()" class="member-name-link">getProjectKey()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePost.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidatePost</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePostString.html#getProjectKey()" class="member-name-link">getProjectKey()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidatePostString.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidatePostString</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyGet.html#getProjectKey()" class="member-name-link">getProjectKey()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyGet.html" title="class in com.commercetools.api.client">ByProjectKeyGet</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyGraphqlPost.html#getProjectKey()" class="member-name-link">getProjectKey()</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyGraphqlPost.html" title="class in com.commercetools.api.client">ByProjectKeyGraphqlPost</a></dt>
@@ -74961,6 +75229,22 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block"><code>"DoesNotExist"</code> or <code>"TimeRangeNonApplicable"</code></div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessage.html#getReason()" class="member-name-link">getReason()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessage.html" title="interface in com.commercetools.api.models.message">RecurringOrderNowRequestedMessage</a></dt>
+<dd>
+<div class="block">Note provided in the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getReason()" class="member-name-link">getReason()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Note provided in the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayload.html#getReason()" class="member-name-link">getReason()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayload.html" title="interface in com.commercetools.api.models.message">RecurringOrderNowRequestedMessagePayload</a></dt>
+<dd>
+<div class="block">Note provided in the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayloadBuilder.html#getReason()" class="member-name-link">getReason()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayloadBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessagePayloadBuilder</a></dt>
+<dd>
+<div class="block">Note provided in the <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderRequestOrderNowAction" rel="nofollow">Request Order Now</a> update action.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/recurring_order/RecurringOrderCanceled.html#getReason()" class="member-name-link">getReason()</a> - Method in interface com.commercetools.api.models.recurring_order.<a href="../com/commercetools/api/models/recurring_order/RecurringOrderCanceled.html" title="interface in com.commercetools.api.models.recurring_order">RecurringOrderCanceled</a></dt>
 <dd>
 <div class="block">The reason for the cancelation.</div>
@@ -74968,6 +75252,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/recurring_order/RecurringOrderCanceledBuilder.html#getReason()" class="member-name-link">getReason()</a> - Method in class com.commercetools.api.models.recurring_order.<a href="../com/commercetools/api/models/recurring_order/RecurringOrderCanceledBuilder.html" title="class in com.commercetools.api.models.recurring_order">RecurringOrderCanceledBuilder</a></dt>
 <dd>
 <div class="block">The reason for the cancelation.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurring_order/RecurringOrderRequestOrderNowAction.html#getReason()" class="member-name-link">getReason()</a> - Method in interface com.commercetools.api.models.recurring_order.<a href="../com/commercetools/api/models/recurring_order/RecurringOrderRequestOrderNowAction.html" title="interface in com.commercetools.api.models.recurring_order">RecurringOrderRequestOrderNowAction</a></dt>
+<dd>
+<div class="block">Note recorded on the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderNowRequestedMessage" rel="nofollow">RecurringOrderNowRequested</a> Message.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/recurring_order/RecurringOrderRequestOrderNowActionBuilder.html#getReason()" class="member-name-link">getReason()</a> - Method in class com.commercetools.api.models.recurring_order.<a href="../com/commercetools/api/models/recurring_order/RecurringOrderRequestOrderNowActionBuilder.html" title="class in com.commercetools.api.models.recurring_order">RecurringOrderRequestOrderNowActionBuilder</a></dt>
+<dd>
+<div class="block">Note recorded on the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrderNowRequestedMessage" rel="nofollow">RecurringOrderNowRequested</a> Message.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/PayloadNotIncluded.html#getReason()" class="member-name-link">getReason()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/PayloadNotIncluded.html" title="interface in com.commercetools.api.models.subscription">PayloadNotIncluded</a></dt>
 <dd>
@@ -76123,6 +76415,22 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../io/vrap/rmf/base/client/error/RmfTimeoutException.html#getRequest()" class="member-name-link">getRequest()</a> - Method in exception io.vrap.rmf.base.client.error.<a href="../io/vrap/rmf/base/client/error/RmfTimeoutException.html" title="class in io.vrap.rmf.base.client.error">RmfTimeoutException</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessage.html#getRequestedAt()" class="member-name-link">getRequestedAt()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessage.html" title="interface in com.commercetools.api.models.message">RecurringOrderNowRequestedMessage</a></dt>
+<dd>
+<div class="block">Date and time (UTC) the early Order was requested.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getRequestedAt()" class="member-name-link">getRequestedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Date and time (UTC) the early Order was requested.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayload.html#getRequestedAt()" class="member-name-link">getRequestedAt()</a> - Method in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayload.html" title="interface in com.commercetools.api.models.message">RecurringOrderNowRequestedMessagePayload</a></dt>
+<dd>
+<div class="block">Date and time (UTC) the early Order was requested.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayloadBuilder.html#getRequestedAt()" class="member-name-link">getRequestedAt()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessagePayloadBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessagePayloadBuilder</a></dt>
+<dd>
+<div class="block">Date and time (UTC) the early Order was requested.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/warning/CannotUpdateReservationWarning.html#getRequestedQuantity()" class="member-name-link">getRequestedQuantity()</a> - Method in interface com.commercetools.api.models.warning.<a href="../com/commercetools/api/models/warning/CannotUpdateReservationWarning.html" title="interface in com.commercetools.api.models.warning">CannotUpdateReservationWarning</a></dt>
 <dd>
 <div class="block">The quantity that was requested for the Line Item.</div>
@@ -77440,6 +77748,10 @@ loadScripts(document, 'script');</script>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:Reference" rel="nofollow">Reference</a> to the resource on which the change or action was performed.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html#getResource()" class="member-name-link">getResource()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderKeySetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderKeySetMessageBuilder</a></dt>
+<dd>
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:Reference" rel="nofollow">Reference</a> to the resource on which the change or action was performed.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getResource()" class="member-name-link">getResource()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
 <dd>
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:Reference" rel="nofollow">Reference</a> to the resource on which the change or action was performed.</div>
 </dd>
@@ -79243,6 +79555,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">User-provided identifiers of the resource, such as <code>key</code> or <code>externalId</code>.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getResourceUserProvidedIdentifiers()" class="member-name-link">getResourceUserProvidedIdentifiers()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">User-provided identifiers of the resource, such as <code>key</code> or <code>externalId</code>.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getResourceUserProvidedIdentifiers()" class="member-name-link">getResourceUserProvidedIdentifiers()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">User-provided identifiers of the resource, such as <code>key</code> or <code>externalId</code>.</div>
@@ -80627,6 +80943,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Version of the resource on which the change or action was performed.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getResourceVersion()" class="member-name-link">getResourceVersion()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Version of the resource on which the change or action was performed.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getResourceVersion()" class="member-name-link">getResourceVersion()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Version of the resource on which the change or action was performed.</div>
@@ -80873,11 +81193,11 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html#getResourceVersion()" class="member-name-link">getResourceVersion()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html" title="interface in com.commercetools.api.models.subscription">MessageDeliveryPayload</a></dt>
 <dd>
-<div class="block">Version of the resource on which the update was performed.</div>
+<div class="block">Version of the resource on which the change or action was performed.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html#getResourceVersion()" class="member-name-link">getResourceVersion()</a> - Method in class com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html" title="class in com.commercetools.api.models.subscription">MessageDeliveryPayloadBuilder</a></dt>
 <dd>
-<div class="block">Version of the resource on which the update was performed.</div>
+<div class="block">Version of the resource on which the change or action was performed.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/importoperations/ImportOperation.html#getResourceVersion()" class="member-name-link">getResourceVersion()</a> - Method in interface com.commercetools.importapi.models.importoperations.<a href="../com/commercetools/importapi/models/importoperations/ImportOperation.html" title="interface in com.commercetools.importapi.models.importoperations">ImportOperation</a></dt>
 <dd>
@@ -83589,6 +83909,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Message number in relation to other Messages for a given resource.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getSequenceNumber()" class="member-name-link">getSequenceNumber()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Message number in relation to other Messages for a given resource.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getSequenceNumber()" class="member-name-link">getSequenceNumber()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Message number in relation to other Messages for a given resource.</div>
@@ -84983,6 +85307,126 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The <code>shippingKey</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Shipping" rel="nofollow">Shipping</a> to customize.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/AddDeliveryChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/AddDeliveryChange.html" title="interface in com.commercetools.history.models.change">AddDeliveryChange</a></dt>
+<dd>
+<div class="block"><code>shippingKey</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Shipping" rel="nofollow">Shipping</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/AddDeliveryChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/AddDeliveryChangeBuilder.html" title="class in com.commercetools.history.models.change">AddDeliveryChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>shippingKey</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Shipping" rel="nofollow">Shipping</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/AddParcelToDeliveryChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/AddParcelToDeliveryChange.html" title="interface in com.commercetools.history.models.change">AddParcelToDeliveryChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/AddParcelToDeliveryChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/AddParcelToDeliveryChangeBuilder.html" title="class in com.commercetools.history.models.change">AddParcelToDeliveryChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/RemoveDeliveryItemsChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/RemoveDeliveryItemsChange.html" title="interface in com.commercetools.history.models.change">RemoveDeliveryItemsChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/RemoveDeliveryItemsChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/RemoveDeliveryItemsChangeBuilder.html" title="class in com.commercetools.history.models.change">RemoveDeliveryItemsChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/RemoveParcelFromDeliveryChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/RemoveParcelFromDeliveryChange.html" title="interface in com.commercetools.history.models.change">RemoveParcelFromDeliveryChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/RemoveParcelFromDeliveryChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/RemoveParcelFromDeliveryChangeBuilder.html" title="class in com.commercetools.history.models.change">RemoveParcelFromDeliveryChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryAddressChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryAddressChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomFieldChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryAddressCustomFieldChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomFieldChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryAddressCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomTypeChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryAddressCustomTypeChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomTypeChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryAddressCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryAddressCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryCustomFieldChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryCustomFieldChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryCustomFieldChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryCustomTypeChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryCustomTypeChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryCustomTypeChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryItemsChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryItemsChange.html" title="interface in com.commercetools.history.models.change">SetDeliveryItemsChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetDeliveryItemsChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetDeliveryItemsChangeBuilder.html" title="class in com.commercetools.history.models.change">SetDeliveryItemsChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelCustomFieldChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetParcelCustomFieldChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelCustomFieldChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetParcelCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelCustomTypeChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetParcelCustomTypeChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelCustomTypeChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetParcelCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelItemsChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelItemsChange.html" title="interface in com.commercetools.history.models.change">SetParcelItemsChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelItemsChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelItemsChangeBuilder.html" title="class in com.commercetools.history.models.change">SetParcelItemsChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelMeasurementsChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelMeasurementsChange.html" title="interface in com.commercetools.history.models.change">SetParcelMeasurementsChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelMeasurementsChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelMeasurementsChangeBuilder.html" title="class in com.commercetools.history.models.change">SetParcelMeasurementsChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelTrackingDataChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelTrackingDataChange.html" title="interface in com.commercetools.history.models.change">SetParcelTrackingDataChange</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetParcelTrackingDataChangeBuilder.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetParcelTrackingDataChangeBuilder.html" title="class in com.commercetools.history.models.change">SetParcelTrackingDataChangeBuilder</a></dt>
+<dd>
+<div class="block"><code>key</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShippingMethod" rel="nofollow">ShippingMethod</a> associated with the Delivery.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/SetShippingCustomFieldChange.html#getShippingKey()" class="member-name-link">getShippingKey()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetShippingCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetShippingCustomFieldChange</a></dt>
 <dd>
 <div class="block"><code>shippingKey</code> of the updated <a href="https://docs.commercetools.com/apis/ctp:api:type:Shipping" rel="nofollow">Shipping</a>.</div>
@@ -85596,6 +86040,22 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/shipping_method/ZoneRateDraftBuilder.html#getShippingRates()" class="member-name-link">getShippingRates()</a> - Method in class com.commercetools.api.models.shipping_method.<a href="../com/commercetools/api/models/shipping_method/ZoneRateDraftBuilder.html" title="class in com.commercetools.api.models.shipping_method">ZoneRateDraftBuilder</a></dt>
 <dd>
 <div class="block">Shipping rates for the <code>currencies</code> configured in the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a>.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentResponsesPayload.html#getShoppingList()" class="member-name-link">getShoppingList()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentResponsesPayload.html" title="interface in com.commercetools.api.models.agent">AgentResponsesPayload</a></dt>
+<dd>
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentResponsesPayloadBuilder.html#getShoppingList()" class="member-name-link">getShoppingList()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentResponsesPayloadBuilder.html" title="class in com.commercetools.api.models.agent">AgentResponsesPayloadBuilder</a></dt>
+<dd>
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentResponsesRequest.html#getShoppingList()" class="member-name-link">getShoppingList()</a> - Method in interface com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a></dt>
+<dd>
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentResponsesRequestBuilder.html#getShoppingList()" class="member-name-link">getShoppingList()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentResponsesRequestBuilder.html" title="class in com.commercetools.api.models.agent">AgentResponsesRequestBuilder</a></dt>
+<dd>
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/cart/CartAddShoppingListAction.html#getShoppingList()" class="member-name-link">getShoppingList()</a> - Method in interface com.commercetools.api.models.cart.<a href="../com/commercetools/api/models/cart/CartAddShoppingListAction.html" title="interface in com.commercetools.api.models.cart">CartAddShoppingListAction</a></dt>
 <dd>
@@ -87219,6 +87679,14 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/client/ByProjectKeyGet.html#getSource()" class="member-name-link">getSource()</a> - Method in class com.commercetools.history.client.<a href="../com/commercetools/history/client/ByProjectKeyGet.html" title="class in com.commercetools.history.client">ByProjectKeyGet</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Attribution.html#getSource()" class="member-name-link">getSource()</a> - Method in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Attribution.html" title="interface in com.commercetools.history.models.change_history">Attribution</a></dt>
+<dd>
+<div class="block">Method used to initiate the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionBuilder.html#getSource()" class="member-name-link">getSource()</a> - Method in class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionBuilder.html" title="class in com.commercetools.history.models.change_history">AttributionBuilder</a></dt>
+<dd>
+<div class="block">Method used to initiate the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/common/InheritedAssociateRoleAssignment.html#getSource()" class="member-name-link">getSource()</a> - Method in interface com.commercetools.history.models.common.<a href="../com/commercetools/history/models/common/InheritedAssociateRoleAssignment.html" title="interface in com.commercetools.history.models.common">InheritedAssociateRoleAssignment</a></dt>
 <dd>
 <div class="block">Reference to the parent Business Unit where the assignment is defined explicitly.</div>
@@ -89931,6 +90399,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value to add to the Category's <code>stores</code>.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryAddStoreWithDescendantsAction.html#getStore()" class="member-name-link">getStore()</a> - Method in interface com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryAddStoreWithDescendantsAction.html" title="interface in com.commercetools.api.models.category">CategoryAddStoreWithDescendantsAction</a></dt>
+<dd>
+<div class="block">Value to add to the <code>stores</code> of the Category and each of its descendant Categories.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryAddStoreWithDescendantsActionBuilder.html#getStore()" class="member-name-link">getStore()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryAddStoreWithDescendantsActionBuilder.html" title="class in com.commercetools.api.models.category">CategoryAddStoreWithDescendantsActionBuilder</a></dt>
+<dd>
+<div class="block">Value to add to the <code>stores</code> of the Category and each of its descendant Categories.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/category/CategoryRemoveStoreAction.html#getStore()" class="member-name-link">getStore()</a> - Method in interface com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryRemoveStoreAction.html" title="interface in com.commercetools.api.models.category">CategoryRemoveStoreAction</a></dt>
 <dd>
 <div class="block">Value to remove from the Category's <code>stores</code>.</div>
@@ -89938,6 +90414,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/category/CategoryRemoveStoreActionBuilder.html#getStore()" class="member-name-link">getStore()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryRemoveStoreActionBuilder.html" title="class in com.commercetools.api.models.category">CategoryRemoveStoreActionBuilder</a></dt>
 <dd>
 <div class="block">Value to remove from the Category's <code>stores</code>.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryRemoveStoreWithDescendantsAction.html#getStore()" class="member-name-link">getStore()</a> - Method in interface com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryRemoveStoreWithDescendantsAction.html" title="interface in com.commercetools.api.models.category">CategoryRemoveStoreWithDescendantsAction</a></dt>
+<dd>
+<div class="block">Value to remove from the <code>stores</code> of the Category and each of its descendant Categories.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryRemoveStoreWithDescendantsActionBuilder.html#getStore()" class="member-name-link">getStore()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryRemoveStoreWithDescendantsActionBuilder.html" title="class in com.commercetools.api.models.category">CategoryRemoveStoreWithDescendantsActionBuilder</a></dt>
+<dd>
+<div class="block">Value to remove from the <code>stores</code> of the Category and each of its descendant Categories.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/customer/CustomerAddStoreAction.html#getStore()" class="member-name-link">getStore()</a> - Method in interface com.commercetools.api.models.customer.<a href="../com/commercetools/api/models/customer/CustomerAddStoreAction.html" title="interface in com.commercetools.api.models.customer">CustomerAddStoreAction</a></dt>
 <dd>
@@ -91114,6 +91598,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/category/CategorySetStoresActionBuilder.html#getStores()" class="member-name-link">getStores()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresActionBuilder.html" title="class in com.commercetools.api.models.category">CategorySetStoresActionBuilder</a></dt>
 <dd>
 <div class="block">Value to set.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsAction.html#getStores()" class="member-name-link">getStores()</a> - Method in interface com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsAction.html" title="interface in com.commercetools.api.models.category">CategorySetStoresWithDescendantsAction</a></dt>
+<dd>
+<div class="block">Value to set on the Category and each of its descendant Categories.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html#getStores()" class="member-name-link">getStores()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html" title="class in com.commercetools.api.models.category">CategorySetStoresWithDescendantsActionBuilder</a></dt>
+<dd>
+<div class="block">Value to set on the Category and each of its descendant Categories.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/customer/Customer.html#getStores()" class="member-name-link">getStores()</a> - Method in interface com.commercetools.api.models.customer.<a href="../com/commercetools/api/models/customer/Customer.html" title="interface in com.commercetools.api.models.customer">Customer</a></dt>
 <dd>
@@ -96910,6 +97402,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeReviewRatingStatisticsChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeReviewRatingStatisticsChange.html" title="interface in com.commercetools.history.models.change">ChangeReviewRatingStatisticsChange</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChange.html" title="interface in com.commercetools.history.models.change">ChangeSavedToLineItemChange</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShipmentStateChange.html" title="interface in com.commercetools.history.models.change">ChangeShipmentStateChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/ChangeShoppingListLineItemQuantityChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeShoppingListLineItemQuantityChange.html" title="interface in com.commercetools.history.models.change">ChangeShoppingListLineItemQuantityChange</a></dt>
@@ -97232,11 +97726,19 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMetaTitleChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMetaTitleChange.html" title="interface in com.commercetools.history.models.change">SetMetaTitleChange</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomFieldChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoCustomTypeChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChange</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoInterfaceChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoMethodChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoMethodChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoMethodChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMethodInfoNameChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoNameChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoNameChange</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoTokenChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoTokenChange.html" title="interface in com.commercetools.history.models.change">SetMethodInfoTokenChange</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/change/SetMiddleNameChange.html#getType()" class="member-name-link">getType()</a> - Method in interface com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMiddleNameChange.html" title="interface in com.commercetools.history.models.change">SetMiddleNameChange</a></dt>
 <dd>&nbsp;</dd>
@@ -101078,6 +101580,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentMissingCurrencyErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCurrencyErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentMissingCurrencyErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentMissingCustomerEmailErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentMissingCustomerEmailErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
@@ -101111,6 +101617,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Error-specific additional fields.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListCreationFailedErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentShoppingListCreationFailedErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentShoppingListUnresolvedErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentShoppingListUnresolvedErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
@@ -101150,6 +101660,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentMissingCurrencyErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCustomerEmailErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCustomerEmailErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentMissingCustomerEmailErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
@@ -101183,6 +101697,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Error-specific additional fields.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentShoppingListCreationFailedErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentShoppingListUnresolvedErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
@@ -101720,6 +102238,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsErrorBuilder.html" title="class in com.commercetools.api.models.error">GraphQLTooManyRequestsErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLUnauthorizedErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLUnauthorizedErrorBuilder.html" title="class in com.commercetools.api.models.error">GraphQLUnauthorizedErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
@@ -101929,6 +102451,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Error-specific additional fields.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/error/SyntaxErrorErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/SyntaxErrorErrorBuilder.html" title="class in com.commercetools.api.models.error">SyntaxErrorErrorBuilder</a></dt>
+<dd>
+<div class="block">Error-specific additional fields.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/error/TooManyRequestsErrorBuilder.html#getValues()" class="member-name-link">getValues()</a> - Method in class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/TooManyRequestsErrorBuilder.html" title="class in com.commercetools.api.models.error">TooManyRequestsErrorBuilder</a></dt>
 <dd>
 <div class="block">Error-specific additional fields.</div>
 </dd>
@@ -105491,6 +106017,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Version of a resource.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html#getVersion()" class="member-name-link">getVersion()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderNowRequestedMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderNowRequestedMessageBuilder</a></dt>
+<dd>
+<div class="block">Version of a resource.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html#getVersion()" class="member-name-link">getVersion()</a> - Method in class com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/RecurringOrderScheduleSetMessageBuilder.html" title="class in com.commercetools.api.models.message">RecurringOrderScheduleSetMessageBuilder</a></dt>
 <dd>
 <div class="block">Version of a resource.</div>
@@ -106127,11 +106657,11 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html#getVersion()" class="member-name-link">getVersion()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayload.html" title="interface in com.commercetools.api.models.subscription">MessageDeliveryPayload</a></dt>
 <dd>
-<div class="block">Last seen version of the resource.</div>
+<div class="block">Version of the message.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html#getVersion()" class="member-name-link">getVersion()</a> - Method in class com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/MessageDeliveryPayloadBuilder.html" title="class in com.commercetools.api.models.subscription">MessageDeliveryPayloadBuilder</a></dt>
 <dd>
-<div class="block">Last seen version of the resource.</div>
+<div class="block">Version of the message.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/ResourceCreatedDeliveryPayload.html#getVersion()" class="member-name-link">getVersion()</a> - Method in interface com.commercetools.api.models.subscription.<a href="../com/commercetools/api/models/subscription/ResourceCreatedDeliveryPayload.html" title="interface in com.commercetools.api.models.subscription">ResourceCreatedDeliveryPayload</a></dt>
 <dd>
@@ -106388,6 +106918,14 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/cart/CartBuilder.html#getWarnings()" class="member-name-link">getWarnings()</a> - Method in class com.commercetools.api.models.cart.<a href="../com/commercetools/api/models/cart/CartBuilder.html" title="class in com.commercetools.api.models.cart">CartBuilder</a></dt>
 <dd>
 <div class="block">Warnings about the processing of a request.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/Category.html#getWarnings()" class="member-name-link">getWarnings()</a> - Method in interface com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/Category.html" title="interface in com.commercetools.api.models.category">Category</a></dt>
+<dd>
+<div class="block">Warnings about processing of a request.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryBuilder.html#getWarnings()" class="member-name-link">getWarnings()</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryBuilder.html" title="class in com.commercetools.api.models.category">CategoryBuilder</a></dt>
+<dd>
+<div class="block">Warnings about processing of a request.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/product_tailoring/ProductTailoring.html#getWarnings()" class="member-name-link">getWarnings()</a> - Method in interface com.commercetools.api.models.product_tailoring.<a href="../com/commercetools/api/models/product_tailoring/ProductTailoring.html" title="interface in com.commercetools.api.models.product_tailoring">ProductTailoring</a></dt>
 <dd>
@@ -107227,7 +107765,7 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentFeatureDisabledError.html" class="type-name-link" title="interface in com.commercetools.api.models.agent">GraphQLAgentFeatureDisabledError</a> - Interface in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
 <dd>
-<div class="block">Returned by a <span>/responses</span> request when the Intake Agent is not enabled for the Project.</div>
+<div class="block">Returned by a <span>/responses</span> request when Intake is not enabled for the Project.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentFeatureDisabledErrorBuilder.html" class="type-name-link" title="class in com.commercetools.api.models.agent">GraphQLAgentFeatureDisabledErrorBuilder</a> - Class in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
 <dd>
@@ -107250,6 +107788,19 @@ loadScripts(document, 'script');</script>
  </div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCountryErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLAgentMissingCountryErrorBuilder()</a> - Constructor for class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCountryErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentMissingCountryErrorBuilder</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyError.html" class="type-name-link" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingCurrencyError</a> - Interface in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
+<dd>
+<div class="block">Returned by a <span>/responses</span> request that sets <code>shoppingList</code> when the currency for the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> could not be determined unambiguously.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyErrorBuilder.html" class="type-name-link" title="class in com.commercetools.api.models.agent">GraphQLAgentMissingCurrencyErrorBuilder</a> - Class in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
+<dd>
+<div class="block">GraphQLAgentMissingCurrencyErrorBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLAgentMissingCurrencyErrorBuilder()</a> - Constructor for class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCurrencyErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentMissingCurrencyErrorBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentMissingCustomerEmailError.html" class="type-name-link" title="interface in com.commercetools.api.models.agent">GraphQLAgentMissingCustomerEmailError</a> - Interface in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
 <dd>
@@ -107367,6 +107918,19 @@ loadScripts(document, 'script');</script>
  </div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLAgentShoppingListCreationFailedErrorBuilder()</a> - Constructor for class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListCreationFailedErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentShoppingListCreationFailedErrorBuilder</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedError.html" class="type-name-link" title="interface in com.commercetools.api.models.agent">GraphQLAgentShoppingListUnresolvedError</a> - Interface in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
+<dd>
+<div class="block">Returned by a <span>/responses</span> request when the <a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> in <code>shoppingList</code> could not be found.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedErrorBuilder.html" class="type-name-link" title="class in com.commercetools.api.models.agent">GraphQLAgentShoppingListUnresolvedErrorBuilder</a> - Class in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
+<dd>
+<div class="block">GraphQLAgentShoppingListUnresolvedErrorBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</dd>
+<dt><a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLAgentShoppingListUnresolvedErrorBuilder()</a> - Constructor for class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/GraphQLAgentShoppingListUnresolvedErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentShoppingListUnresolvedErrorBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/agent/GraphQLAgentStoreAmbiguousError.html" class="type-name-link" title="interface in com.commercetools.api.models.agent">GraphQLAgentStoreAmbiguousError</a> - Interface in <a href="../com/commercetools/api/models/agent/package-summary.html">com.commercetools.api.models.agent</a></dt>
 <dd>
@@ -108759,9 +109323,20 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLSyntaxErrorErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLSyntaxErrorErrorBuilder()</a> - Constructor for class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLSyntaxErrorErrorBuilder.html" title="class in com.commercetools.api.models.error">GraphQLSyntaxErrorErrorBuilder</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsError.html" class="type-name-link" title="interface in com.commercetools.api.models.error">GraphQLTooManyRequestsError</a> - Interface in <a href="../com/commercetools/api/models/error/package-summary.html">com.commercetools.api.models.error</a></dt>
+<dd>
+<div class="block">Returned when a request to a non-production Project exceeds a rate limit.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/error/GraphQLTooManyRequestsError.html" class="type-name-link" title="interface in com.commercetools.history.models.error">GraphQLTooManyRequestsError</a> - Interface in <a href="../com/commercetools/history/models/error/package-summary.html">com.commercetools.history.models.error</a></dt>
 <dd>
 <div class="block">Returned when the <span>Query Records</span> request exceeds the rate limit.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsErrorBuilder.html" class="type-name-link" title="class in com.commercetools.api.models.error">GraphQLTooManyRequestsErrorBuilder</a> - Class in <a href="../com/commercetools/api/models/error/package-summary.html">com.commercetools.api.models.error</a></dt>
+<dd>
+<div class="block">GraphQLTooManyRequestsErrorBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
 </dd>
 <dt><a href="../com/commercetools/history/models/error/GraphQLTooManyRequestsErrorBuilder.html" class="type-name-link" title="class in com.commercetools.history.models.error">GraphQLTooManyRequestsErrorBuilder</a> - Class in <a href="../com/commercetools/history/models/error/package-summary.html">com.commercetools.history.models.error</a></dt>
 <dd>
@@ -108770,6 +109345,8 @@ loadScripts(document, 'script');</script>
  Example to create an instance using the builder pattern
  </div>
 </dd>
+<dt><a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLTooManyRequestsErrorBuilder()</a> - Constructor for class com.commercetools.api.models.error.<a href="../com/commercetools/api/models/error/GraphQLTooManyRequestsErrorBuilder.html" title="class in com.commercetools.api.models.error">GraphQLTooManyRequestsErrorBuilder</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/history/models/error/GraphQLTooManyRequestsErrorBuilder.html#%3Cinit%3E()" class="member-name-link">GraphQLTooManyRequestsErrorBuilder()</a> - Constructor for class com.commercetools.history.models.error.<a href="../com/commercetools/history/models/error/GraphQLTooManyRequestsErrorBuilder.html" title="class in com.commercetools.history.models.error">GraphQLTooManyRequestsErrorBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/error/GraphQLUnauthorizedError.html" class="type-name-link" title="interface in com.commercetools.api.models.error">GraphQLUnauthorizedError</a> - Interface in <a href="../com/commercetools/api/models/error/package-summary.html">com.commercetools.api.models.error</a></dt>

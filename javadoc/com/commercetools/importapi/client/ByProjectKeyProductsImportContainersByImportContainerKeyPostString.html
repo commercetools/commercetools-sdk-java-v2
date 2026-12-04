@@ -91,6 +91,7 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="../../../../io/vrap/rmf/base/client/StringBodyApiMethod.html" title="class in io.vrap.rmf.base.client">StringBodyApiMethod</a>&lt;<a href="ByProjectKeyProductsImportContainersByImportContainerKeyPostString.html" title="class in com.commercetools.importapi.client">ByProjectKeyProductsImportContainersByImportContainerKeyPostString</a>,<wbr><a href="../models/importrequests/ImportResponse.html" title="interface in com.commercetools.importapi.models.importrequests">ImportResponse</a>&gt;
 implements <a href="Secured_by_manage_productsTrait.html" title="interface in com.commercetools.importapi.client">Secured_by_manage_productsTrait</a>&lt;<a href="ByProjectKeyProductsImportContainersByImportContainerKeyPostString.html" title="class in com.commercetools.importapi.client">ByProjectKeyProductsImportContainersByImportContainerKeyPostString</a>&gt;</span></div>
 <div class="block"><p>Creates an Import Request for Products.</p>
+  <p>When updating existing Products, <code>categories</code>, <code>taxCategory</code>, and product-level <code>attributes</code> omitted from a <a href="https://docs.commercetools.com/apis/ctp:import:type:ProductImport" rel="nofollow">ProductImport</a> are removed. Omitting <code>attributes</code> removes all product-level Attributes, and a partial list removes every Attribute that is not in the list. Include all existing values you want to keep. ProductVariants and Prices are not changed.</p>
 
  <hr>
  <div class=code-example>

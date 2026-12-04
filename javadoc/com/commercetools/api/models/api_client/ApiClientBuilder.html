@@ -362,7 +362,11 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <h3>accessTokenValiditySeconds</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ApiClientBuilder.html" title="class in com.commercetools.api.models.api_client">ApiClientBuilder</a></span>&nbsp;<span class="element-name">accessTokenValiditySeconds</span><wbr><span class="parameters">(@Nullable
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>&nbsp;accessTokenValiditySeconds)</span></div>
-<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. Only present when set with the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClientDraft" rel="nofollow">APIClientDraft</a>. If not present the default value applies.</p></div>
+<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. Only present when set with the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClientDraft" rel="nofollow">APIClientDraft</a>. If not present, the default depends on the flow used to obtain the access token.</p>
+  <ul>
+   <li><code>10 800</code> seconds (3 hours) for <span>anonymous sessions</span>.</li>
+   <li><code>172 800</code> seconds (48 hours) for other flows.</li>
+  </ul></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>accessTokenValiditySeconds</code> - value to be set</dd>
@@ -471,7 +475,11 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <h3>getAccessTokenValiditySeconds</h3>
 <div class="member-signature"><span class="annotations">@Nullable
 </span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a></span>&nbsp;<span class="element-name">getAccessTokenValiditySeconds</span>()</div>
-<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. Only present when set with the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClientDraft" rel="nofollow">APIClientDraft</a>. If not present the default value applies.</p></div>
+<div class="block"><p>Expiration time in seconds for each access token obtained by the APIClient. Only present when set with the <a href="https://docs.commercetools.com/apis/ctp:api:type:ApiClientDraft" rel="nofollow">APIClientDraft</a>. If not present, the default depends on the flow used to obtain the access token.</p>
+  <ul>
+   <li><code>10 800</code> seconds (3 hours) for <span>anonymous sessions</span>.</li>
+   <li><code>172 800</code> seconds (48 hours) for other flows.</li>
+  </ul></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>accessTokenValiditySeconds</dd>

@@ -73,7 +73,7 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <hr>
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">AgentResponsesRequest</span></div>
-<div class="block"><p>JSON body for an <code>application/json</code> <span>/responses</span> request to the Intake Agent. <code>prompt</code> is required.</p>
+<div class="block"><p>JSON body for an <code>application/json</code> <span>/responses</span> request to Intake. <code>prompt</code> is required unless <code>shoppingList</code> is set.</p>
   <p>To attach files, send a <code>multipart/form-data</code> request with an <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentResponsesPayload" rel="nofollow">AgentResponsesPayload</a> as the <code>payload</code> part.</p>
 
  <hr>
@@ -83,7 +83,6 @@ loadScripts(document, 'script');</script>
      AgentResponsesRequest agentResponsesRequest = AgentResponsesRequest.builder()
              .outputType(AgentResponsesOutputType.CART)
              .locale("{locale}")
-             .prompt("{prompt}")
              .build()
  </code></pre>
  </div></div>
@@ -134,45 +133,55 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">The entity to create.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>@NotNull <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getPrompt()" class="member-name-link">getPrompt</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Natural-language description of the entity to create, such as the body of an email or a note.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>@Valid <a href="../store/StoreResourceIdentifier.html" title="interface in com.commercetools.api.models.store">StoreResourceIdentifier</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getStore()" class="member-name-link">getStore</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>@Valid <a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getShoppingList()" class="member-name-link">getShoppingList</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>@Valid <a href="../store/StoreResourceIdentifier.html" title="interface in com.commercetools.api.models.store">StoreResourceIdentifier</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getStore()" class="member-name-link">getStore</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#of()" class="member-name-link">of</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#of()" class="member-name-link">of</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
 <div class="block">factory method</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#of(com.commercetools.api.models.agent.AgentResponsesRequest)" class="member-name-link">of</a><wbr>(<a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a>&nbsp;template)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab1">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#of(com.commercetools.api.models.agent.AgentResponsesRequest)" class="member-name-link">of</a><wbr>(<a href="AgentResponsesRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesRequest</a>&nbsp;template)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
 <div class="block">factory method to create a shallow copy AgentResponsesRequest</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setBusinessUnit(com.commercetools.api.models.business_unit.BusinessUnitResourceIdentifier)" class="member-name-link">setBusinessUnit</a><wbr>(<a href="../business_unit/BusinessUnitResourceIdentifier.html" title="interface in com.commercetools.api.models.business_unit">BusinessUnitResourceIdentifier</a>&nbsp;businessUnit)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setBusinessUnit(com.commercetools.api.models.business_unit.BusinessUnitResourceIdentifier)" class="member-name-link">setBusinessUnit</a><wbr>(<a href="../business_unit/BusinessUnitResourceIdentifier.html" title="interface in com.commercetools.api.models.business_unit">BusinessUnitResourceIdentifier</a>&nbsp;businessUnit)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setLocale(java.lang.String)" class="member-name-link">setLocale</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;locale)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setLocale(java.lang.String)" class="member-name-link">setLocale</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;locale)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">A valid BCP 47 language tag, for example <code>en-US</code>.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setOutputType(com.commercetools.api.models.agent.AgentResponsesOutputType)" class="member-name-link">setOutputType</a><wbr>(<a href="AgentResponsesOutputType.html" title="interface in com.commercetools.api.models.agent">AgentResponsesOutputType</a>&nbsp;outputType)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setOutputType(com.commercetools.api.models.agent.AgentResponsesOutputType)" class="member-name-link">setOutputType</a><wbr>(<a href="AgentResponsesOutputType.html" title="interface in com.commercetools.api.models.agent">AgentResponsesOutputType</a>&nbsp;outputType)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">The entity to create.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setPrompt(java.lang.String)" class="member-name-link">setPrompt</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;prompt)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setPrompt(java.lang.String)" class="member-name-link">setPrompt</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;prompt)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Natural-language description of the entity to create, such as the body of an email or a note.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setShoppingList(com.commercetools.api.models.shopping_list.ShoppingListResourceIdentifier)" class="member-name-link">setShoppingList</a><wbr>(<a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a>&nbsp;shoppingList)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="block"><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#setStore(com.commercetools.api.models.store.StoreResourceIdentifier)" class="member-name-link">setStore</a><wbr>(<a href="../store/StoreResourceIdentifier.html" title="interface in com.commercetools.api.models.store">StoreResourceIdentifier</a>&nbsp;store)</code></div>
@@ -230,9 +239,8 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="getPrompt()">
 <h3>getPrompt</h3>
-<div class="member-signature"><span class="annotations">@NotNull
-</span><span class="return-type">@NotNull <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getPrompt</span>()</div>
-<div class="block"><p>Natural-language description of the entity to create, such as the body of an email or a note. For a Shopping List, it must state the name of the list.</p></div>
+<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getPrompt</span>()</div>
+<div class="block"><p>Natural-language description of the entity to create, such as the body of an email or a note. Required if <code>shoppingList</code> is not set. For a Shopping List, it must state the name of the list.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>prompt</dd>
@@ -244,7 +252,7 @@ loadScripts(document, 'script');</script>
 <h3>getBusinessUnit</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="../business_unit/BusinessUnitResourceIdentifier.html" title="interface in com.commercetools.api.models.business_unit">BusinessUnitResourceIdentifier</a></span>&nbsp;<span class="element-name">getBusinessUnit</span>()</div>
-<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from <code>prompt</code>.</p></div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. Takes precedence over the Business Unit of the Shopping List in <code>shoppingList</code>. If omitted, Intake resolves it from <code>prompt</code> or from the Shopping List.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>businessUnit</dd>
@@ -256,10 +264,24 @@ loadScripts(document, 'script');</script>
 <h3>getStore</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="../store/StoreResourceIdentifier.html" title="interface in com.commercetools.api.models.store">StoreResourceIdentifier</a></span>&nbsp;<span class="element-name">getStore</span>()</div>
-<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from <code>prompt</code>.</p></div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. Takes precedence over the Store of the Shopping List in <code>shoppingList</code>. If omitted, Intake resolves it from <code>prompt</code> or from the Shopping List.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>store</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getShoppingList()">
+<h3>getShoppingList</h3>
+<div class="member-signature"><span class="annotations">@Valid
+</span><span class="return-type">@Valid <a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a></span>&nbsp;<span class="element-name">getShoppingList</span>()</div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from. Intake reads the list once and uses its Line Items as the Products of the request.</p>
+  <p>If the Shopping List can't be read, a <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentShoppingListUnresolvedError" rel="nofollow">ShoppingListUnresolved</a> error is returned.</p>
+  <p>If <code>outputType</code> is <code>ShoppingList</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p></div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>shoppingList</dd>
 </dl>
 </section>
 </li>
@@ -289,7 +311,7 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="setPrompt(java.lang.String)">
 <h3>setPrompt</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setPrompt</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;prompt)</span></div>
-<div class="block"><p>Natural-language description of the entity to create, such as the body of an email or a note. For a Shopping List, it must state the name of the list.</p></div>
+<div class="block"><p>Natural-language description of the entity to create, such as the body of an email or a note. Required if <code>shoppingList</code> is not set. For a Shopping List, it must state the name of the list.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>prompt</code> - value to be set</dd>
@@ -300,7 +322,7 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="setBusinessUnit(com.commercetools.api.models.business_unit.BusinessUnitResourceIdentifier)">
 <h3>setBusinessUnit</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setBusinessUnit</span><wbr><span class="parameters">(<a href="../business_unit/BusinessUnitResourceIdentifier.html" title="interface in com.commercetools.api.models.business_unit">BusinessUnitResourceIdentifier</a>&nbsp;businessUnit)</span></div>
-<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from <code>prompt</code>.</p></div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. Takes precedence over the Business Unit of the Shopping List in <code>shoppingList</code>. If omitted, Intake resolves it from <code>prompt</code> or from the Shopping List.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>businessUnit</code> - value to be set</dd>
@@ -311,10 +333,23 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="setStore(com.commercetools.api.models.store.StoreResourceIdentifier)">
 <h3>setStore</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setStore</span><wbr><span class="parameters">(<a href="../store/StoreResourceIdentifier.html" title="interface in com.commercetools.api.models.store">StoreResourceIdentifier</a>&nbsp;store)</span></div>
-<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from <code>prompt</code>.</p></div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. Takes precedence over the Store of the Shopping List in <code>shoppingList</code>. If omitted, Intake resolves it from <code>prompt</code> or from the Shopping List.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>store</code> - value to be set</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setShoppingList(com.commercetools.api.models.shopping_list.ShoppingListResourceIdentifier)">
+<h3>setShoppingList</h3>
+<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setShoppingList</span><wbr><span class="parameters">(<a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a>&nbsp;shoppingList)</span></div>
+<div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from. Intake reads the list once and uses its Line Items as the Products of the request.</p>
+  <p>If the Shopping List can't be read, a <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentShoppingListUnresolvedError" rel="nofollow">ShoppingListUnresolved</a> error is returned.</p>
+  <p>If <code>outputType</code> is <code>ShoppingList</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>shoppingList</code> - value to be set</dd>
 </dl>
 </section>
 </li>

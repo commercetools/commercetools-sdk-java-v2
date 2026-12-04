@@ -118,14 +118,44 @@ extends <a href="../../../../../io/vrap/rmf/base/client/JsonEnum.html" title="in
 <div class="block">The change was made through an API Client.</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#IMP_EX" class="member-name-link">IMP_EX</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#EXPORT" class="member-name-link">EXPORT</a></code></div>
 <div class="col-last odd-row-color">
+<div class="block">The change was made during an export.</div>
+</div>
+<div class="col-first even-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second even-row-color"><code><a href="#IMP_EX" class="member-name-link">IMP_EX</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">The change was made through the now-decommissioned ImpEx tool.</div>
+</div>
+<div class="col-first odd-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#IMPORT" class="member-name-link">IMPORT</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The change was made during an import.</div>
+</div>
+<div class="col-first even-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second even-row-color"><code><a href="#INTAKE_AGENT" class="member-name-link">INTAKE_AGENT</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The change was made by the Intake Agent.</div>
+</div>
+<div class="col-first odd-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#MANAGED_COMMERCE_MCP" class="member-name-link">MANAGED_COMMERCE_MCP</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The change was made through the Managed Commerce MCP.</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
 <div class="col-second even-row-color"><code><a href="#MERCHANT_CENTER" class="member-name-link">MERCHANT_CENTER</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The change was made through the Merchant Center.</div>
+<div class="block">The change was made by a manual edit through the Merchant Center.</div>
+</div>
+<div class="col-first odd-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The change was made by the Product Enrichment Agent.</div>
+</div>
+<div class="col-first even-row-color"><code>static final <a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></code></div>
+<div class="col-second even-row-color"><code><a href="#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a></code></div>
+<div class="col-last even-row-color">
+<div class="block">The change was made by the Promotions Agent.</div>
 </div>
 </div>
 </section>
@@ -190,21 +220,64 @@ extends <a href="../../../../../io/vrap/rmf/base/client/JsonEnum.html" title="in
 <section class="detail" id="MERCHANT_CENTER">
 <h3>MERCHANT_CENTER</h3>
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">MERCHANT_CENTER</span></div>
-<div class="block"><p>The change was made through the Merchant Center.</p></div>
+<div class="block"><p>The change was made by a manual edit through the Merchant Center. To see changes made by agents, filter by the specific agent source instead.</p></div>
 </section>
 </li>
 <li>
 <section class="detail" id="IMP_EX">
 <h3>IMP_EX</h3>
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">IMP_EX</span></div>
-<div class="block"><p>The change was made through the now-decommissioned ImpEx tool.</p></div>
+<div class="block"><p>The change was made through the now-decommissioned ImpEx tool.</p>
+    <p>For changes made before October 22nd, 2026, this matches any change that does not have a <code>MerchantCenter</code> or <code>ApiClient</code> source. For changes made on or after October 22nd, 2026, this matches only changes with direct <code>Import</code> or <code>Export</code> attribution. Use <code>Import</code> or <code>Export</code> instead.</p></div>
 </section>
 </li>
 <li>
 <section class="detail" id="API_CLIENT">
 <h3>API_CLIENT</h3>
 <div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">API_CLIENT</span></div>
-<div class="block"><p>The change was made through an API Client.</p></div>
+<div class="block"><p>The change was made through an API Client. Also returns changes made through <code>Import</code>, <code>Export</code>, or the Managed Commerce MCP when using Client IDs.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="IMPORT">
+<h3>IMPORT</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">IMPORT</span></div>
+<div class="block"><p>The change was made during an import.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="EXPORT">
+<h3>EXPORT</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">EXPORT</span></div>
+<div class="block"><p>The change was made during an export.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="INTAKE_AGENT">
+<h3>INTAKE_AGENT</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">INTAKE_AGENT</span></div>
+<div class="block"><p>The change was made by the Intake Agent.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="PROMOTIONS_AGENT">
+<h3>PROMOTIONS_AGENT</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">PROMOTIONS_AGENT</span></div>
+<div class="block"><p>The change was made by the Promotions Agent.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="MANAGED_COMMERCE_MCP">
+<h3>MANAGED_COMMERCE_MCP</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">MANAGED_COMMERCE_MCP</span></div>
+<div class="block"><p>The change was made through the Managed Commerce MCP.</p></div>
+</section>
+</li>
+<li>
+<section class="detail" id="PRODUCT_ENRICHMENT_AGENT">
+<h3>PRODUCT_ENRICHMENT_AGENT</h3>
+<div class="member-signature"><span class="modifiers">static final</span>&nbsp;<span class="return-type"><a href="Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></span>&nbsp;<span class="element-name">PRODUCT_ENRICHMENT_AGENT</span></div>
+<div class="block"><p>The change was made by the Product Enrichment Agent. This value is available in early access.</p></div>
 </section>
 </li>
 </ul>

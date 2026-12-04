@@ -4748,7 +4748,7 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/models/subscription/PlatformFormat.html" class="type-name-link" title="interface in com.commercetools.api.models.subscription">PlatformFormat</a> - Interface in <a href="../com/commercetools/api/models/subscription/package-summary.html">com.commercetools.api.models.subscription</a></dt>
 <dd>
-<div class="block">The PlatformFormat uses constructs that are similar to the ones used in the REST API, for example, on the <span>Messages Query HTTP API</span>.</div>
+<div class="block">The PlatformFormat uses constructs that are similar to the ones used in the REST API, for example, on the <span>Messages API</span>.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/subscription/PlatformFormatBuilder.html" class="type-name-link" title="class in com.commercetools.api.models.subscription">PlatformFormatBuilder</a> - Class in <a href="../com/commercetools/api/models/subscription/package-summary.html">com.commercetools.api.models.subscription</a></dt>
 <dd>
@@ -6111,7 +6111,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html#plusAttributes(com.commercetools.importapi.models.productvariants.Attribute...)" class="member-name-link">plusAttributes(Attribute...)</a> - Method in class com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html" title="class in com.commercetools.importapi.models.productdrafts">ProductDraftImportBuilder</a></dt>
 <dd>
-<div class="block">add values to the attributes</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImportBuilder.html#plusAttributes(com.commercetools.importapi.models.productvariants.Attribute...)" class="member-name-link">plusAttributes(Attribute...)</a> - Method in class com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImportBuilder.html" title="class in com.commercetools.importapi.models.productdrafts">ProductVariantDraftImportBuilder</a></dt>
 <dd>
@@ -6119,7 +6119,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html#plusAttributes(com.commercetools.importapi.models.productvariants.Attribute...)" class="member-name-link">plusAttributes(Attribute...)</a> - Method in class com.commercetools.importapi.models.products.<a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html" title="class in com.commercetools.importapi.models.products">ProductImportBuilder</a></dt>
 <dd>
-<div class="block">add values to the attributes</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productvariants/ProductVariantImportBuilder.html#plusAttributes(com.commercetools.importapi.models.productvariants.Attribute...)" class="member-name-link">plusAttributes(Attribute...)</a> - Method in class com.commercetools.importapi.models.productvariants.<a href="../com/commercetools/importapi/models/productvariants/ProductVariantImportBuilder.html" title="class in com.commercetools.importapi.models.productvariants">ProductVariantImportBuilder</a></dt>
 <dd>
@@ -6283,7 +6283,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html#plusAttributes(java.util.function.Function)" class="member-name-link">plusAttributes(Function&lt;AttributeBuilder, Builder&lt;? extends Attribute&gt;&gt;)</a> - Method in class com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductDraftImportBuilder.html" title="class in com.commercetools.importapi.models.productdrafts">ProductDraftImportBuilder</a></dt>
 <dd>
-<div class="block">add a value to the attributes using the builder function</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImportBuilder.html#plusAttributes(java.util.function.Function)" class="member-name-link">plusAttributes(Function&lt;AttributeBuilder, Builder&lt;? extends Attribute&gt;&gt;)</a> - Method in class com.commercetools.importapi.models.productdrafts.<a href="../com/commercetools/importapi/models/productdrafts/ProductVariantDraftImportBuilder.html" title="class in com.commercetools.importapi.models.productdrafts">ProductVariantDraftImportBuilder</a></dt>
 <dd>
@@ -6291,7 +6291,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html#plusAttributes(java.util.function.Function)" class="member-name-link">plusAttributes(Function&lt;AttributeBuilder, Builder&lt;? extends Attribute&gt;&gt;)</a> - Method in class com.commercetools.importapi.models.products.<a href="../com/commercetools/importapi/models/products/ProductImportBuilder.html" title="class in com.commercetools.importapi.models.products">ProductImportBuilder</a></dt>
 <dd>
-<div class="block">add a value to the attributes using the builder function</div>
+<div class="block">Maps to <code>ProductData.attributes</code>, the product-level Attributes.</div>
 </dd>
 <dt><a href="../com/commercetools/importapi/models/productvariants/ProductVariantImportBuilder.html#plusAttributes(java.util.function.Function)" class="member-name-link">plusAttributes(Function&lt;AttributeBuilder, Builder&lt;? extends Attribute&gt;&gt;)</a> - Method in class com.commercetools.importapi.models.productvariants.<a href="../com/commercetools/importapi/models/productvariants/ProductVariantImportBuilder.html" title="class in com.commercetools.importapi.models.productvariants">ProductVariantImportBuilder</a></dt>
 <dd>
@@ -11177,6 +11177,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value to set.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html#plusStores(com.commercetools.api.models.store.StoreResourceIdentifier...)" class="member-name-link">plusStores(StoreResourceIdentifier...)</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html" title="class in com.commercetools.api.models.category">CategorySetStoresWithDescendantsActionBuilder</a></dt>
+<dd>
+<div class="block">Value to set on the Category and each of its descendant Categories.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/customer/CustomerDraftBuilder.html#plusStores(com.commercetools.api.models.store.StoreResourceIdentifier...)" class="member-name-link">plusStores(StoreResourceIdentifier...)</a> - Method in class com.commercetools.api.models.customer.<a href="../com/commercetools/api/models/customer/CustomerDraftBuilder.html" title="class in com.commercetools.api.models.customer">CustomerDraftBuilder</a></dt>
 <dd>
 <div class="block">Sets the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> for the Customer.</div>
@@ -11324,6 +11328,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/category/CategorySetStoresActionBuilder.html#plusStores(java.util.function.Function)" class="member-name-link">plusStores(Function&lt;StoreResourceIdentifierBuilder, StoreResourceIdentifierBuilder&gt;)</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresActionBuilder.html" title="class in com.commercetools.api.models.category">CategorySetStoresActionBuilder</a></dt>
 <dd>
 <div class="block">Value to set.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html#plusStores(java.util.function.Function)" class="member-name-link">plusStores(Function&lt;StoreResourceIdentifierBuilder, StoreResourceIdentifierBuilder&gt;)</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategorySetStoresWithDescendantsActionBuilder.html" title="class in com.commercetools.api.models.category">CategorySetStoresWithDescendantsActionBuilder</a></dt>
+<dd>
+<div class="block">Value to set on the Category and each of its descendant Categories.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/customer/CustomerDraftBuilder.html#plusStores(java.util.function.Function)" class="member-name-link">plusStores(Function&lt;StoreResourceIdentifierBuilder, StoreResourceIdentifierBuilder&gt;)</a> - Method in class com.commercetools.api.models.customer.<a href="../com/commercetools/api/models/customer/CustomerDraftBuilder.html" title="class in com.commercetools.api.models.customer">CustomerDraftBuilder</a></dt>
 <dd>
@@ -12368,6 +12376,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Warnings about the processing of a request.</div>
 </dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryBuilder.html#plusWarnings(com.commercetools.api.models.warning.WarningObject...)" class="member-name-link">plusWarnings(WarningObject...)</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryBuilder.html" title="class in com.commercetools.api.models.category">CategoryBuilder</a></dt>
+<dd>
+<div class="block">Warnings about processing of a request.</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/product_tailoring/ProductTailoringBuilder.html#plusWarnings(com.commercetools.api.models.warning.WarningObject...)" class="member-name-link">plusWarnings(WarningObject...)</a> - Method in class com.commercetools.api.models.product_tailoring.<a href="../com/commercetools/api/models/product_tailoring/ProductTailoringBuilder.html" title="class in com.commercetools.api.models.product_tailoring">ProductTailoringBuilder</a></dt>
 <dd>
 <div class="block">Warnings about processing of a request.</div>
@@ -12395,6 +12407,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/models/cart/CartBuilder.html#plusWarnings(java.util.function.Function)" class="member-name-link">plusWarnings(Function&lt;WarningObjectBuilder, Builder&lt;? extends WarningObject&gt;&gt;)</a> - Method in class com.commercetools.api.models.cart.<a href="../com/commercetools/api/models/cart/CartBuilder.html" title="class in com.commercetools.api.models.cart">CartBuilder</a></dt>
 <dd>
 <div class="block">Warnings about the processing of a request.</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/category/CategoryBuilder.html#plusWarnings(java.util.function.Function)" class="member-name-link">plusWarnings(Function&lt;WarningObjectBuilder, Builder&lt;? extends WarningObject&gt;&gt;)</a> - Method in class com.commercetools.api.models.category.<a href="../com/commercetools/api/models/category/CategoryBuilder.html" title="class in com.commercetools.api.models.category">CategoryBuilder</a></dt>
+<dd>
+<div class="block">Warnings about processing of a request.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/product_tailoring/ProductTailoringBuilder.html#plusWarnings(java.util.function.Function)" class="member-name-link">plusWarnings(Function&lt;WarningObjectBuilder, Builder&lt;? extends WarningObject&gt;&gt;)</a> - Method in class com.commercetools.api.models.product_tailoring.<a href="../com/commercetools/api/models/product_tailoring/ProductTailoringBuilder.html" title="class in com.commercetools.api.models.product_tailoring">ProductTailoringBuilder</a></dt>
 <dd>
@@ -12727,6 +12743,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html#post(com.commercetools.api.models.extension.ExtensionDraft)" class="member-name-link">post(ExtensionDraft)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilderMixin.html#post(com.commercetools.api.models.extension.ExtensionDraft)" class="member-name-link">post(ExtensionDraft)</a> - Method in interface com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilderMixin.html" title="interface in com.commercetools.api.client">ByProjectKeyExtensionsRequestBuilderMixin</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html#post(com.commercetools.api.models.extension.ExtensionDraft)" class="member-name-link">post(ExtensionDraft)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidateRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsByIDRequestBuilder.html#post(com.commercetools.api.models.extension.ExtensionUpdate)" class="member-name-link">post(ExtensionUpdate)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsByIDRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsByIDRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
@@ -13261,6 +13279,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsKeyByKeyRequestBuilder.html#post(java.lang.String)" class="member-name-link">post(String)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsKeyByKeyRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsKeyByKeyRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html#post(java.lang.String)" class="member-name-link">post(String)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsRequestBuilder</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html#post(java.lang.String)" class="member-name-link">post(String)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidateRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyGraphqlRequestBuilder.html#post(java.lang.String)" class="member-name-link">post(String)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyGraphqlRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyGraphqlRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
@@ -13830,6 +13850,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html#post(java.util.function.UnaryOperator)" class="member-name-link">post(UnaryOperator&lt;ExtensionDraftBuilder&gt;)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html#post(java.util.function.UnaryOperator)" class="member-name-link">post(UnaryOperator&lt;ExtensionDraftBuilder&gt;)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsValidateRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsValidateRequestBuilder</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsByIDRequestBuilder.html#post(java.util.function.UnaryOperator)" class="member-name-link">post(UnaryOperator&lt;ExtensionUpdateBuilder&gt;)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsByIDRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsByIDRequestBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/client/ByProjectKeyExtensionsKeyByKeyRequestBuilder.html#post(java.util.function.UnaryOperator)" class="member-name-link">post(UnaryOperator&lt;ExtensionUpdateBuilder&gt;)</a> - Method in class com.commercetools.api.client.<a href="../com/commercetools/api/client/ByProjectKeyExtensionsKeyByKeyRequestBuilder.html" title="class in com.commercetools.api.client">ByProjectKeyExtensionsKeyByKeyRequestBuilder</a></dt>
@@ -14218,9 +14240,9 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="../com/commercetools/api/predicates/query/CollectionPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in class com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/CollectionPredicateBuilder.html" title="class in com.commercetools.api.predicates.query">CollectionPredicateBuilder</a></dt>
 <dd>&nbsp;</dd>
-<dt><a href="../com/commercetools/api/predicates/query/DateComparisonPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in class com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/DateComparisonPredicateBuilder.html" title="class in com.commercetools.api.predicates.query">DateComparisonPredicateBuilder</a></dt>
+<dt><a href="../com/commercetools/api/predicates/query/BooleanComparisonPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in class com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/BooleanComparisonPredicateBuilder.html" title="class in com.commercetools.api.predicates.query">BooleanComparisonPredicateBuilder</a></dt>
 <dd>&nbsp;</dd>
-<dt><a href="../com/commercetools/api/predicates/query/DateComparisonPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in class com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/DateComparisonPredicateBuilder.html" title="class in com.commercetools.api.predicates.query">DateComparisonPredicateBuilder</a></dt>
+<dt><a href="../com/commercetools/api/predicates/query/BooleanComparisonPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in class com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/BooleanComparisonPredicateBuilder.html" title="class in com.commercetools.api.predicates.query">BooleanComparisonPredicateBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="../com/commercetools/api/predicates/query/EmptyPredicateBuilder.html#predicate()" class="member-name-link">predicate()</a> - Method in interface com.commercetools.api.predicates.query.<a href="../com/commercetools/api/predicates/query/EmptyPredicateBuilder.html" title="interface in com.commercetools.api.predicates.query">EmptyPredicateBuilder</a></dt>
 <dd>&nbsp;</dd>
@@ -14792,6 +14814,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Value before the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomTypeChangeBuilder.html#previousValue(com.commercetools.history.models.common.CustomFields)" class="member-name-link">previousValue(CustomFields)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetItemShippingAddressCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html#previousValue(com.commercetools.history.models.common.CustomFields)" class="member-name-link">previousValue(CustomFields)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomTypeChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
@@ -15509,6 +15535,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html#previousValue(java.lang.Boolean)" class="member-name-link">previousValue(Boolean)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/ChangeSavedToLineItemChangeBuilder.html" title="class in com.commercetools.history.models.change">ChangeSavedToLineItemChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
 <dt><a href="../com/commercetools/history/models/change/SetIsValidChangeBuilder.html#previousValue(java.lang.Boolean)" class="member-name-link">previousValue(Boolean)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetIsValidChangeBuilder.html" title="class in com.commercetools.history.models.change">SetIsValidChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
@@ -15654,6 +15684,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Value before the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomFieldChangeBuilder.html#previousValue(java.lang.Object)" class="member-name-link">previousValue(Object)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetItemShippingAddressCustomFieldChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html#previousValue(java.lang.Object)" class="member-name-link">previousValue(Object)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomFieldChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomFieldChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
@@ -15846,6 +15880,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Value before the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetLocaleChangeBuilder.html#previousValue(java.lang.String)" class="member-name-link">previousValue(String)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetLocaleChangeBuilder.html" title="class in com.commercetools.history.models.change">SetLocaleChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html#previousValue(java.lang.String)" class="member-name-link">previousValue(String)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoInterfaceAccountChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoInterfaceAccountChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
@@ -16139,6 +16177,10 @@ loadScripts(document, 'script');</script>
 <div class="block">Value before the change.</div>
 </dd>
 <dt><a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomTypeChangeBuilder.html#previousValue(java.util.function.Function)" class="member-name-link">previousValue(Function&lt;CustomFieldsBuilder, CustomFieldsBuilder&gt;)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetItemShippingAddressCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetItemShippingAddressCustomTypeChangeBuilder</a></dt>
+<dd>
+<div class="block">Value before the change.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html#previousValue(java.util.function.Function)" class="member-name-link">previousValue(Function&lt;CustomFieldsBuilder, CustomFieldsBuilder&gt;)</a> - Method in class com.commercetools.history.models.change.<a href="../com/commercetools/history/models/change/SetMethodInfoCustomTypeChangeBuilder.html" title="class in com.commercetools.history.models.change">SetMethodInfoCustomTypeChangeBuilder</a></dt>
 <dd>
 <div class="block">Value before the change.</div>
 </dd>
@@ -18730,6 +18772,30 @@ loadScripts(document, 'script');</script>
 <dt><a href="../com/commercetools/importapi/models/importrequests/ProductDraftImportRequest.html#PRODUCT_DRAFT" class="member-name-link">PRODUCT_DRAFT</a> - Static variable in interface com.commercetools.importapi.models.importrequests.<a href="../com/commercetools/importapi/models/importrequests/ProductDraftImportRequest.html" title="interface in com.commercetools.importapi.models.importrequests">ProductDraftImportRequest</a></dt>
 <dd>
 <div class="block">discriminator value for ProductDraftImportRequest</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/common/AttributionSource.AttributionSourceEnum.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Enum constant in enum class com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/AttributionSource.AttributionSourceEnum.html" title="enum class in com.commercetools.api.models.common">AttributionSource.AttributionSourceEnum</a></dt>
+<dd>
+<div class="block">ProductEnrichmentAgent</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Enum constant in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html" title="enum class in com.commercetools.history.models.change_history">AttributionSource.AttributionSourceEnum</a></dt>
+<dd>
+<div class="block">ProductEnrichmentAgent</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Source.SourceEnum.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Enum constant in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Source.SourceEnum.html" title="enum class in com.commercetools.history.models.change_history">Source.SourceEnum</a></dt>
+<dd>
+<div class="block">ProductEnrichmentAgent</div>
+</dd>
+<dt><a href="../com/commercetools/api/models/common/AttributionSource.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Static variable in interface com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/AttributionSource.html" title="interface in com.commercetools.api.models.common">AttributionSource</a></dt>
+<dd>
+<div class="block">Resource was created or updated by Product Enrichment Agent.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Static variable in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.html" title="interface in com.commercetools.history.models.change_history">AttributionSource</a></dt>
+<dd>
+<div class="block">The change was made by the Product Enrichment Agent.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Source.html#PRODUCT_ENRICHMENT_AGENT" class="member-name-link">PRODUCT_ENRICHMENT_AGENT</a> - Static variable in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></dt>
+<dd>
+<div class="block">The change was made by the Product Enrichment Agent.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/message/ProductImageAddedMessage.html#PRODUCT_IMAGE_ADDED" class="member-name-link">PRODUCT_IMAGE_ADDED</a> - Static variable in interface com.commercetools.api.models.message.<a href="../com/commercetools/api/models/message/ProductImageAddedMessage.html" title="interface in com.commercetools.api.models.message">ProductImageAddedMessage</a></dt>
 <dd>
@@ -26409,9 +26475,25 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">PromotionsAgent</div>
 </dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a> - Enum constant in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.AttributionSourceEnum.html" title="enum class in com.commercetools.history.models.change_history">AttributionSource.AttributionSourceEnum</a></dt>
+<dd>
+<div class="block">PromotionsAgent</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Source.SourceEnum.html#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a> - Enum constant in enum class com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Source.SourceEnum.html" title="enum class in com.commercetools.history.models.change_history">Source.SourceEnum</a></dt>
+<dd>
+<div class="block">PromotionsAgent</div>
+</dd>
 <dt><a href="../com/commercetools/api/models/common/AttributionSource.html#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a> - Static variable in interface com.commercetools.api.models.common.<a href="../com/commercetools/api/models/common/AttributionSource.html" title="interface in com.commercetools.api.models.common">AttributionSource</a></dt>
 <dd>
 <div class="block">Resource was created or updated by Promotions Agent.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/AttributionSource.html#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a> - Static variable in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/AttributionSource.html" title="interface in com.commercetools.history.models.change_history">AttributionSource</a></dt>
+<dd>
+<div class="block">The change was made by the Promotions Agent.</div>
+</dd>
+<dt><a href="../com/commercetools/history/models/change_history/Source.html#PROMOTIONS_AGENT" class="member-name-link">PROMOTIONS_AGENT</a> - Static variable in interface com.commercetools.history.models.change_history.<a href="../com/commercetools/history/models/change_history/Source.html" title="interface in com.commercetools.history.models.change_history">Source</a></dt>
+<dd>
+<div class="block">The change was made by the Promotions Agent.</div>
 </dd>
 <dt><a href="../com/commercetools/api/models/agent/AgentResponsesPayloadBuilder.html#prompt(java.lang.String)" class="member-name-link">prompt(String)</a> - Method in class com.commercetools.api.models.agent.<a href="../com/commercetools/api/models/agent/AgentResponsesPayloadBuilder.html" title="class in com.commercetools.api.models.agent">AgentResponsesPayloadBuilder</a></dt>
 <dd>

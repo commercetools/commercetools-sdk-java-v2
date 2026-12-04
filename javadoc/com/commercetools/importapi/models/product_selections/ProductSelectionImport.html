@@ -269,7 +269,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <h3>getAssignments</h3>
 <div class="member-signature"><span class="annotations">@Valid
 </span><span class="return-type">@Valid <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="ProductSelectionAssignment.html" title="interface in com.commercetools.importapi.models.product_selections">ProductSelectionAssignment</a>&gt;</span>&nbsp;<span class="element-name">getAssignments</span>()</div>
-<div class="block"><p>List of product assignments.</p></div>
+<div class="block"><p>List of product assignments.</p>
+  <p>When updating an existing ProductSelection, the imported list becomes the complete set of assignments, and Products omitted from the list are removed from the ProductSelection. If this field is omitted, the existing assignments are not changed.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>assignments</dd>
@@ -326,7 +327,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAssignments(com.commercetools.importapi.models.product_selections.ProductSelectionAssignment...)">
 <h3>setAssignments</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAssignments</span><wbr><span class="parameters">(<a href="ProductSelectionAssignment.html" title="interface in com.commercetools.importapi.models.product_selections">ProductSelectionAssignment</a>...&nbsp;assignments)</span></div>
-<div class="block"><p>List of product assignments.</p></div>
+<div class="block"><p>List of product assignments.</p>
+  <p>When updating an existing ProductSelection, the imported list becomes the complete set of assignments, and Products omitted from the list are removed from the ProductSelection. If this field is omitted, the existing assignments are not changed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>assignments</code> - values to be set</dd>
@@ -337,7 +339,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setAssignments(java.util.List)">
 <h3>setAssignments</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setAssignments</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="ProductSelectionAssignment.html" title="interface in com.commercetools.importapi.models.product_selections">ProductSelectionAssignment</a>&gt;&nbsp;assignments)</span></div>
-<div class="block"><p>List of product assignments.</p></div>
+<div class="block"><p>List of product assignments.</p>
+  <p>When updating an existing ProductSelection, the imported list becomes the complete set of assignments, and Products omitted from the list are removed from the ProductSelection. If this field is omitted, the existing assignments are not changed.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>assignments</code> - values to be set</dd>

@@ -62,7 +62,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p>Natural-language description of the desired Cart or Quote Request, such as the body of an email or a note. Required if no file is attached.</p>
+     *  <p>Natural-language description of the entity to create, such as the body of an email or a note. Required if no file is attached. For a Shopping List, the name of the list must be stated in either the prompt or an attached file.</p>
      * @param prompt value to be set
      * @return Builder
      */
@@ -73,7 +73,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param builder function to build the businessUnit value
      * @return Builder
      */
@@ -87,7 +87,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param builder function to build the businessUnit value
      * @return Builder
      */
@@ -100,7 +100,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param businessUnit value to be set
      * @return Builder
      */
@@ -112,7 +112,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param builder function to build the store value
      * @return Builder
      */
@@ -124,7 +124,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param builder function to build the store value
      * @return Builder
      */
@@ -136,7 +136,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @param store value to be set
      * @return Builder
      */
@@ -166,7 +166,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p>Natural-language description of the desired Cart or Quote Request, such as the body of an email or a note. Required if no file is attached.</p>
+     *  <p>Natural-language description of the entity to create, such as the body of an email or a note. Required if no file is attached. For a Shopping List, the name of the list must be stated in either the prompt or an attached file.</p>
      * @return prompt
      */
 
@@ -176,7 +176,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @return businessUnit
      */
 
@@ -186,7 +186,7 @@ public class AgentResponsesPayloadBuilder implements Builder<AgentResponsesPaylo
     }
 
     /**
-     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, the Intake Agent resolves it from the input.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Store</a> to use for the request. If omitted, Intake resolves it from the input.</p>
      * @return store
      */
 

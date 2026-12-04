@@ -95,6 +95,8 @@ public class CartImpl implements Cart, ModelBase {
 
     private java.util.List<com.commercetools.api.models.cart.DirectDiscount> directDiscounts;
 
+    private Boolean directDiscountsIgnoreCartDiscounts;
+
     private java.util.List<com.commercetools.api.models.cart_discount.CartDiscountReference> refusedGifts;
 
     private com.commercetools.api.models.order.PaymentInfo paymentInfo;
@@ -106,6 +108,8 @@ public class CartImpl implements Cart, ModelBase {
     private com.commercetools.api.models.cart.CartOrigin origin;
 
     private com.commercetools.api.models.type.CustomFields custom;
+
+    private com.commercetools.api.models.cart.RecurringPaymentConfiguration recurringPaymentConfiguration;
 
     private com.commercetools.api.models.cart.DiscountTypeCombination discountTypeCombination;
 
@@ -159,11 +163,13 @@ public class CartImpl implements Cart, ModelBase {
             @JsonProperty("itemShippingAddresses") final java.util.List<com.commercetools.api.models.common.Address> itemShippingAddresses,
             @JsonProperty("discountCodes") final java.util.List<com.commercetools.api.models.cart.DiscountCodeInfo> discountCodes,
             @JsonProperty("directDiscounts") final java.util.List<com.commercetools.api.models.cart.DirectDiscount> directDiscounts,
+            @JsonProperty("directDiscountsIgnoreCartDiscounts") final Boolean directDiscountsIgnoreCartDiscounts,
             @JsonProperty("refusedGifts") final java.util.List<com.commercetools.api.models.cart_discount.CartDiscountReference> refusedGifts,
             @JsonProperty("paymentInfo") final com.commercetools.api.models.order.PaymentInfo paymentInfo,
             @JsonProperty("country") final String country, @JsonProperty("locale") final String locale,
             @JsonProperty("origin") final com.commercetools.api.models.cart.CartOrigin origin,
             @JsonProperty("custom") final com.commercetools.api.models.type.CustomFields custom,
+            @JsonProperty("recurringPaymentConfiguration") final com.commercetools.api.models.cart.RecurringPaymentConfiguration recurringPaymentConfiguration,
             @JsonProperty("discountTypeCombination") final com.commercetools.api.models.cart.DiscountTypeCombination discountTypeCombination,
             @JsonProperty("lock") final com.commercetools.api.models.cart.CartLock lock,
             @JsonProperty("deleteDaysAfterLastModification") final Integer deleteDaysAfterLastModification,
@@ -207,12 +213,14 @@ public class CartImpl implements Cart, ModelBase {
         this.itemShippingAddresses = itemShippingAddresses;
         this.discountCodes = discountCodes;
         this.directDiscounts = directDiscounts;
+        this.directDiscountsIgnoreCartDiscounts = directDiscountsIgnoreCartDiscounts;
         this.refusedGifts = refusedGifts;
         this.paymentInfo = paymentInfo;
         this.country = country;
         this.locale = locale;
         this.origin = origin;
         this.custom = custom;
+        this.recurringPaymentConfiguration = recurringPaymentConfiguration;
         this.discountTypeCombination = discountTypeCombination;
         this.lock = lock;
         this.deleteDaysAfterLastModification = deleteDaysAfterLastModification;
@@ -513,7 +521,8 @@ public class CartImpl implements Cart, ModelBase {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      */
 
     public java.util.List<com.commercetools.api.models.cart.DiscountCodeInfo> getDiscountCodes() {
@@ -521,11 +530,23 @@ public class CartImpl implements Cart, ModelBase {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      */
 
     public java.util.List<com.commercetools.api.models.cart.DirectDiscount> getDirectDiscounts() {
         return this.directDiscounts;
+    }
+
+    /**
+     *  <ul>
+     *   <li>If <code>true</code>, only <a href="https://docs.commercetools.com/apis/ctp:api:type:DirectDiscount" rel="nofollow">Direct Discounts</a> apply to the Cart. Matching <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">Cart Discounts</a> are ignored, and Discount Codes cannot be added.</li>
+     *   <li>If <code>false</code>, Cart Discounts, Discount Codes, and Direct Discounts apply to the Cart.</li>
+     *  </ul>
+     */
+
+    public Boolean getDirectDiscountsIgnoreCartDiscounts() {
+        return this.directDiscountsIgnoreCartDiscounts;
     }
 
     /**
@@ -574,6 +595,14 @@ public class CartImpl implements Cart, ModelBase {
 
     public com.commercetools.api.models.type.CustomFields getCustom() {
         return this.custom;
+    }
+
+    /**
+     *  <p>Determines how the Orders generated by a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">RecurringOrder</a> based on this Cart are paid for. Only evaluated on Carts with the <code>RecurringOrder</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:CartOrigin" rel="nofollow">CartOrigin</a>.</p>
+     */
+
+    public com.commercetools.api.models.cart.RecurringPaymentConfiguration getRecurringPaymentConfiguration() {
+        return this.recurringPaymentConfiguration;
     }
 
     /**
@@ -808,6 +837,10 @@ public class CartImpl implements Cart, ModelBase {
         this.directDiscounts = directDiscounts;
     }
 
+    public void setDirectDiscountsIgnoreCartDiscounts(final Boolean directDiscountsIgnoreCartDiscounts) {
+        this.directDiscountsIgnoreCartDiscounts = directDiscountsIgnoreCartDiscounts;
+    }
+
     public void setRefusedGifts(
             final com.commercetools.api.models.cart_discount.CartDiscountReference... refusedGifts) {
         this.refusedGifts = new ArrayList<>(Arrays.asList(refusedGifts));
@@ -836,6 +869,11 @@ public class CartImpl implements Cart, ModelBase {
 
     public void setCustom(final com.commercetools.api.models.type.CustomFields custom) {
         this.custom = custom;
+    }
+
+    public void setRecurringPaymentConfiguration(
+            final com.commercetools.api.models.cart.RecurringPaymentConfiguration recurringPaymentConfiguration) {
+        this.recurringPaymentConfiguration = recurringPaymentConfiguration;
     }
 
     public void setDiscountTypeCombination(
@@ -917,12 +955,14 @@ public class CartImpl implements Cart, ModelBase {
                 .append(itemShippingAddresses, that.itemShippingAddresses)
                 .append(discountCodes, that.discountCodes)
                 .append(directDiscounts, that.directDiscounts)
+                .append(directDiscountsIgnoreCartDiscounts, that.directDiscountsIgnoreCartDiscounts)
                 .append(refusedGifts, that.refusedGifts)
                 .append(paymentInfo, that.paymentInfo)
                 .append(country, that.country)
                 .append(locale, that.locale)
                 .append(origin, that.origin)
                 .append(custom, that.custom)
+                .append(recurringPaymentConfiguration, that.recurringPaymentConfiguration)
                 .append(discountTypeCombination, that.discountTypeCombination)
                 .append(lock, that.lock)
                 .append(deleteDaysAfterLastModification, that.deleteDaysAfterLastModification)
@@ -966,12 +1006,14 @@ public class CartImpl implements Cart, ModelBase {
                 .append(itemShippingAddresses, that.itemShippingAddresses)
                 .append(discountCodes, that.discountCodes)
                 .append(directDiscounts, that.directDiscounts)
+                .append(directDiscountsIgnoreCartDiscounts, that.directDiscountsIgnoreCartDiscounts)
                 .append(refusedGifts, that.refusedGifts)
                 .append(paymentInfo, that.paymentInfo)
                 .append(country, that.country)
                 .append(locale, that.locale)
                 .append(origin, that.origin)
                 .append(custom, that.custom)
+                .append(recurringPaymentConfiguration, that.recurringPaymentConfiguration)
                 .append(discountTypeCombination, that.discountTypeCombination)
                 .append(lock, that.lock)
                 .append(deleteDaysAfterLastModification, that.deleteDaysAfterLastModification)
@@ -1020,12 +1062,14 @@ public class CartImpl implements Cart, ModelBase {
                 .append(itemShippingAddresses)
                 .append(discountCodes)
                 .append(directDiscounts)
+                .append(directDiscountsIgnoreCartDiscounts)
                 .append(refusedGifts)
                 .append(paymentInfo)
                 .append(country)
                 .append(locale)
                 .append(origin)
                 .append(custom)
+                .append(recurringPaymentConfiguration)
                 .append(discountTypeCombination)
                 .append(lock)
                 .append(deleteDaysAfterLastModification)
@@ -1074,12 +1118,14 @@ public class CartImpl implements Cart, ModelBase {
                 .append("itemShippingAddresses", itemShippingAddresses)
                 .append("discountCodes", discountCodes)
                 .append("directDiscounts", directDiscounts)
+                .append("directDiscountsIgnoreCartDiscounts", directDiscountsIgnoreCartDiscounts)
                 .append("refusedGifts", refusedGifts)
                 .append("paymentInfo", paymentInfo)
                 .append("country", country)
                 .append("locale", locale)
                 .append("origin", origin)
                 .append("custom", custom)
+                .append("recurringPaymentConfiguration", recurringPaymentConfiguration)
                 .append("discountTypeCombination", discountTypeCombination)
                 .append("lock", lock)
                 .append("deleteDaysAfterLastModification", deleteDaysAfterLastModification)

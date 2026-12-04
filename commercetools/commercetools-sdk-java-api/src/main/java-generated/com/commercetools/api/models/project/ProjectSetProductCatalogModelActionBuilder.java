@@ -24,16 +24,11 @@ public class ProjectSetProductCatalogModelActionBuilder implements Builder<Proje
     private com.commercetools.api.models.project.ProductCatalogModel productCatalogModel;
 
     /**
-     *  <p>Configuration for the Product catalog model in the Project.</p>
-     *  <p>When set to <code>Classic</code>, Product Variants are embedded in the Product.</p>
-     *  <p>When set to <code>Modular</code>, Product Variants are managed as standalone entities. In this mode:</p>
+     *  <p>For each migration step, see:</p>
      *  <ul>
-     *   <li>Variant-related update actions on Products return a <code>400</code> error.</li>
-     *   <li>Products must be created without <code>masterVariant</code> and <code>variants</code>.</li>
-     *   <li>Products cannot be deleted while Variants reference them.</li>
-     *   <li>Products cannot be unpublished while they have published Variants.</li>
-     *   <li><span>Carts</span> read variant data from the Variant API instead of embedded Product Variants.</li>
-     *   <li><code>priceMode</code> on Products is set to <code>Standalone</code>.</li>
+     *   <li><span>Change Product Catalog Model to InMigration</span></li>
+     *   <li><span>Change Product Catalog Model to Modular</span></li>
+     *   <li><span>Rollback to Classic</span></li>
      *  </ul>
      * @param productCatalogModel value to be set
      * @return Builder
@@ -46,16 +41,11 @@ public class ProjectSetProductCatalogModelActionBuilder implements Builder<Proje
     }
 
     /**
-     *  <p>Configuration for the Product catalog model in the Project.</p>
-     *  <p>When set to <code>Classic</code>, Product Variants are embedded in the Product.</p>
-     *  <p>When set to <code>Modular</code>, Product Variants are managed as standalone entities. In this mode:</p>
+     *  <p>For each migration step, see:</p>
      *  <ul>
-     *   <li>Variant-related update actions on Products return a <code>400</code> error.</li>
-     *   <li>Products must be created without <code>masterVariant</code> and <code>variants</code>.</li>
-     *   <li>Products cannot be deleted while Variants reference them.</li>
-     *   <li>Products cannot be unpublished while they have published Variants.</li>
-     *   <li><span>Carts</span> read variant data from the Variant API instead of embedded Product Variants.</li>
-     *   <li><code>priceMode</code> on Products is set to <code>Standalone</code>.</li>
+     *   <li><span>Change Product Catalog Model to InMigration</span></li>
+     *   <li><span>Change Product Catalog Model to Modular</span></li>
+     *   <li><span>Rollback to Classic</span></li>
      *  </ul>
      * @return productCatalogModel
      */

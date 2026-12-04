@@ -18,7 +18,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import tools.jackson.databind.annotation.*;
 
 /**
- * ProjectSetProductCatalogModelAction
+ *  <p>Use this action to set the Product Catalog Model of a Project to <code>Classic</code>, <code>InMigration</code>, or <code>Modular</code> during a catalog migration, as described in the <span>Modular catalog migration guide</span>.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class ProjectSetProductCatalogModelActionImpl implements ProjectSetProductCatalogModelAction, ModelBase {
@@ -53,16 +53,11 @@ public class ProjectSetProductCatalogModelActionImpl implements ProjectSetProduc
     }
 
     /**
-     *  <p>Configuration for the Product catalog model in the Project.</p>
-     *  <p>When set to <code>Classic</code>, Product Variants are embedded in the Product.</p>
-     *  <p>When set to <code>Modular</code>, Product Variants are managed as standalone entities. In this mode:</p>
+     *  <p>For each migration step, see:</p>
      *  <ul>
-     *   <li>Variant-related update actions on Products return a <code>400</code> error.</li>
-     *   <li>Products must be created without <code>masterVariant</code> and <code>variants</code>.</li>
-     *   <li>Products cannot be deleted while Variants reference them.</li>
-     *   <li>Products cannot be unpublished while they have published Variants.</li>
-     *   <li><span>Carts</span> read variant data from the Variant API instead of embedded Product Variants.</li>
-     *   <li><code>priceMode</code> on Products is set to <code>Standalone</code>.</li>
+     *   <li><span>Change Product Catalog Model to InMigration</span></li>
+     *   <li><span>Change Product Catalog Model to Modular</span></li>
+     *   <li><span>Rollback to Classic</span></li>
      *  </ul>
      */
 

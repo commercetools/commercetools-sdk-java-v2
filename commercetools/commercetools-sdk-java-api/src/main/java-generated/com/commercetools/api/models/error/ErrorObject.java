@@ -160,6 +160,14 @@ public interface ErrorObject {
     }
 
     /**
+     * builder for missingShoppingListName subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentMissingShoppingListNameErrorBuilder missingShoppingListNameBuilder() {
+        return com.commercetools.api.models.agent.AgentMissingShoppingListNameErrorBuilder.of();
+    }
+
+    /**
      * builder for noLineItemsExtracted subtype
      * @return builder
      */
@@ -197,6 +205,14 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.agent.AgentQuoteRequestCreationFailedErrorBuilder quoteRequestCreationFailedBuilder() {
         return com.commercetools.api.models.agent.AgentQuoteRequestCreationFailedErrorBuilder.of();
+    }
+
+    /**
+     * builder for shoppingListCreationFailed subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentShoppingListCreationFailedErrorBuilder shoppingListCreationFailedBuilder() {
+        return com.commercetools.api.models.agent.AgentShoppingListCreationFailedErrorBuilder.of();
     }
 
     /**
@@ -277,14 +293,6 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.error.BulkOperationMaxItemsExceededErrorBuilder bulkOperationMaxItemsExceededBuilder() {
         return com.commercetools.api.models.error.BulkOperationMaxItemsExceededErrorBuilder.of();
-    }
-
-    /**
-     * builder for circularDependency subtype
-     * @return builder
-     */
-    public static com.commercetools.api.models.error.CircularDependencyErrorBuilder circularDependencyBuilder() {
-        return com.commercetools.api.models.error.CircularDependencyErrorBuilder.of();
     }
 
     /**
@@ -477,6 +485,14 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.error.ExtensionChainTooWideErrorBuilder extensionChainTooWideBuilder() {
         return com.commercetools.api.models.error.ExtensionChainTooWideErrorBuilder.of();
+    }
+
+    /**
+     * builder for extensionCircularDependency subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.ExtensionCircularDependencyErrorBuilder extensionCircularDependencyBuilder() {
+        return com.commercetools.api.models.error.ExtensionCircularDependencyErrorBuilder.of();
     }
 
     /**
@@ -693,14 +709,6 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.error.MaxStoreReferencesReachedErrorBuilder maxStoreReferencesReachedBuilder() {
         return com.commercetools.api.models.error.MaxStoreReferencesReachedErrorBuilder.of();
-    }
-
-    /**
-     * builder for missingDependency subtype
-     * @return builder
-     */
-    public static com.commercetools.api.models.error.MissingDependencyErrorBuilder missingDependencyBuilder() {
-        return com.commercetools.api.models.error.MissingDependencyErrorBuilder.of();
     }
 
     /**
@@ -949,6 +957,14 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.error.SyntaxErrorErrorBuilder syntaxErrorBuilder() {
         return com.commercetools.api.models.error.SyntaxErrorErrorBuilder.of();
+    }
+
+    /**
+     * builder for tooManyRequests subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.TooManyRequestsErrorBuilder tooManyRequestsBuilder() {
+        return com.commercetools.api.models.error.TooManyRequestsErrorBuilder.of();
     }
 
     /**

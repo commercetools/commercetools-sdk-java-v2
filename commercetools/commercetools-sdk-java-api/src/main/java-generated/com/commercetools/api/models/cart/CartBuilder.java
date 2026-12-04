@@ -133,6 +133,9 @@ public class CartBuilder implements Builder<Cart> {
 
     private java.util.List<com.commercetools.api.models.cart.DirectDiscount> directDiscounts;
 
+    @Nullable
+    private Boolean directDiscountsIgnoreCartDiscounts;
+
     private java.util.List<com.commercetools.api.models.cart_discount.CartDiscountReference> refusedGifts;
 
     @Nullable
@@ -148,6 +151,9 @@ public class CartBuilder implements Builder<Cart> {
 
     @Nullable
     private com.commercetools.api.models.type.CustomFields custom;
+
+    @Nullable
+    private com.commercetools.api.models.cart.RecurringPaymentConfiguration recurringPaymentConfiguration;
 
     @Nullable
     private com.commercetools.api.models.cart.DiscountTypeCombination discountTypeCombination;
@@ -1174,7 +1180,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param discountCodes value to be set
      * @return Builder
      */
@@ -1185,7 +1192,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param discountCodes value to be set
      * @return Builder
      */
@@ -1197,7 +1205,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param discountCodes value to be set
      * @return Builder
      */
@@ -1211,7 +1220,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param builder function to build the discountCodes value
      * @return Builder
      */
@@ -1226,7 +1236,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param builder function to build the discountCodes value
      * @return Builder
      */
@@ -1239,7 +1250,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param builder function to build the discountCodes value
      * @return Builder
      */
@@ -1250,7 +1262,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @param builder function to build the discountCodes value
      * @return Builder
      */
@@ -1261,7 +1274,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param directDiscounts value to be set
      * @return Builder
      */
@@ -1272,7 +1286,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param directDiscounts value to be set
      * @return Builder
      */
@@ -1284,7 +1299,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param directDiscounts value to be set
      * @return Builder
      */
@@ -1298,7 +1314,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param builder function to build the directDiscounts value
      * @return Builder
      */
@@ -1313,7 +1330,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param builder function to build the directDiscounts value
      * @return Builder
      */
@@ -1326,7 +1344,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param builder function to build the directDiscounts value
      * @return Builder
      */
@@ -1337,7 +1356,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @param builder function to build the directDiscounts value
      * @return Builder
      */
@@ -1345,6 +1365,20 @@ public class CartBuilder implements Builder<Cart> {
     public CartBuilder setDirectDiscounts(
             Function<com.commercetools.api.models.cart.DirectDiscountBuilder, com.commercetools.api.models.cart.DirectDiscount> builder) {
         return directDiscounts(builder.apply(com.commercetools.api.models.cart.DirectDiscountBuilder.of()));
+    }
+
+    /**
+     *  <ul>
+     *   <li>If <code>true</code>, only <a href="https://docs.commercetools.com/apis/ctp:api:type:DirectDiscount" rel="nofollow">Direct Discounts</a> apply to the Cart. Matching <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">Cart Discounts</a> are ignored, and Discount Codes cannot be added.</li>
+     *   <li>If <code>false</code>, Cart Discounts, Discount Codes, and Direct Discounts apply to the Cart.</li>
+     *  </ul>
+     * @param directDiscountsIgnoreCartDiscounts value to be set
+     * @return Builder
+     */
+
+    public CartBuilder directDiscountsIgnoreCartDiscounts(@Nullable final Boolean directDiscountsIgnoreCartDiscounts) {
+        this.directDiscountsIgnoreCartDiscounts = directDiscountsIgnoreCartDiscounts;
+        return this;
     }
 
     /**
@@ -1540,6 +1574,45 @@ public class CartBuilder implements Builder<Cart> {
 
     public CartBuilder custom(@Nullable final com.commercetools.api.models.type.CustomFields custom) {
         this.custom = custom;
+        return this;
+    }
+
+    /**
+     *  <p>Determines how the Orders generated by a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">RecurringOrder</a> based on this Cart are paid for. Only evaluated on Carts with the <code>RecurringOrder</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:CartOrigin" rel="nofollow">CartOrigin</a>.</p>
+     * @param builder function to build the recurringPaymentConfiguration value
+     * @return Builder
+     */
+
+    public CartBuilder recurringPaymentConfiguration(
+            Function<com.commercetools.api.models.cart.RecurringPaymentConfigurationBuilder, com.commercetools.api.models.cart.RecurringPaymentConfigurationBuilder> builder) {
+        this.recurringPaymentConfiguration = builder
+                .apply(com.commercetools.api.models.cart.RecurringPaymentConfigurationBuilder.of())
+                .build();
+        return this;
+    }
+
+    /**
+     *  <p>Determines how the Orders generated by a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">RecurringOrder</a> based on this Cart are paid for. Only evaluated on Carts with the <code>RecurringOrder</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:CartOrigin" rel="nofollow">CartOrigin</a>.</p>
+     * @param builder function to build the recurringPaymentConfiguration value
+     * @return Builder
+     */
+
+    public CartBuilder withRecurringPaymentConfiguration(
+            Function<com.commercetools.api.models.cart.RecurringPaymentConfigurationBuilder, com.commercetools.api.models.cart.RecurringPaymentConfiguration> builder) {
+        this.recurringPaymentConfiguration = builder
+                .apply(com.commercetools.api.models.cart.RecurringPaymentConfigurationBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Determines how the Orders generated by a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">RecurringOrder</a> based on this Cart are paid for. Only evaluated on Carts with the <code>RecurringOrder</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:CartOrigin" rel="nofollow">CartOrigin</a>.</p>
+     * @param recurringPaymentConfiguration value to be set
+     * @return Builder
+     */
+
+    public CartBuilder recurringPaymentConfiguration(
+            @Nullable final com.commercetools.api.models.cart.RecurringPaymentConfiguration recurringPaymentConfiguration) {
+        this.recurringPaymentConfiguration = recurringPaymentConfiguration;
         return this;
     }
 
@@ -2100,7 +2173,8 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Discount Codes applied to the Cart. A Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
+     *  <p>Discount Codes applied to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>directDiscounts</code> cannot have <code>discountCodes</code>.</p>
      * @return discountCodes
      */
 
@@ -2109,12 +2183,26 @@ public class CartBuilder implements Builder<Cart> {
     }
 
     /**
-     *  <p>Direct Discounts added to the Cart. A Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
+     *  <p>Direct Discounts added to the Cart.</p>
+     *  <p>If <code>directDiscountsIgnoreCartDiscounts</code> is <code>true</code>, a Cart that has <code>discountCodes</code> cannot have <code>directDiscounts</code>.</p>
      * @return directDiscounts
      */
 
     public java.util.List<com.commercetools.api.models.cart.DirectDiscount> getDirectDiscounts() {
         return this.directDiscounts;
+    }
+
+    /**
+     *  <ul>
+     *   <li>If <code>true</code>, only <a href="https://docs.commercetools.com/apis/ctp:api:type:DirectDiscount" rel="nofollow">Direct Discounts</a> apply to the Cart. Matching <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">Cart Discounts</a> are ignored, and Discount Codes cannot be added.</li>
+     *   <li>If <code>false</code>, Cart Discounts, Discount Codes, and Direct Discounts apply to the Cart.</li>
+     *  </ul>
+     * @return directDiscountsIgnoreCartDiscounts
+     */
+
+    @Nullable
+    public Boolean getDirectDiscountsIgnoreCartDiscounts() {
+        return this.directDiscountsIgnoreCartDiscounts;
     }
 
     /**
@@ -2173,6 +2261,16 @@ public class CartBuilder implements Builder<Cart> {
     @Nullable
     public com.commercetools.api.models.type.CustomFields getCustom() {
         return this.custom;
+    }
+
+    /**
+     *  <p>Determines how the Orders generated by a <a href="https://docs.commercetools.com/apis/ctp:api:type:RecurringOrder" rel="nofollow">RecurringOrder</a> based on this Cart are paid for. Only evaluated on Carts with the <code>RecurringOrder</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:CartOrigin" rel="nofollow">CartOrigin</a>.</p>
+     * @return recurringPaymentConfiguration
+     */
+
+    @Nullable
+    public com.commercetools.api.models.cart.RecurringPaymentConfiguration getRecurringPaymentConfiguration() {
+        return this.recurringPaymentConfiguration;
     }
 
     /**
@@ -2276,8 +2374,9 @@ public class CartBuilder implements Builder<Cart> {
             taxedShippingPrice, discountOnTotalPrice, taxMode, priceRoundingMode, taxRoundingMode, taxCalculationMode,
             inventoryMode, cartState, freezeStrategy, billingAddress, shippingAddress, shippingMode, shippingKey,
             shippingInfo, shippingRateInput, shippingCustomFields, shipping, itemShippingAddresses, discountCodes,
-            directDiscounts, refusedGifts, paymentInfo, country, locale, origin, custom, discountTypeCombination, lock,
-            deleteDaysAfterLastModification, purchaseOrderNumber, lastModifiedBy, createdBy, warnings);
+            directDiscounts, directDiscountsIgnoreCartDiscounts, refusedGifts, paymentInfo, country, locale, origin,
+            custom, recurringPaymentConfiguration, discountTypeCombination, lock, deleteDaysAfterLastModification,
+            purchaseOrderNumber, lastModifiedBy, createdBy, warnings);
     }
 
     /**
@@ -2290,8 +2389,9 @@ public class CartBuilder implements Builder<Cart> {
             taxedShippingPrice, discountOnTotalPrice, taxMode, priceRoundingMode, taxRoundingMode, taxCalculationMode,
             inventoryMode, cartState, freezeStrategy, billingAddress, shippingAddress, shippingMode, shippingKey,
             shippingInfo, shippingRateInput, shippingCustomFields, shipping, itemShippingAddresses, discountCodes,
-            directDiscounts, refusedGifts, paymentInfo, country, locale, origin, custom, discountTypeCombination, lock,
-            deleteDaysAfterLastModification, purchaseOrderNumber, lastModifiedBy, createdBy, warnings);
+            directDiscounts, directDiscountsIgnoreCartDiscounts, refusedGifts, paymentInfo, country, locale, origin,
+            custom, recurringPaymentConfiguration, discountTypeCombination, lock, deleteDaysAfterLastModification,
+            purchaseOrderNumber, lastModifiedBy, createdBy, warnings);
     }
 
     /**
@@ -2345,12 +2445,14 @@ public class CartBuilder implements Builder<Cart> {
         builder.itemShippingAddresses = template.getItemShippingAddresses();
         builder.discountCodes = template.getDiscountCodes();
         builder.directDiscounts = template.getDirectDiscounts();
+        builder.directDiscountsIgnoreCartDiscounts = template.getDirectDiscountsIgnoreCartDiscounts();
         builder.refusedGifts = template.getRefusedGifts();
         builder.paymentInfo = template.getPaymentInfo();
         builder.country = template.getCountry();
         builder.locale = template.getLocale();
         builder.origin = template.getOrigin();
         builder.custom = template.getCustom();
+        builder.recurringPaymentConfiguration = template.getRecurringPaymentConfiguration();
         builder.discountTypeCombination = template.getDiscountTypeCombination();
         builder.lock = template.getLock();
         builder.deleteDaysAfterLastModification = template.getDeleteDaysAfterLastModification();

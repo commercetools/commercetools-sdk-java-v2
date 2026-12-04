@@ -43,6 +43,10 @@ public class ErrorObjectBuilder {
         return com.commercetools.api.models.agent.AgentMissingEntityTypeErrorBuilder.of();
     }
 
+    public com.commercetools.api.models.agent.AgentMissingShoppingListNameErrorBuilder missingShoppingListNameBuilder() {
+        return com.commercetools.api.models.agent.AgentMissingShoppingListNameErrorBuilder.of();
+    }
+
     public com.commercetools.api.models.agent.AgentNoLineItemsExtractedErrorBuilder noLineItemsExtractedBuilder() {
         return com.commercetools.api.models.agent.AgentNoLineItemsExtractedErrorBuilder.of();
     }
@@ -61,6 +65,10 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.agent.AgentQuoteRequestCreationFailedErrorBuilder quoteRequestCreationFailedBuilder() {
         return com.commercetools.api.models.agent.AgentQuoteRequestCreationFailedErrorBuilder.of();
+    }
+
+    public com.commercetools.api.models.agent.AgentShoppingListCreationFailedErrorBuilder shoppingListCreationFailedBuilder() {
+        return com.commercetools.api.models.agent.AgentShoppingListCreationFailedErrorBuilder.of();
     }
 
     public com.commercetools.api.models.agent.AgentStoreAmbiguousErrorBuilder storeAmbiguousBuilder() {
@@ -101,10 +109,6 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.error.BulkOperationMaxItemsExceededErrorBuilder bulkOperationMaxItemsExceededBuilder() {
         return com.commercetools.api.models.error.BulkOperationMaxItemsExceededErrorBuilder.of();
-    }
-
-    public com.commercetools.api.models.error.CircularDependencyErrorBuilder circularDependencyBuilder() {
-        return com.commercetools.api.models.error.CircularDependencyErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.ConcurrentModificationErrorBuilder concurrentModificationBuilder() {
@@ -201,6 +205,10 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.error.ExtensionChainTooWideErrorBuilder extensionChainTooWideBuilder() {
         return com.commercetools.api.models.error.ExtensionChainTooWideErrorBuilder.of();
+    }
+
+    public com.commercetools.api.models.error.ExtensionCircularDependencyErrorBuilder extensionCircularDependencyBuilder() {
+        return com.commercetools.api.models.error.ExtensionCircularDependencyErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.ExtensionDependencyExistsErrorBuilder extensionDependencyExistsBuilder() {
@@ -309,10 +317,6 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.error.MaxStoreReferencesReachedErrorBuilder maxStoreReferencesReachedBuilder() {
         return com.commercetools.api.models.error.MaxStoreReferencesReachedErrorBuilder.of();
-    }
-
-    public com.commercetools.api.models.error.MissingDependencyErrorBuilder missingDependencyBuilder() {
-        return com.commercetools.api.models.error.MissingDependencyErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.MissingRoleOnChannelErrorBuilder missingRoleOnChannelBuilder() {
@@ -437,6 +441,10 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.error.SyntaxErrorErrorBuilder syntaxErrorBuilder() {
         return com.commercetools.api.models.error.SyntaxErrorErrorBuilder.of();
+    }
+
+    public com.commercetools.api.models.error.TooManyRequestsErrorBuilder tooManyRequestsBuilder() {
+        return com.commercetools.api.models.error.TooManyRequestsErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.UnauthorizedErrorBuilder unauthorizedBuilder() {

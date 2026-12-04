@@ -41,7 +41,7 @@ public class AWSLambdaDestinationBuilder implements Builder<AWSLambdaDestination
     }
 
     /**
-     *  <p>Partially hidden on retrieval for security reasons.</p>
+     *  <p>AWS access key ID.</p>
      * @param accessKey value to be set
      * @return Builder
      */
@@ -72,7 +72,7 @@ public class AWSLambdaDestinationBuilder implements Builder<AWSLambdaDestination
     }
 
     /**
-     *  <p>Partially hidden on retrieval for security reasons.</p>
+     *  <p>AWS access key ID.</p>
      * @return accessKey
      */
 

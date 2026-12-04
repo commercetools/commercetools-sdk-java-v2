@@ -152,6 +152,14 @@ public interface Message {
     }
 
     /**
+     * builder for cartInvalidState subtype
+     * @return builder
+     */
+    public static com.commercetools.checkout.models.responses.CartInvalidStateErrorBuilder cartInvalidStateBuilder() {
+        return com.commercetools.checkout.models.responses.CartInvalidStateErrorBuilder.of();
+    }
+
+    /**
      * builder for cartNotFound subtype
      * @return builder
      */

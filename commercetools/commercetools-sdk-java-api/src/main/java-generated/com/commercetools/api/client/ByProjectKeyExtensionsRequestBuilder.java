@@ -38,6 +38,10 @@ public class ByProjectKeyExtensionsRequestBuilder implements ByProjectKeyExtensi
         return post(op.apply(com.commercetools.api.models.extension.ExtensionDraftBuilder.of()).build());
     }
 
+    public ByProjectKeyExtensionsValidateRequestBuilder validate() {
+        return new ByProjectKeyExtensionsValidateRequestBuilder(apiHttpClient, projectKey);
+    }
+
     public ByProjectKeyExtensionsKeyByKeyRequestBuilder withKey(String key) {
         return new ByProjectKeyExtensionsKeyByKeyRequestBuilder(apiHttpClient, projectKey, key);
     }

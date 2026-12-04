@@ -67,7 +67,7 @@ public class AWSLambdaDestinationImpl implements AWSLambdaDestination, ModelBase
     }
 
     /**
-     *  <p>Partially hidden on retrieval for security reasons.</p>
+     *  <p>AWS access key ID.</p>
      */
 
     public String getAccessKey() {

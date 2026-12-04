@@ -31,6 +31,10 @@ public class MessageBuilder {
         return com.commercetools.checkout.models.responses.CartEmptyBuilder.of();
     }
 
+    public com.commercetools.checkout.models.responses.CartInvalidStateErrorBuilder cartInvalidStateBuilder() {
+        return com.commercetools.checkout.models.responses.CartInvalidStateErrorBuilder.of();
+    }
+
     public com.commercetools.checkout.models.responses.CartNotFoundBuilder cartNotFoundBuilder() {
         return com.commercetools.checkout.models.responses.CartNotFoundBuilder.of();
     }

@@ -48,7 +48,7 @@ public interface AWSLambdaDestination extends ExtensionDestination {
     public String getArn();
 
     /**
-     *  <p>Partially hidden on retrieval for security reasons.</p>
+     *  <p>AWS access key ID.</p>
      * @return accessKey
      */
     @NotNull
@@ -71,7 +71,7 @@ public interface AWSLambdaDestination extends ExtensionDestination {
     public void setArn(final String arn);
 
     /**
-     *  <p>Partially hidden on retrieval for security reasons.</p>
+     *  <p>AWS access key ID.</p>
      * @param accessKey value to be set
      */
 

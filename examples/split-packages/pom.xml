@@ -83,5 +83,10 @@
             <version>5.7.2</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>com.commercetools.sdk</groupId>
+            <artifactId>commercetools-sdk-java-api-models_warning</artifactId>
+            <version>${commercetools.version}</version>
+        </dependency>
     </dependencies>
 </project>

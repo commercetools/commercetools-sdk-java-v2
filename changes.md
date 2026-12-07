@@ -55,6 +55,14 @@
 - added method `apiRoot.withProjectKey().extensions().validate().post()`
 </details>
 
+
+<details>
+<summary>Removed Enum(s)</summary>
+
+- :warning: removed enum `product-tailoring` from type `ResourceTypeId`
+- :warning: removed enum `reservation` from type `ResourceTypeId`
+</details>
+
 **History changes**
 
 <details>

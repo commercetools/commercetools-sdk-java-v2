@@ -120,6 +120,7 @@ public class DiscountCodeImportImpl implements DiscountCodeImport, ModelBase {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      */
 
     public java.util.List<com.commercetools.importapi.models.common.CartDiscountKeyReference> getCartDiscounts() {

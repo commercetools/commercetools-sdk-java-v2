@@ -76,6 +76,21 @@ public class LineItemImportDraftQueryBuilderDsl {
             LineItemImportDraftQueryBuilderDsl::of);
     }
 
+    public StringComparisonPredicateBuilder<LineItemImportDraftQueryBuilderDsl> priceMode() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("priceMode")),
+            p -> new CombinationQueryPredicate<>(p, LineItemImportDraftQueryBuilderDsl::of));
+    }
+
+    public CombinationQueryPredicate<LineItemImportDraftQueryBuilderDsl> totalPrice(
+            Function<com.commercetools.api.predicates.query.common.MoneyQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.common.MoneyQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("totalPrice"))
+                    .inner(fn.apply(com.commercetools.api.predicates.query.common.MoneyQueryBuilderDsl.of())),
+            LineItemImportDraftQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<LineItemImportDraftQueryBuilderDsl> distributionChannel(
             Function<com.commercetools.api.predicates.query.channel.ChannelResourceIdentifierQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.channel.ChannelResourceIdentifierQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

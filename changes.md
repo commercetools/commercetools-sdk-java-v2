@@ -32,6 +32,8 @@
 - added property `shoppingList` to type `AgentResponsesRequest`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessage`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessagePayload`
+- added property `priceMode` to type `LineItemImportDraft`
+- added property `totalPrice` to type `LineItemImportDraft`
 </details>
 
 

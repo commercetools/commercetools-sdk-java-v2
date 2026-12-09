@@ -71,6 +71,9 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
     @Nullable
     private java.time.ZonedDateTime validUntil;
 
+    @Nullable
+    private com.commercetools.api.models.type.CustomFields custom;
+
     /**
      *  <p>Unique identifier of the ProductDiscount.</p>
      * @param id value to be set
@@ -414,6 +417,41 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
     }
 
     /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @param builder function to build the custom value
+     * @return Builder
+     */
+
+    public ProductDiscountBuilder custom(
+            Function<com.commercetools.api.models.type.CustomFieldsBuilder, com.commercetools.api.models.type.CustomFieldsBuilder> builder) {
+        this.custom = builder.apply(com.commercetools.api.models.type.CustomFieldsBuilder.of()).build();
+        return this;
+    }
+
+    /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @param builder function to build the custom value
+     * @return Builder
+     */
+
+    public ProductDiscountBuilder withCustom(
+            Function<com.commercetools.api.models.type.CustomFieldsBuilder, com.commercetools.api.models.type.CustomFields> builder) {
+        this.custom = builder.apply(com.commercetools.api.models.type.CustomFieldsBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @param custom value to be set
+     * @return Builder
+     */
+
+    public ProductDiscountBuilder custom(@Nullable final com.commercetools.api.models.type.CustomFields custom) {
+        this.custom = custom;
+        return this;
+    }
+
+    /**
      *  <p>Unique identifier of the ProductDiscount.</p>
      * @return id
      */
@@ -564,6 +602,16 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
     }
 
     /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @return custom
+     */
+
+    @Nullable
+    public com.commercetools.api.models.type.CustomFields getCustom() {
+        return this.custom;
+    }
+
+    /**
      * builds ProductDiscount with checking for non-null required values
      * @return ProductDiscount
      */
@@ -579,7 +627,7 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
         Objects.requireNonNull(isActive, ProductDiscount.class + ": isActive is missing");
         Objects.requireNonNull(references, ProductDiscount.class + ": references is missing");
         return new ProductDiscountImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, key,
-            description, value, predicate, sortOrder, isActive, references, validFrom, validUntil);
+            description, value, predicate, sortOrder, isActive, references, validFrom, validUntil, custom);
     }
 
     /**
@@ -588,7 +636,7 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
      */
     public ProductDiscount buildUnchecked() {
         return new ProductDiscountImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, key,
-            description, value, predicate, sortOrder, isActive, references, validFrom, validUntil);
+            description, value, predicate, sortOrder, isActive, references, validFrom, validUntil, custom);
     }
 
     /**
@@ -622,6 +670,7 @@ public class ProductDiscountBuilder implements Builder<ProductDiscount> {
         builder.references = template.getReferences();
         builder.validFrom = template.getValidFrom();
         builder.validUntil = template.getValidUntil();
+        builder.custom = template.getCustom();
         return builder;
     }
 

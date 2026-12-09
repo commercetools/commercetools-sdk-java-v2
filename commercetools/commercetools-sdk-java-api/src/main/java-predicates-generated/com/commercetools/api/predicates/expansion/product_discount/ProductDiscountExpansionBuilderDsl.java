@@ -48,4 +48,9 @@ public class ProductDiscountExpansionBuilderDsl implements ExpansionDsl {
         return com.commercetools.api.predicates.expansion.common.ReferenceExpansionBuilderDsl
                 .of(appendOne(path, "references[" + index + "]"));
     }
+
+    public com.commercetools.api.predicates.expansion.type.CustomFieldsExpansionBuilderDsl custom() {
+        return com.commercetools.api.predicates.expansion.type.CustomFieldsExpansionBuilderDsl
+                .of(appendOne(path, "custom"));
+    }
 }

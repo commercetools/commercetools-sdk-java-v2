@@ -31,6 +31,14 @@ public class ProductDiscountUpdateActionBuilder {
         return com.commercetools.api.models.product_discount.ProductDiscountChangeValueActionBuilder.of();
     }
 
+    public com.commercetools.api.models.product_discount.ProductDiscountSetCustomFieldActionBuilder setCustomFieldBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountSetCustomFieldActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.product_discount.ProductDiscountSetCustomTypeActionBuilder setCustomTypeBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountSetCustomTypeActionBuilder.of();
+    }
+
     public com.commercetools.api.models.product_discount.ProductDiscountSetDescriptionActionBuilder setDescriptionBuilder() {
         return com.commercetools.api.models.product_discount.ProductDiscountSetDescriptionActionBuilder.of();
     }

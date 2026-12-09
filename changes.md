@@ -7,6 +7,8 @@
 - added type `AgentShoppingListUnresolvedError`
 - added type `GraphQLAgentMissingCurrencyError`
 - added type `GraphQLAgentShoppingListUnresolvedError`
+- added type `ProductDiscountSetCustomFieldAction`
+- added type `ProductDiscountSetCustomTypeAction`
 </details>
 
 
@@ -34,6 +36,8 @@
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessagePayload`
 - added property `priceMode` to type `LineItemImportDraft`
 - added property `totalPrice` to type `LineItemImportDraft`
+- added property `custom` to type `ProductDiscount`
+- added property `custom` to type `ProductDiscountDraft`
 </details>
 
 
@@ -41,6 +45,21 @@
 <summary>Changed Property(s)</summary>
 
 - :warning: changed property `count` of type `ReviewRatingStatistics` from type `integer` to `number`
+</details>
+
+
+<details>
+<summary>Added Enum(s)</summary>
+
+- added enum `product-discount` to type `ResourceTypeId`
+</details>
+
+
+<details>
+<summary>Removed Enum(s)</summary>
+
+- :warning: removed enum `product-tailoring` from type `ResourceTypeId`
+- :warning: removed enum `reservation` from type `ResourceTypeId`
 </details>
 
 
@@ -55,14 +74,6 @@
 <summary>Added Method(s)</summary>
 
 - added method `apiRoot.withProjectKey().extensions().validate().post()`
-</details>
-
-
-<details>
-<summary>Removed Enum(s)</summary>
-
-- :warning: removed enum `product-tailoring` from type `ResourceTypeId`
-- :warning: removed enum `reservation` from type `ResourceTypeId`
 </details>
 
 **Import changes**

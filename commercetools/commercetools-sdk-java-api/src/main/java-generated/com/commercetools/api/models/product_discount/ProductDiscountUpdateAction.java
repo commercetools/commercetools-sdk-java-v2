@@ -102,6 +102,22 @@ public interface ProductDiscountUpdateAction
     }
 
     /**
+     * builder for setCustomField subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.product_discount.ProductDiscountSetCustomFieldActionBuilder setCustomFieldBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountSetCustomFieldActionBuilder.of();
+    }
+
+    /**
+     * builder for setCustomType subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.product_discount.ProductDiscountSetCustomTypeActionBuilder setCustomTypeBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountSetCustomTypeActionBuilder.of();
+    }
+
+    /**
      * builder for setDescription subtype
      * @return builder
      */

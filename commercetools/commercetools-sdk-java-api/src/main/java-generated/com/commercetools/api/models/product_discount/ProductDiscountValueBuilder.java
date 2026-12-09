@@ -19,6 +19,10 @@ public class ProductDiscountValueBuilder {
         return com.commercetools.api.models.product_discount.ProductDiscountValueExternalBuilder.of();
     }
 
+    public com.commercetools.api.models.product_discount.ProductDiscountValueFixedBuilder fixedBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountValueFixedBuilder.of();
+    }
+
     public com.commercetools.api.models.product_discount.ProductDiscountValueRelativeBuilder relativeBuilder() {
         return com.commercetools.api.models.product_discount.ProductDiscountValueRelativeBuilder.of();
     }

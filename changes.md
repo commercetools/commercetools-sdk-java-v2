@@ -7,6 +7,8 @@
 - added type `AgentShoppingListUnresolvedError`
 - added type `GraphQLAgentMissingCurrencyError`
 - added type `GraphQLAgentShoppingListUnresolvedError`
+- added type `ProductDiscountValueFixed`
+- added type `ProductDiscountValueFixedDraft`
 - added type `ProductDiscountSetCustomFieldAction`
 - added type `ProductDiscountSetCustomTypeAction`
 </details>

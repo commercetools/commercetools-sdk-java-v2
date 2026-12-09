@@ -291,6 +291,10 @@ public class GraphQLErrorObjectBuilder {
         return com.commercetools.api.models.error.GraphQLInvalidTokenErrorBuilder.of();
     }
 
+    public com.commercetools.api.models.error.GraphQLLanguageNotConfiguredErrorBuilder languageNotConfiguredBuilder() {
+        return com.commercetools.api.models.error.GraphQLLanguageNotConfiguredErrorBuilder.of();
+    }
+
     public com.commercetools.api.models.error.GraphQLLanguageUsedInStoresErrorBuilder languageUsedInStoresBuilder() {
         return com.commercetools.api.models.error.GraphQLLanguageUsedInStoresErrorBuilder.of();
     }
@@ -425,6 +429,10 @@ public class GraphQLErrorObjectBuilder {
 
     public com.commercetools.api.models.error.GraphQLSearchFacetPathNotFoundErrorBuilder searchFacetPathNotFoundBuilder() {
         return com.commercetools.api.models.error.GraphQLSearchFacetPathNotFoundErrorBuilder.of();
+    }
+
+    public com.commercetools.api.models.error.GraphQLSearchFeatureNotEnabledErrorBuilder searchFeatureNotEnabledBuilder() {
+        return com.commercetools.api.models.error.GraphQLSearchFeatureNotEnabledErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.GraphQLSearchIndexingInProgressErrorBuilder searchIndexingInProgressBuilder() {

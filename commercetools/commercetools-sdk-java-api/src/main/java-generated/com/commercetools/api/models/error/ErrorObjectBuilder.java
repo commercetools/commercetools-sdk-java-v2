@@ -295,6 +295,10 @@ public class ErrorObjectBuilder {
         return com.commercetools.api.models.error.InvalidTokenErrorBuilder.of();
     }
 
+    public com.commercetools.api.models.error.LanguageNotConfiguredErrorBuilder languageNotConfiguredBuilder() {
+        return com.commercetools.api.models.error.LanguageNotConfiguredErrorBuilder.of();
+    }
+
     public com.commercetools.api.models.error.LanguageUsedInStoresErrorBuilder languageUsedInStoresBuilder() {
         return com.commercetools.api.models.error.LanguageUsedInStoresErrorBuilder.of();
     }
@@ -429,6 +433,10 @@ public class ErrorObjectBuilder {
 
     public com.commercetools.api.models.error.SearchFacetPathNotFoundErrorBuilder searchFacetPathNotFoundBuilder() {
         return com.commercetools.api.models.error.SearchFacetPathNotFoundErrorBuilder.of();
+    }
+
+    public com.commercetools.api.models.error.SearchFeatureNotEnabledErrorBuilder searchFeatureNotEnabledBuilder() {
+        return com.commercetools.api.models.error.SearchFeatureNotEnabledErrorBuilder.of();
     }
 
     public com.commercetools.api.models.error.SearchIndexingInProgressErrorBuilder searchIndexingInProgressBuilder() {

@@ -1,6 +1,8 @@
 
 package com.commercetools.api.models.agent;
 
+import java.util.Collections;
+
 import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -16,7 +18,11 @@ public class AgentProductsNotFoundErrorTest {
     }
 
     public static Object[][] objectBuilder() {
-        return new Object[][] { new Object[] { "message", AgentProductsNotFoundError.builder().message("message") } };
+        return new Object[][] { new Object[] { "message", AgentProductsNotFoundError.builder().message("message") },
+                new Object[] { "unresolvedProducts",
+                        AgentProductsNotFoundError.builder()
+                                .unresolvedProducts(Collections.singletonList(
+                                    new com.commercetools.api.models.agent.AgentUnresolvedProductImpl())) } };
     }
 
     @Test
@@ -24,5 +30,15 @@ public class AgentProductsNotFoundErrorTest {
         AgentProductsNotFoundError value = AgentProductsNotFoundError.of();
         value.setMessage("message");
         Assertions.assertThat(value.getMessage()).isEqualTo("message");
+    }
+
+    @Test
+    public void unresolvedProducts() {
+        AgentProductsNotFoundError value = AgentProductsNotFoundError.of();
+        value.setUnresolvedProducts(
+            Collections.singletonList(new com.commercetools.api.models.agent.AgentUnresolvedProductImpl()));
+        Assertions.assertThat(value.getUnresolvedProducts())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.api.models.agent.AgentUnresolvedProductImpl()));
     }
 }

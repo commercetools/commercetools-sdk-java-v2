@@ -15,6 +15,10 @@ public class WarningObjectBuilder {
         return com.commercetools.api.models.agent.AgentFileNotProcessedWarningBuilder.of();
     }
 
+    public com.commercetools.api.models.agent.AgentProductsNotAvailableWarningBuilder productsNotAvailableBuilder() {
+        return com.commercetools.api.models.agent.AgentProductsNotAvailableWarningBuilder.of();
+    }
+
     public com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder productsNotFoundBuilder() {
         return com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder.of();
     }

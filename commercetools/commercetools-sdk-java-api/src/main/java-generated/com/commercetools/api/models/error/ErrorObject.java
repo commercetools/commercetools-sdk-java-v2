@@ -200,6 +200,14 @@ public interface ErrorObject {
     }
 
     /**
+     * builder for productsNotAvailable subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder productsNotAvailableBuilder() {
+        return com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder.of();
+    }
+
+    /**
      * builder for productsNotFound subtype
      * @return builder
      */

@@ -63,6 +63,10 @@ public class ErrorObjectBuilder {
         return com.commercetools.api.models.agent.AgentProductSearchNotEnabledErrorBuilder.of();
     }
 
+    public com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder productsNotAvailableBuilder() {
+        return com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder.of();
+    }
+
     public com.commercetools.api.models.agent.AgentProductsNotFoundErrorBuilder productsNotFoundBuilder() {
         return com.commercetools.api.models.agent.AgentProductsNotFoundErrorBuilder.of();
     }

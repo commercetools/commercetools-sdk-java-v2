@@ -66,7 +66,7 @@ public class AgentResponsesMultipartRequestBuilder implements Builder<AgentRespo
     }
 
     /**
-     *  <p>Supporting files. Repeat this part for each file. Maximum of 3 files, 20 MB each. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>.</p>
+     *  <p>Supporting file. Only one file is allowed per request, up to 20 MB, or 7 MB for an image. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>, <code>image/png</code>, <code>image/jpeg</code>, <code>image/webp</code>.</p>
      * @param files value to be set
      * @return Builder
      */
@@ -77,7 +77,7 @@ public class AgentResponsesMultipartRequestBuilder implements Builder<AgentRespo
     }
 
     /**
-     *  <p>Supporting files. Repeat this part for each file. Maximum of 3 files, 20 MB each. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>.</p>
+     *  <p>Supporting file. Only one file is allowed per request, up to 20 MB, or 7 MB for an image. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>, <code>image/png</code>, <code>image/jpeg</code>, <code>image/webp</code>.</p>
      * @param files value to be set
      * @return Builder
      */
@@ -88,7 +88,7 @@ public class AgentResponsesMultipartRequestBuilder implements Builder<AgentRespo
     }
 
     /**
-     *  <p>Supporting files. Repeat this part for each file. Maximum of 3 files, 20 MB each. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>.</p>
+     *  <p>Supporting file. Only one file is allowed per request, up to 20 MB, or 7 MB for an image. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>, <code>image/png</code>, <code>image/jpeg</code>, <code>image/webp</code>.</p>
      * @param files value to be set
      * @return Builder
      */
@@ -111,7 +111,7 @@ public class AgentResponsesMultipartRequestBuilder implements Builder<AgentRespo
     }
 
     /**
-     *  <p>Supporting files. Repeat this part for each file. Maximum of 3 files, 20 MB each. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>.</p>
+     *  <p>Supporting file. Only one file is allowed per request, up to 20 MB, or 7 MB for an image. Allowed content types: <code>application/pdf</code>, <code>text/plain</code>, <code>text/csv</code>, <code>application/vnd.openxmlformats-officedocument.wordprocessingml.document</code>, <code>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</code>, <code>message/rfc822</code>, <code>text/markdown</code>, <code>text/html</code>, <code>image/png</code>, <code>image/jpeg</code>, <code>image/webp</code>.</p>
      * @return files
      */
 

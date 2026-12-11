@@ -46,6 +46,8 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
 
     private java.util.List<com.commercetools.importapi.models.common.Asset> assets;
 
+    private java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> stores;
+
     private com.commercetools.importapi.models.customfields.Custom custom;
 
     /**
@@ -62,6 +64,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
             @JsonProperty("metaDescription") final com.commercetools.importapi.models.common.LocalizedString metaDescription,
             @JsonProperty("metaKeywords") final com.commercetools.importapi.models.common.LocalizedString metaKeywords,
             @JsonProperty("assets") final java.util.List<com.commercetools.importapi.models.common.Asset> assets,
+            @JsonProperty("stores") final java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> stores,
             @JsonProperty("custom") final com.commercetools.importapi.models.customfields.Custom custom) {
         this.key = key;
         this.name = name;
@@ -74,6 +77,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
         this.metaDescription = metaDescription;
         this.metaKeywords = metaKeywords;
         this.assets = assets;
+        this.stores = stores;
         this.custom = custom;
     }
 
@@ -173,6 +177,15 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
     }
 
     /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     */
+
+    public java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> getStores() {
+        return this.stores;
+    }
+
+    /**
      *  <p>Maps to <code>Category.custom</code>.</p>
      *  <p>When updating an existing Category, omitting this field removes the Custom Fields.</p>
      */
@@ -229,6 +242,14 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
         this.assets = assets;
     }
 
+    public void setStores(final com.commercetools.importapi.models.common.StoreKeyReference... stores) {
+        this.stores = new ArrayList<>(Arrays.asList(stores));
+    }
+
+    public void setStores(final java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> stores) {
+        this.stores = stores;
+    }
+
     public void setCustom(final com.commercetools.importapi.models.customfields.Custom custom) {
         this.custom = custom;
     }
@@ -254,6 +275,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
                 .append(metaDescription, that.metaDescription)
                 .append(metaKeywords, that.metaKeywords)
                 .append(assets, that.assets)
+                .append(stores, that.stores)
                 .append(custom, that.custom)
                 .append(key, that.key)
                 .append(name, that.name)
@@ -266,6 +288,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
                 .append(metaDescription, that.metaDescription)
                 .append(metaKeywords, that.metaKeywords)
                 .append(assets, that.assets)
+                .append(stores, that.stores)
                 .append(custom, that.custom)
                 .isEquals();
     }
@@ -283,6 +306,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
                 .append(metaDescription)
                 .append(metaKeywords)
                 .append(assets)
+                .append(stores)
                 .append(custom)
                 .toHashCode();
     }
@@ -300,6 +324,7 @@ public class CategoryImportImpl implements CategoryImport, ModelBase {
                 .append("metaDescription", metaDescription)
                 .append("metaKeywords", metaKeywords)
                 .append("assets", assets)
+                .append("stores", stores)
                 .append("custom", custom)
                 .build();
     }

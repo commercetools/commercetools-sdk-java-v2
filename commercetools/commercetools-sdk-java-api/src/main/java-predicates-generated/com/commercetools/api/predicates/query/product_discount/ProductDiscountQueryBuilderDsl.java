@@ -131,4 +131,13 @@ public class ProductDiscountQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, ProductDiscountQueryBuilderDsl::of));
     }
 
+    public CombinationQueryPredicate<ProductDiscountQueryBuilderDsl> custom(
+            Function<com.commercetools.api.predicates.query.type.CustomFieldsQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.type.CustomFieldsQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("custom"))
+                    .inner(fn.apply(com.commercetools.api.predicates.query.type.CustomFieldsQueryBuilderDsl.of())),
+            ProductDiscountQueryBuilderDsl::of);
+    }
+
 }

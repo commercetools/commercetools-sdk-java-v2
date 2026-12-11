@@ -2,6 +2,7 @@
 package com.commercetools.api.models.agent;
 
 import java.util.*;
+import java.util.function.Function;
 
 import io.vrap.rmf.base.client.Builder;
 import io.vrap.rmf.base.client.utils.Generated;
@@ -15,6 +16,7 @@ import io.vrap.rmf.base.client.utils.Generated;
  *     AgentProductsNotFoundWarning agentProductsNotFoundWarning = AgentProductsNotFoundWarning.builder()
  *             .message("{message}")
  *             .plusProducts(productsBuilder -> productsBuilder)
+ *             .plusUnresolvedProducts(unresolvedProductsBuilder -> unresolvedProductsBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -24,7 +26,7 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
 
     private String message;
 
-    private java.util.List<String> products;
+    private java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts;
 
     /**
      *  <p>Plain text description of the omitted Products.</p>
@@ -38,39 +40,95 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
     }
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @param products value to be set
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param unresolvedProducts value to be set
      * @return Builder
      */
 
-    public AgentProductsNotFoundWarningBuilder products(final String... products) {
-        this.products = new ArrayList<>(Arrays.asList(products));
+    public AgentProductsNotFoundWarningBuilder unresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        this.unresolvedProducts = new ArrayList<>(Arrays.asList(unresolvedProducts));
         return this;
     }
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @param products value to be set
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param unresolvedProducts value to be set
      * @return Builder
      */
 
-    public AgentProductsNotFoundWarningBuilder products(final java.util.List<String> products) {
-        this.products = products;
+    public AgentProductsNotFoundWarningBuilder unresolvedProducts(
+            final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
+        this.unresolvedProducts = unresolvedProducts;
         return this;
     }
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @param products value to be set
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param unresolvedProducts value to be set
      * @return Builder
      */
 
-    public AgentProductsNotFoundWarningBuilder plusProducts(final String... products) {
-        if (this.products == null) {
-            this.products = new ArrayList<>();
+    public AgentProductsNotFoundWarningBuilder plusUnresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        if (this.unresolvedProducts == null) {
+            this.unresolvedProducts = new ArrayList<>();
         }
-        this.products.addAll(Arrays.asList(products));
+        this.unresolvedProducts.addAll(Arrays.asList(unresolvedProducts));
         return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundWarningBuilder plusUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProductBuilder> builder) {
+        if (this.unresolvedProducts == null) {
+            this.unresolvedProducts = new ArrayList<>();
+        }
+        this.unresolvedProducts
+                .add(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundWarningBuilder withUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProductBuilder> builder) {
+        this.unresolvedProducts = new ArrayList<>();
+        this.unresolvedProducts
+                .add(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundWarningBuilder addUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProduct> builder) {
+        return plusUnresolvedProducts(
+            builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()));
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundWarningBuilder setUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProduct> builder) {
+        return unresolvedProducts(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()));
     }
 
     /**
@@ -83,12 +141,12 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
     }
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @return products
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @return unresolvedProducts
      */
 
-    public java.util.List<String> getProducts() {
-        return this.products;
+    public java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> getUnresolvedProducts() {
+        return this.unresolvedProducts;
     }
 
     /**
@@ -97,8 +155,9 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
      */
     public AgentProductsNotFoundWarning build() {
         Objects.requireNonNull(message, AgentProductsNotFoundWarning.class + ": message is missing");
-        Objects.requireNonNull(products, AgentProductsNotFoundWarning.class + ": products is missing");
-        return new AgentProductsNotFoundWarningImpl(message, products);
+        Objects.requireNonNull(unresolvedProducts,
+            AgentProductsNotFoundWarning.class + ": unresolvedProducts is missing");
+        return new AgentProductsNotFoundWarningImpl(message, unresolvedProducts);
     }
 
     /**
@@ -106,7 +165,7 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
      * @return AgentProductsNotFoundWarning
      */
     public AgentProductsNotFoundWarning buildUnchecked() {
-        return new AgentProductsNotFoundWarningImpl(message, products);
+        return new AgentProductsNotFoundWarningImpl(message, unresolvedProducts);
     }
 
     /**
@@ -125,7 +184,7 @@ public class AgentProductsNotFoundWarningBuilder implements Builder<AgentProduct
     public static AgentProductsNotFoundWarningBuilder of(final AgentProductsNotFoundWarning template) {
         AgentProductsNotFoundWarningBuilder builder = new AgentProductsNotFoundWarningBuilder();
         builder.message = template.getMessage();
-        builder.products = template.getProducts();
+        builder.unresolvedProducts = template.getUnresolvedProducts();
         return builder;
     }
 

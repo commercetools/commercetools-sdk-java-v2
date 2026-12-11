@@ -14,6 +14,7 @@ import com.commercetools.api.models.common.CreatedBy;
 import com.commercetools.api.models.common.LastModifiedBy;
 import com.commercetools.api.models.common.LocalizedString;
 import com.commercetools.api.models.common.Reference;
+import com.commercetools.api.models.type.CustomFields;
 import com.fasterxml.jackson.annotation.*;
 
 import io.vrap.rmf.base.client.utils.Generated;
@@ -183,6 +184,14 @@ public interface ProductDiscount
     public ZonedDateTime getValidUntil();
 
     /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @return custom
+     */
+    @Valid
+    @JsonProperty("custom")
+    public CustomFields getCustom();
+
+    /**
      *  <p>Unique identifier of the ProductDiscount.</p>
      * @param id value to be set
      */
@@ -303,6 +312,13 @@ public interface ProductDiscount
     public void setValidUntil(final ZonedDateTime validUntil);
 
     /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     * @param custom value to be set
+     */
+
+    public void setCustom(final CustomFields custom);
+
+    /**
      * factory method
      * @return instance of ProductDiscount
      */
@@ -333,6 +349,7 @@ public interface ProductDiscount
         instance.setReferences(template.getReferences());
         instance.setValidFrom(template.getValidFrom());
         instance.setValidUntil(template.getValidUntil());
+        instance.setCustom(template.getCustom());
         return instance;
     }
 
@@ -372,6 +389,7 @@ public interface ProductDiscount
                 .orElse(null));
         instance.setValidFrom(template.getValidFrom());
         instance.setValidUntil(template.getValidUntil());
+        instance.setCustom(com.commercetools.api.models.type.CustomFields.deepCopy(template.getCustom()));
         return instance;
     }
 

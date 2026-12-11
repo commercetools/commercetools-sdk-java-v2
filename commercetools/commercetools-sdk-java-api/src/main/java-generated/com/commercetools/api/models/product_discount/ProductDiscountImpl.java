@@ -55,6 +55,8 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
 
     private java.time.ZonedDateTime validUntil;
 
+    private com.commercetools.api.models.type.CustomFields custom;
+
     /**
      * create instance with all properties
      */
@@ -72,7 +74,8 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
             @JsonProperty("isActive") final Boolean isActive,
             @JsonProperty("references") final java.util.List<com.commercetools.api.models.common.Reference> references,
             @JsonProperty("validFrom") final java.time.ZonedDateTime validFrom,
-            @JsonProperty("validUntil") final java.time.ZonedDateTime validUntil) {
+            @JsonProperty("validUntil") final java.time.ZonedDateTime validUntil,
+            @JsonProperty("custom") final com.commercetools.api.models.type.CustomFields custom) {
         this.id = id;
         this.version = version;
         this.createdAt = createdAt;
@@ -89,6 +92,7 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
         this.references = references;
         this.validFrom = validFrom;
         this.validUntil = validUntil;
+        this.custom = custom;
     }
 
     /**
@@ -225,6 +229,14 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
         return this.validUntil;
     }
 
+    /**
+     *  <p>Custom Fields of the ProductDiscount.</p>
+     */
+
+    public com.commercetools.api.models.type.CustomFields getCustom() {
+        return this.custom;
+    }
+
     public void setId(final String id) {
         this.id = id;
     }
@@ -293,6 +305,10 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
         this.validUntil = validUntil;
     }
 
+    public void setCustom(final com.commercetools.api.models.type.CustomFields custom) {
+        this.custom = custom;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o)
@@ -319,6 +335,7 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
                 .append(references, that.references)
                 .append(validFrom, that.validFrom)
                 .append(validUntil, that.validUntil)
+                .append(custom, that.custom)
                 .append(id, that.id)
                 .append(version, that.version)
                 .append(createdAt, that.createdAt)
@@ -335,6 +352,7 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
                 .append(references, that.references)
                 .append(validFrom, that.validFrom)
                 .append(validUntil, that.validUntil)
+                .append(custom, that.custom)
                 .isEquals();
     }
 
@@ -356,6 +374,7 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
                 .append(references)
                 .append(validFrom)
                 .append(validUntil)
+                .append(custom)
                 .toHashCode();
     }
 
@@ -377,6 +396,7 @@ public class ProductDiscountImpl implements ProductDiscount, ModelBase {
                 .append("references", references)
                 .append("validFrom", validFrom)
                 .append("validUntil", validUntil)
+                .append("custom", custom)
                 .build();
     }
 

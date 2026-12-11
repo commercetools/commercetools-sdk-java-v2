@@ -18,6 +18,7 @@ import tools.jackson.core.type.TypeReference;
 
 /**
  *  <p>Creates an Import Request for Discount Codes.</p>
+ *  <p>Import with the <code>manage_discount_codes:{projectKey}:{storeKey}</code> scope to <span>store-scope the Discount Code</span>.</p>
  *
  * <hr>
  * <div class=code-example>

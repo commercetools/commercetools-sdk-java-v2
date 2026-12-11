@@ -41,6 +41,8 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
 
     private java.time.ZonedDateTime validUntil;
 
+    private com.commercetools.api.models.type.CustomFieldsDraft custom;
+
     /**
      * create instance with all properties
      */
@@ -52,7 +54,8 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
             @JsonProperty("predicate") final String predicate, @JsonProperty("sortOrder") final String sortOrder,
             @JsonProperty("isActive") final Boolean isActive,
             @JsonProperty("validFrom") final java.time.ZonedDateTime validFrom,
-            @JsonProperty("validUntil") final java.time.ZonedDateTime validUntil) {
+            @JsonProperty("validUntil") final java.time.ZonedDateTime validUntil,
+            @JsonProperty("custom") final com.commercetools.api.models.type.CustomFieldsDraft custom) {
         this.name = name;
         this.key = key;
         this.description = description;
@@ -62,6 +65,7 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
         this.isActive = isActive;
         this.validFrom = validFrom;
         this.validUntil = validUntil;
+        this.custom = custom;
     }
 
     /**
@@ -144,6 +148,14 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
         return this.validUntil;
     }
 
+    /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     */
+
+    public com.commercetools.api.models.type.CustomFieldsDraft getCustom() {
+        return this.custom;
+    }
+
     public void setName(final com.commercetools.api.models.common.LocalizedString name) {
         this.name = name;
     }
@@ -180,6 +192,10 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
         this.validUntil = validUntil;
     }
 
+    public void setCustom(final com.commercetools.api.models.type.CustomFieldsDraft custom) {
+        this.custom = custom;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o)
@@ -199,6 +215,7 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
                 .append(isActive, that.isActive)
                 .append(validFrom, that.validFrom)
                 .append(validUntil, that.validUntil)
+                .append(custom, that.custom)
                 .append(name, that.name)
                 .append(key, that.key)
                 .append(description, that.description)
@@ -208,6 +225,7 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
                 .append(isActive, that.isActive)
                 .append(validFrom, that.validFrom)
                 .append(validUntil, that.validUntil)
+                .append(custom, that.custom)
                 .isEquals();
     }
 
@@ -222,6 +240,7 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
                 .append(isActive)
                 .append(validFrom)
                 .append(validUntil)
+                .append(custom)
                 .toHashCode();
     }
 
@@ -236,6 +255,7 @@ public class ProductDiscountDraftImpl implements ProductDiscountDraft, ModelBase
                 .append("isActive", isActive)
                 .append("validFrom", validFrom)
                 .append("validUntil", validUntil)
+                .append("custom", custom)
                 .build();
     }
 

@@ -9,6 +9,7 @@ import java.util.function.Function;
 import javax.annotation.Nullable;
 
 import com.commercetools.api.models.common.LocalizedString;
+import com.commercetools.api.models.type.CustomFieldsDraft;
 import com.fasterxml.jackson.annotation.*;
 
 import io.vrap.rmf.base.client.utils.Generated;
@@ -116,6 +117,14 @@ public interface ProductDiscountDraft
     public ZonedDateTime getValidUntil();
 
     /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @return custom
+     */
+    @Valid
+    @JsonProperty("custom")
+    public CustomFieldsDraft getCustom();
+
+    /**
      *  <p>Name of the ProductDiscount.</p>
      * @param name value to be set
      */
@@ -181,6 +190,13 @@ public interface ProductDiscountDraft
     public void setValidUntil(final ZonedDateTime validUntil);
 
     /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @param custom value to be set
+     */
+
+    public void setCustom(final CustomFieldsDraft custom);
+
+    /**
      * factory method
      * @return instance of ProductDiscountDraft
      */
@@ -204,6 +220,7 @@ public interface ProductDiscountDraft
         instance.setIsActive(template.getIsActive());
         instance.setValidFrom(template.getValidFrom());
         instance.setValidUntil(template.getValidUntil());
+        instance.setCustom(template.getCustom());
         return instance;
     }
 
@@ -231,6 +248,7 @@ public interface ProductDiscountDraft
         instance.setIsActive(template.getIsActive());
         instance.setValidFrom(template.getValidFrom());
         instance.setValidUntil(template.getValidUntil());
+        instance.setCustom(com.commercetools.api.models.type.CustomFieldsDraft.deepCopy(template.getCustom()));
         return instance;
     }
 

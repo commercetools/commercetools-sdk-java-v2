@@ -59,6 +59,22 @@ public class ProductDiscountUpdateActionQueryBuilderDsl {
             ProductDiscountUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ProductDiscountUpdateActionQueryBuilderDsl> asSetCustomField(
+            Function<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomFieldActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomFieldActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomFieldActionQueryBuilderDsl
+                    .of()),
+            ProductDiscountUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<ProductDiscountUpdateActionQueryBuilderDsl> asSetCustomType(
+            Function<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomTypeActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomTypeActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.product_discount.ProductDiscountSetCustomTypeActionQueryBuilderDsl
+                    .of()),
+            ProductDiscountUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ProductDiscountUpdateActionQueryBuilderDsl> asSetDescription(
             Function<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetDescriptionActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_discount.ProductDiscountSetDescriptionActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(fn.apply(

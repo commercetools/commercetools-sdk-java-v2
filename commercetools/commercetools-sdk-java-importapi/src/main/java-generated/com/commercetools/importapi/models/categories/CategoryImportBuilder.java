@@ -57,6 +57,9 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
     private java.util.List<com.commercetools.importapi.models.common.Asset> assets;
 
     @Nullable
+    private java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> stores;
+
+    @Nullable
     private com.commercetools.importapi.models.customfields.Custom custom;
 
     /**
@@ -439,6 +442,102 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
     }
 
     /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param stores value to be set
+     * @return Builder
+     */
+
+    public CategoryImportBuilder stores(
+            @Nullable final com.commercetools.importapi.models.common.StoreKeyReference... stores) {
+        this.stores = new ArrayList<>(Arrays.asList(stores));
+        return this;
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param stores value to be set
+     * @return Builder
+     */
+
+    public CategoryImportBuilder stores(
+            @Nullable final java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> stores) {
+        this.stores = stores;
+        return this;
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param stores value to be set
+     * @return Builder
+     */
+
+    public CategoryImportBuilder plusStores(
+            @Nullable final com.commercetools.importapi.models.common.StoreKeyReference... stores) {
+        if (this.stores == null) {
+            this.stores = new ArrayList<>();
+        }
+        this.stores.addAll(Arrays.asList(stores));
+        return this;
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param builder function to build the stores value
+     * @return Builder
+     */
+
+    public CategoryImportBuilder plusStores(
+            Function<com.commercetools.importapi.models.common.StoreKeyReferenceBuilder, com.commercetools.importapi.models.common.StoreKeyReferenceBuilder> builder) {
+        if (this.stores == null) {
+            this.stores = new ArrayList<>();
+        }
+        this.stores.add(builder.apply(com.commercetools.importapi.models.common.StoreKeyReferenceBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param builder function to build the stores value
+     * @return Builder
+     */
+
+    public CategoryImportBuilder withStores(
+            Function<com.commercetools.importapi.models.common.StoreKeyReferenceBuilder, com.commercetools.importapi.models.common.StoreKeyReferenceBuilder> builder) {
+        this.stores = new ArrayList<>();
+        this.stores.add(builder.apply(com.commercetools.importapi.models.common.StoreKeyReferenceBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param builder function to build the stores value
+     * @return Builder
+     */
+
+    public CategoryImportBuilder addStores(
+            Function<com.commercetools.importapi.models.common.StoreKeyReferenceBuilder, com.commercetools.importapi.models.common.StoreKeyReference> builder) {
+        return plusStores(builder.apply(com.commercetools.importapi.models.common.StoreKeyReferenceBuilder.of()));
+    }
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param builder function to build the stores value
+     * @return Builder
+     */
+
+    public CategoryImportBuilder setStores(
+            Function<com.commercetools.importapi.models.common.StoreKeyReferenceBuilder, com.commercetools.importapi.models.common.StoreKeyReference> builder) {
+        return stores(builder.apply(com.commercetools.importapi.models.common.StoreKeyReferenceBuilder.of()));
+    }
+
+    /**
      *  <p>Maps to <code>Category.custom</code>.</p>
      *  <p>When updating an existing Category, omitting this field removes the Custom Fields.</p>
      * @param builder function to build the custom value
@@ -585,6 +684,17 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
     }
 
     /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @return stores
+     */
+
+    @Nullable
+    public java.util.List<com.commercetools.importapi.models.common.StoreKeyReference> getStores() {
+        return this.stores;
+    }
+
+    /**
      *  <p>Maps to <code>Category.custom</code>.</p>
      *  <p>When updating an existing Category, omitting this field removes the Custom Fields.</p>
      * @return custom
@@ -604,7 +714,7 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
         Objects.requireNonNull(name, CategoryImport.class + ": name is missing");
         Objects.requireNonNull(slug, CategoryImport.class + ": slug is missing");
         return new CategoryImportImpl(key, name, slug, description, parent, orderHint, externalId, metaTitle,
-            metaDescription, metaKeywords, assets, custom);
+            metaDescription, metaKeywords, assets, stores, custom);
     }
 
     /**
@@ -613,7 +723,7 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
      */
     public CategoryImport buildUnchecked() {
         return new CategoryImportImpl(key, name, slug, description, parent, orderHint, externalId, metaTitle,
-            metaDescription, metaKeywords, assets, custom);
+            metaDescription, metaKeywords, assets, stores, custom);
     }
 
     /**
@@ -642,6 +752,7 @@ public class CategoryImportBuilder implements Builder<CategoryImport> {
         builder.metaDescription = template.getMetaDescription();
         builder.metaKeywords = template.getMetaKeywords();
         builder.assets = template.getAssets();
+        builder.stores = template.getStores();
         builder.custom = template.getCustom();
         return builder;
     }

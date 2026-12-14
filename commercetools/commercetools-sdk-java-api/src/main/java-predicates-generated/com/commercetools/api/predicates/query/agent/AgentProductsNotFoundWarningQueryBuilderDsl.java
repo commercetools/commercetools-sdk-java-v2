@@ -1,6 +1,8 @@
 
 package com.commercetools.api.predicates.query.agent;
 
+import java.util.function.Function;
+
 import com.commercetools.api.predicates.query.*;
 
 public class AgentProductsNotFoundWarningQueryBuilderDsl {
@@ -23,9 +25,19 @@ public class AgentProductsNotFoundWarningQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, AgentProductsNotFoundWarningQueryBuilderDsl::of));
     }
 
-    public StringCollectionPredicateBuilder<AgentProductsNotFoundWarningQueryBuilderDsl> products() {
-        return new StringCollectionPredicateBuilder<>(
-            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("products")),
+    public CombinationQueryPredicate<AgentProductsNotFoundWarningQueryBuilderDsl> unresolvedProducts(
+            Function<com.commercetools.api.predicates.query.agent.AgentUnresolvedProductQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentUnresolvedProductQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("unresolvedProducts"))
+                    .inner(fn.apply(
+                        com.commercetools.api.predicates.query.agent.AgentUnresolvedProductQueryBuilderDsl.of())),
+            AgentProductsNotFoundWarningQueryBuilderDsl::of);
+    }
+
+    public CollectionPredicateBuilder<AgentProductsNotFoundWarningQueryBuilderDsl> unresolvedProducts() {
+        return new CollectionPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("unresolvedProducts")),
             p -> new CombinationQueryPredicate<>(p, AgentProductsNotFoundWarningQueryBuilderDsl::of));
     }
 

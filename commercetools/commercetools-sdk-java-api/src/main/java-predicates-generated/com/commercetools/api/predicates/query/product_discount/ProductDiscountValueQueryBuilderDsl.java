@@ -33,6 +33,14 @@ public class ProductDiscountValueQueryBuilderDsl {
             ProductDiscountValueQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ProductDiscountValueQueryBuilderDsl> asFixed(
+            Function<com.commercetools.api.predicates.query.product_discount.ProductDiscountValueFixedQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_discount.ProductDiscountValueFixedQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.product_discount.ProductDiscountValueFixedQueryBuilderDsl.of()),
+            ProductDiscountValueQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ProductDiscountValueQueryBuilderDsl> asRelative(
             Function<com.commercetools.api.predicates.query.product_discount.ProductDiscountValueRelativeQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_discount.ProductDiscountValueRelativeQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(fn.apply(

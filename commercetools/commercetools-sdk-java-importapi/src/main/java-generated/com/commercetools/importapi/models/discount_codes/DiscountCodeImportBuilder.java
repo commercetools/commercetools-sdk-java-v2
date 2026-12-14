@@ -158,6 +158,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param cartDiscounts value to be set
      * @return Builder
      */
@@ -170,6 +171,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param cartDiscounts value to be set
      * @return Builder
      */
@@ -182,6 +184,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param cartDiscounts value to be set
      * @return Builder
      */
@@ -197,6 +200,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param builder function to build the cartDiscounts value
      * @return Builder
      */
@@ -213,6 +217,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param builder function to build the cartDiscounts value
      * @return Builder
      */
@@ -227,6 +232,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param builder function to build the cartDiscounts value
      * @return Builder
      */
@@ -239,6 +245,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @param builder function to build the cartDiscounts value
      * @return Builder
      */
@@ -427,6 +434,7 @@ public class DiscountCodeImportBuilder implements Builder<DiscountCodeImport> {
 
     /**
      *  <p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+     *  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p>
      * @return cartDiscounts
      */
 

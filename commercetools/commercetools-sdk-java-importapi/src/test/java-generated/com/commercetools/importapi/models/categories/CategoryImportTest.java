@@ -46,6 +46,10 @@ public class CategoryImportTest {
                         CategoryImport.builder()
                                 .assets(Collections
                                         .singletonList(new com.commercetools.importapi.models.common.AssetImpl())) },
+                new Object[] { "stores",
+                        CategoryImport.builder()
+                                .stores(Collections.singletonList(
+                                    new com.commercetools.importapi.models.common.StoreKeyReferenceImpl())) },
                 new Object[] { "custom", CategoryImport.builder()
                         .custom(new com.commercetools.importapi.models.customfields.CustomImpl()) } };
     }
@@ -133,6 +137,16 @@ public class CategoryImportTest {
         value.setAssets(Collections.singletonList(new com.commercetools.importapi.models.common.AssetImpl()));
         Assertions.assertThat(value.getAssets())
                 .isEqualTo(Collections.singletonList(new com.commercetools.importapi.models.common.AssetImpl()));
+    }
+
+    @Test
+    public void stores() {
+        CategoryImport value = CategoryImport.of();
+        value.setStores(
+            Collections.singletonList(new com.commercetools.importapi.models.common.StoreKeyReferenceImpl()));
+        Assertions.assertThat(value.getStores())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.importapi.models.common.StoreKeyReferenceImpl()));
     }
 
     @Test

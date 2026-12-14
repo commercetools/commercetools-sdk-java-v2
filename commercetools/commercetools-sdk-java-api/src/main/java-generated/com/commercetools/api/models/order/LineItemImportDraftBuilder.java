@@ -48,6 +48,12 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
     private com.commercetools.api.models.cart.TaxedPriceDraft taxedPrice;
 
     @Nullable
+    private com.commercetools.api.models.cart.LineItemPriceMode priceMode;
+
+    @Nullable
+    private com.commercetools.api.models.common.Money totalPrice;
+
+    @Nullable
     private com.commercetools.api.models.channel.ChannelResourceIdentifier distributionChannel;
 
     @Nullable
@@ -277,6 +283,58 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
     public LineItemImportDraftBuilder taxedPrice(
             @Nullable final com.commercetools.api.models.cart.TaxedPriceDraft taxedPrice) {
         this.taxedPrice = taxedPrice;
+        return this;
+    }
+
+    /**
+     *  <p>Indicates how the price of the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> is set.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and <code>totalPrice</code> is not set, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and the <code>taxCalculationMode</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderImportDraft" rel="nofollow">OrderImportDraft</a> is <code>UnitPriceLevel</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param priceMode value to be set
+     * @return Builder
+     */
+
+    public LineItemImportDraftBuilder priceMode(
+            @Nullable final com.commercetools.api.models.cart.LineItemPriceMode priceMode) {
+        this.priceMode = priceMode;
+        return this;
+    }
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param builder function to build the totalPrice value
+     * @return Builder
+     */
+
+    public LineItemImportDraftBuilder totalPrice(
+            Function<com.commercetools.api.models.common.MoneyBuilder, com.commercetools.api.models.common.MoneyBuilder> builder) {
+        this.totalPrice = builder.apply(com.commercetools.api.models.common.MoneyBuilder.of()).build();
+        return this;
+    }
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param builder function to build the totalPrice value
+     * @return Builder
+     */
+
+    public LineItemImportDraftBuilder withTotalPrice(
+            Function<com.commercetools.api.models.common.MoneyBuilder, com.commercetools.api.models.common.Money> builder) {
+        this.totalPrice = builder.apply(com.commercetools.api.models.common.MoneyBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param totalPrice value to be set
+     * @return Builder
+     */
+
+    public LineItemImportDraftBuilder totalPrice(@Nullable final com.commercetools.api.models.common.Money totalPrice) {
+        this.totalPrice = totalPrice;
         return this;
     }
 
@@ -607,6 +665,29 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
     }
 
     /**
+     *  <p>Indicates how the price of the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> is set.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and <code>totalPrice</code> is not set, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and the <code>taxCalculationMode</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderImportDraft" rel="nofollow">OrderImportDraft</a> is <code>UnitPriceLevel</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return priceMode
+     */
+
+    @Nullable
+    public com.commercetools.api.models.cart.LineItemPriceMode getPriceMode() {
+        return this.priceMode;
+    }
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return totalPrice
+     */
+
+    @Nullable
+    public com.commercetools.api.models.common.Money getTotalPrice() {
+        return this.totalPrice;
+    }
+
+    /**
      *  <p>The Channel used to <span>select a Price</span>. This Channel must have the <code>ProductDistribution</code> role.</p>
      * @return distributionChannel
      */
@@ -676,7 +757,7 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
         Objects.requireNonNull(quantity, LineItemImportDraft.class + ": quantity is missing");
         Objects.requireNonNull(price, LineItemImportDraft.class + ": price is missing");
         return new LineItemImportDraftImpl(name, key, variant, productId, quantity, price, taxRate, taxedPrice,
-            distributionChannel, supplyChannel, inventoryMode, shippingDetails, state, custom);
+            priceMode, totalPrice, distributionChannel, supplyChannel, inventoryMode, shippingDetails, state, custom);
     }
 
     /**
@@ -685,7 +766,7 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
      */
     public LineItemImportDraft buildUnchecked() {
         return new LineItemImportDraftImpl(name, key, variant, productId, quantity, price, taxRate, taxedPrice,
-            distributionChannel, supplyChannel, inventoryMode, shippingDetails, state, custom);
+            priceMode, totalPrice, distributionChannel, supplyChannel, inventoryMode, shippingDetails, state, custom);
     }
 
     /**
@@ -711,6 +792,8 @@ public class LineItemImportDraftBuilder implements Builder<LineItemImportDraft> 
         builder.price = template.getPrice();
         builder.taxRate = template.getTaxRate();
         builder.taxedPrice = template.getTaxedPrice();
+        builder.priceMode = template.getPriceMode();
+        builder.totalPrice = template.getTotalPrice();
         builder.distributionChannel = template.getDistributionChannel();
         builder.supplyChannel = template.getSupplyChannel();
         builder.inventoryMode = template.getInventoryMode();

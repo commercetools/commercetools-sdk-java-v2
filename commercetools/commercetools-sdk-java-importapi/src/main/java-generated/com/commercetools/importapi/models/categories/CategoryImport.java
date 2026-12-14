@@ -12,6 +12,7 @@ import com.commercetools.importapi.models.common.Asset;
 import com.commercetools.importapi.models.common.CategoryKeyReference;
 import com.commercetools.importapi.models.common.ImportResource;
 import com.commercetools.importapi.models.common.LocalizedString;
+import com.commercetools.importapi.models.common.StoreKeyReference;
 import com.commercetools.importapi.models.customfields.Custom;
 import com.fasterxml.jackson.annotation.*;
 
@@ -133,6 +134,15 @@ public interface CategoryImport extends ImportResource {
     public List<Asset> getAssets();
 
     /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @return stores
+     */
+    @Valid
+    @JsonProperty("stores")
+    public List<StoreKeyReference> getStores();
+
+    /**
      *  <p>Maps to <code>Category.custom</code>.</p>
      *  <p>When updating an existing Category, omitting this field removes the Custom Fields.</p>
      * @return custom
@@ -229,6 +239,23 @@ public interface CategoryImport extends ImportResource {
     public void setAssets(final List<Asset> assets);
 
     /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param stores values to be set
+     */
+
+    @JsonIgnore
+    public void setStores(final StoreKeyReference... stores);
+
+    /**
+     *  <p>Maps to <code>Category.stores</code>.</p>
+     *  <p>References to the <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> to which the Category is assigned. If referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:Store" rel="nofollow">Stores</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced Stores are created. If omitted, the Stores of an existing Category are left unchanged. An empty array removes all Store assignments.</p>
+     * @param stores values to be set
+     */
+
+    public void setStores(final List<StoreKeyReference> stores);
+
+    /**
      *  <p>Maps to <code>Category.custom</code>.</p>
      *  <p>When updating an existing Category, omitting this field removes the Custom Fields.</p>
      * @param custom value to be set
@@ -262,6 +289,7 @@ public interface CategoryImport extends ImportResource {
         instance.setMetaDescription(template.getMetaDescription());
         instance.setMetaKeywords(template.getMetaKeywords());
         instance.setAssets(template.getAssets());
+        instance.setStores(template.getStores());
         instance.setCustom(template.getCustom());
         return instance;
     }
@@ -297,6 +325,11 @@ public interface CategoryImport extends ImportResource {
         instance.setAssets(Optional.ofNullable(template.getAssets())
                 .map(t -> t.stream()
                         .map(com.commercetools.importapi.models.common.Asset::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
+        instance.setStores(Optional.ofNullable(template.getStores())
+                .map(t -> t.stream()
+                        .map(com.commercetools.importapi.models.common.StoreKeyReference::deepCopy)
                         .collect(Collectors.toList()))
                 .orElse(null));
         instance.setCustom(com.commercetools.importapi.models.customfields.Custom.deepCopy(template.getCustom()));

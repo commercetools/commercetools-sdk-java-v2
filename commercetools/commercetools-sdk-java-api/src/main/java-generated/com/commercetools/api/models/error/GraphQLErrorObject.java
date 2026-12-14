@@ -638,6 +638,14 @@ public interface GraphQLErrorObject {
     }
 
     /**
+     * builder for languageNotConfigured subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.GraphQLLanguageNotConfiguredErrorBuilder languageNotConfiguredBuilder() {
+        return com.commercetools.api.models.error.GraphQLLanguageNotConfiguredErrorBuilder.of();
+    }
+
+    /**
      * builder for languageUsedInStores subtype
      * @return builder
      */
@@ -907,6 +915,14 @@ public interface GraphQLErrorObject {
      */
     public static com.commercetools.api.models.error.GraphQLSearchFacetPathNotFoundErrorBuilder searchFacetPathNotFoundBuilder() {
         return com.commercetools.api.models.error.GraphQLSearchFacetPathNotFoundErrorBuilder.of();
+    }
+
+    /**
+     * builder for searchFeatureNotEnabled subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.GraphQLSearchFeatureNotEnabledErrorBuilder searchFeatureNotEnabledBuilder() {
+        return com.commercetools.api.models.error.GraphQLSearchFeatureNotEnabledErrorBuilder.of();
     }
 
     /**

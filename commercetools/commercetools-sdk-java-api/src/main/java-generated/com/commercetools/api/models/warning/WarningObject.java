@@ -86,6 +86,14 @@ public interface WarningObject {
     }
 
     /**
+     * builder for productsNotAvailable subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentProductsNotAvailableWarningBuilder productsNotAvailableBuilder() {
+        return com.commercetools.api.models.agent.AgentProductsNotAvailableWarningBuilder.of();
+    }
+
+    /**
      * builder for productsNotFound subtype
      * @return builder
      */

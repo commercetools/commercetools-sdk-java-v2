@@ -55,6 +55,7 @@ public class CartDiscountSetRecurringOrderScopeActionImpl
 
     /**
      *  <p>Scope of the Cart Discount for Recurring Orders.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCode" rel="nofollow">DiscountCodes</a> are not supported for Recurring Orders.</p>
      */
 
     public com.commercetools.api.models.recurring_order.RecurringOrderScopeDraft getRecurringOrderScope() {

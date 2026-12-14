@@ -50,6 +50,9 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
     @Nullable
     private java.time.ZonedDateTime validUntil;
 
+    @Nullable
+    private com.commercetools.api.models.type.CustomFieldsDraft custom;
+
     /**
      *  <p>Name of the ProductDiscount.</p>
      * @param builder function to build the name value
@@ -215,6 +218,42 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
     }
 
     /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @param builder function to build the custom value
+     * @return Builder
+     */
+
+    public ProductDiscountDraftBuilder custom(
+            Function<com.commercetools.api.models.type.CustomFieldsDraftBuilder, com.commercetools.api.models.type.CustomFieldsDraftBuilder> builder) {
+        this.custom = builder.apply(com.commercetools.api.models.type.CustomFieldsDraftBuilder.of()).build();
+        return this;
+    }
+
+    /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @param builder function to build the custom value
+     * @return Builder
+     */
+
+    public ProductDiscountDraftBuilder withCustom(
+            Function<com.commercetools.api.models.type.CustomFieldsDraftBuilder, com.commercetools.api.models.type.CustomFieldsDraft> builder) {
+        this.custom = builder.apply(com.commercetools.api.models.type.CustomFieldsDraftBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @param custom value to be set
+     * @return Builder
+     */
+
+    public ProductDiscountDraftBuilder custom(
+            @Nullable final com.commercetools.api.models.type.CustomFieldsDraft custom) {
+        this.custom = custom;
+        return this;
+    }
+
+    /**
      *  <p>Name of the ProductDiscount.</p>
      * @return name
      */
@@ -302,6 +341,16 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
     }
 
     /**
+     *  <p>Custom Fields for the ProductDiscount.</p>
+     * @return custom
+     */
+
+    @Nullable
+    public com.commercetools.api.models.type.CustomFieldsDraft getCustom() {
+        return this.custom;
+    }
+
+    /**
      * builds ProductDiscountDraft with checking for non-null required values
      * @return ProductDiscountDraft
      */
@@ -312,7 +361,7 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
         Objects.requireNonNull(sortOrder, ProductDiscountDraft.class + ": sortOrder is missing");
         Objects.requireNonNull(isActive, ProductDiscountDraft.class + ": isActive is missing");
         return new ProductDiscountDraftImpl(name, key, description, value, predicate, sortOrder, isActive, validFrom,
-            validUntil);
+            validUntil, custom);
     }
 
     /**
@@ -321,7 +370,7 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
      */
     public ProductDiscountDraft buildUnchecked() {
         return new ProductDiscountDraftImpl(name, key, description, value, predicate, sortOrder, isActive, validFrom,
-            validUntil);
+            validUntil, custom);
     }
 
     /**
@@ -348,6 +397,7 @@ public class ProductDiscountDraftBuilder implements Builder<ProductDiscountDraft
         builder.isActive = template.getIsActive();
         builder.validFrom = template.getValidFrom();
         builder.validUntil = template.getValidUntil();
+        builder.custom = template.getCustom();
         return builder;
     }
 

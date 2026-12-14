@@ -200,6 +200,14 @@ public interface ErrorObject {
     }
 
     /**
+     * builder for productsNotAvailable subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder productsNotAvailableBuilder() {
+        return com.commercetools.api.models.agent.AgentProductsNotAvailableErrorBuilder.of();
+    }
+
+    /**
      * builder for productsNotFound subtype
      * @return builder
      */
@@ -656,6 +664,14 @@ public interface ErrorObject {
     }
 
     /**
+     * builder for languageNotConfigured subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.LanguageNotConfiguredErrorBuilder languageNotConfiguredBuilder() {
+        return com.commercetools.api.models.error.LanguageNotConfiguredErrorBuilder.of();
+    }
+
+    /**
      * builder for languageUsedInStores subtype
      * @return builder
      */
@@ -925,6 +941,14 @@ public interface ErrorObject {
      */
     public static com.commercetools.api.models.error.SearchFacetPathNotFoundErrorBuilder searchFacetPathNotFoundBuilder() {
         return com.commercetools.api.models.error.SearchFacetPathNotFoundErrorBuilder.of();
+    }
+
+    /**
+     * builder for searchFeatureNotEnabled subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.error.SearchFeatureNotEnabledErrorBuilder searchFeatureNotEnabledBuilder() {
+        return com.commercetools.api.models.error.SearchFeatureNotEnabledErrorBuilder.of();
     }
 
     /**

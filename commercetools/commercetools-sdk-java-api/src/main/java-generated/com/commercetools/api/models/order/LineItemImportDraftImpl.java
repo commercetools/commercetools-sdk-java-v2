@@ -39,6 +39,10 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
 
     private com.commercetools.api.models.cart.TaxedPriceDraft taxedPrice;
 
+    private com.commercetools.api.models.cart.LineItemPriceMode priceMode;
+
+    private com.commercetools.api.models.common.Money totalPrice;
+
     private com.commercetools.api.models.channel.ChannelResourceIdentifier distributionChannel;
 
     private com.commercetools.api.models.channel.ChannelResourceIdentifier supplyChannel;
@@ -62,6 +66,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
             @JsonProperty("price") final com.commercetools.api.models.common.PriceDraft price,
             @JsonProperty("taxRate") final com.commercetools.api.models.tax_category.TaxRate taxRate,
             @JsonProperty("taxedPrice") final com.commercetools.api.models.cart.TaxedPriceDraft taxedPrice,
+            @JsonProperty("priceMode") final com.commercetools.api.models.cart.LineItemPriceMode priceMode,
+            @JsonProperty("totalPrice") final com.commercetools.api.models.common.Money totalPrice,
             @JsonProperty("distributionChannel") final com.commercetools.api.models.channel.ChannelResourceIdentifier distributionChannel,
             @JsonProperty("supplyChannel") final com.commercetools.api.models.channel.ChannelResourceIdentifier supplyChannel,
             @JsonProperty("inventoryMode") final com.commercetools.api.models.cart.InventoryMode inventoryMode,
@@ -76,6 +82,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
         this.price = price;
         this.taxRate = taxRate;
         this.taxedPrice = taxedPrice;
+        this.priceMode = priceMode;
+        this.totalPrice = totalPrice;
         this.distributionChannel = distributionChannel;
         this.supplyChannel = supplyChannel;
         this.inventoryMode = inventoryMode;
@@ -154,6 +162,25 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
 
     public com.commercetools.api.models.cart.TaxedPriceDraft getTaxedPrice() {
         return this.taxedPrice;
+    }
+
+    /**
+     *  <p>Indicates how the price of the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> is set.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and <code>totalPrice</code> is not set, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and the <code>taxCalculationMode</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderImportDraft" rel="nofollow">OrderImportDraft</a> is <code>UnitPriceLevel</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     */
+
+    public com.commercetools.api.models.cart.LineItemPriceMode getPriceMode() {
+        return this.priceMode;
+    }
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     */
+
+    public com.commercetools.api.models.common.Money getTotalPrice() {
+        return this.totalPrice;
     }
 
     /**
@@ -236,6 +263,14 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
         this.taxedPrice = taxedPrice;
     }
 
+    public void setPriceMode(final com.commercetools.api.models.cart.LineItemPriceMode priceMode) {
+        this.priceMode = priceMode;
+    }
+
+    public void setTotalPrice(final com.commercetools.api.models.common.Money totalPrice) {
+        this.totalPrice = totalPrice;
+    }
+
     public void setDistributionChannel(
             final com.commercetools.api.models.channel.ChannelResourceIdentifier distributionChannel) {
         this.distributionChannel = distributionChannel;
@@ -283,6 +318,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
                 .append(price, that.price)
                 .append(taxRate, that.taxRate)
                 .append(taxedPrice, that.taxedPrice)
+                .append(priceMode, that.priceMode)
+                .append(totalPrice, that.totalPrice)
                 .append(distributionChannel, that.distributionChannel)
                 .append(supplyChannel, that.supplyChannel)
                 .append(inventoryMode, that.inventoryMode)
@@ -297,6 +334,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
                 .append(price, that.price)
                 .append(taxRate, that.taxRate)
                 .append(taxedPrice, that.taxedPrice)
+                .append(priceMode, that.priceMode)
+                .append(totalPrice, that.totalPrice)
                 .append(distributionChannel, that.distributionChannel)
                 .append(supplyChannel, that.supplyChannel)
                 .append(inventoryMode, that.inventoryMode)
@@ -316,6 +355,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
                 .append(price)
                 .append(taxRate)
                 .append(taxedPrice)
+                .append(priceMode)
+                .append(totalPrice)
                 .append(distributionChannel)
                 .append(supplyChannel)
                 .append(inventoryMode)
@@ -335,6 +376,8 @@ public class LineItemImportDraftImpl implements LineItemImportDraft, ModelBase {
                 .append("price", price)
                 .append("taxRate", taxRate)
                 .append("taxedPrice", taxedPrice)
+                .append("priceMode", priceMode)
+                .append("totalPrice", totalPrice)
                 .append("distributionChannel", distributionChannel)
                 .append("supplyChannel", supplyChannel)
                 .append("inventoryMode", inventoryMode)

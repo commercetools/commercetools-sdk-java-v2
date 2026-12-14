@@ -4,9 +4,22 @@
 <summary>Added Type(s)</summary>
 
 - added type `AgentMissingCurrencyError`
+- added type `AgentProductsNotAvailableError`
+- added type `AgentProductsNotAvailableWarning`
 - added type `AgentShoppingListUnresolvedError`
+- added type `AgentUnavailableProduct`
+- added type `AgentUnresolvedProduct`
+- added type `AgentUnresolvedProductReason`
 - added type `GraphQLAgentMissingCurrencyError`
 - added type `GraphQLAgentShoppingListUnresolvedError`
+- added type `LanguageNotConfiguredError`
+- added type `SearchFeatureNotEnabledError`
+- added type `GraphQLLanguageNotConfiguredError`
+- added type `GraphQLSearchFeatureNotEnabledError`
+- added type `ProductDiscountValueFixed`
+- added type `ProductDiscountValueFixedDraft`
+- added type `ProductDiscountSetCustomFieldAction`
+- added type `ProductDiscountSetCustomTypeAction`
 </details>
 
 
@@ -26,12 +39,25 @@
 
 
 <details>
+<summary>Deprecated Property(s)</summary>
+
+- property `AgentProductsNotFoundWarning::products` is removed
+</details>
+
+
+<details>
 <summary>Added Property(s)</summary>
 
+- added property `unresolvedProducts` to type `AgentProductsNotFoundError`
+- added property `unresolvedProducts` to type `AgentProductsNotFoundWarning`
 - added property `shoppingList` to type `AgentResponsesPayload`
 - added property `shoppingList` to type `AgentResponsesRequest`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessage`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessagePayload`
+- added property `priceMode` to type `LineItemImportDraft`
+- added property `totalPrice` to type `LineItemImportDraft`
+- added property `custom` to type `ProductDiscount`
+- added property `custom` to type `ProductDiscountDraft`
 </details>
 
 
@@ -39,6 +65,21 @@
 <summary>Changed Property(s)</summary>
 
 - :warning: changed property `count` of type `ReviewRatingStatistics` from type `integer` to `number`
+</details>
+
+
+<details>
+<summary>Added Enum(s)</summary>
+
+- added enum `product-discount` to type `ResourceTypeId`
+</details>
+
+
+<details>
+<summary>Removed Enum(s)</summary>
+
+- :warning: removed enum `product-tailoring` from type `ResourceTypeId`
+- :warning: removed enum `reservation` from type `ResourceTypeId`
 </details>
 
 
@@ -53,6 +94,14 @@
 <summary>Added Method(s)</summary>
 
 - added method `apiRoot.withProjectKey().extensions().validate().post()`
+</details>
+
+**Import changes**
+
+<details>
+<summary>Added Property(s)</summary>
+
+- added property `stores` to type `CategoryImport`
 </details>
 
 **History changes**

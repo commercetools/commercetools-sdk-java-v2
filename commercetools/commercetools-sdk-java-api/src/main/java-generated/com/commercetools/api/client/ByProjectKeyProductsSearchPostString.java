@@ -17,7 +17,7 @@ import org.apache.commons.lang3.builder.HashCodeBuilder;
 import tools.jackson.core.type.TypeReference;
 
 /**
- *  <p>If indexing is in progress or if Product Search is inactive, an <a href="https://docs.commercetools.com/apis/ctp:api:type:ObjectNotFoundError" rel="nofollow">ObjectNotFound</a> error is returned. If inactive, you can <span>reactivate</span> it.</p>
+ *  <p>If indexing is in progress or if Product Search is inactive, an <a href="https://docs.commercetools.com/apis/ctp:api:type:ObjectNotFoundError" rel="nofollow">ObjectNotFound</a> error is returned. If inactive, you can <span>reactivate</span> it. If the request uses a Search feature that is not enabled for the Project, a <a href="https://docs.commercetools.com/apis/ctp:api:type:SearchFeatureNotEnabledError" rel="nofollow">SearchFeatureNotEnabled</a> error is returned.</p>
  *
  * <hr>
  * <div class=code-example>

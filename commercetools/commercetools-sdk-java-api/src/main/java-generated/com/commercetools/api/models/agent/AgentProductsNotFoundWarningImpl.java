@@ -18,7 +18,8 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog or are unavailable in the bound Store. The omitted Products are excluded from the created entity.</p>
+ *  <p>Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog. The omitted Products are excluded from the created entity.</p>
+ *  <p>Until the <code>products</code> field is removed, this warning is also returned when all Products resolve but some are not available in the bound Store. In this case, <code>unresolvedProducts</code> is empty. For details about the unavailable Products, see <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentProductsNotAvailableWarning" rel="nofollow">AgentProductsNotAvailableWarning</a>.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class AgentProductsNotFoundWarningImpl implements AgentProductsNotFoundWarning, ModelBase {
@@ -27,16 +28,16 @@ public class AgentProductsNotFoundWarningImpl implements AgentProductsNotFoundWa
 
     private String message;
 
-    private java.util.List<String> products;
+    private java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts;
 
     /**
      * create instance with all properties
      */
     @JsonCreator
     AgentProductsNotFoundWarningImpl(@JsonProperty("message") final String message,
-            @JsonProperty("products") final java.util.List<String> products) {
+            @JsonProperty("unresolvedProducts") final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
         this.message = message;
-        this.products = products;
+        this.unresolvedProducts = unresolvedProducts;
         this.code = PRODUCTS_NOT_FOUND;
     }
 
@@ -64,23 +65,25 @@ public class AgentProductsNotFoundWarningImpl implements AgentProductsNotFoundWa
     }
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
      */
 
-    public java.util.List<String> getProducts() {
-        return this.products;
+    public java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> getUnresolvedProducts() {
+        return this.unresolvedProducts;
     }
 
     public void setMessage(final String message) {
         this.message = message;
     }
 
-    public void setProducts(final String... products) {
-        this.products = new ArrayList<>(Arrays.asList(products));
+    public void setUnresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        this.unresolvedProducts = new ArrayList<>(Arrays.asList(unresolvedProducts));
     }
 
-    public void setProducts(final java.util.List<String> products) {
-        this.products = products;
+    public void setUnresolvedProducts(
+            final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
+        this.unresolvedProducts = unresolvedProducts;
     }
 
     @Override
@@ -95,23 +98,23 @@ public class AgentProductsNotFoundWarningImpl implements AgentProductsNotFoundWa
 
         return new EqualsBuilder().append(code, that.code)
                 .append(message, that.message)
-                .append(products, that.products)
+                .append(unresolvedProducts, that.unresolvedProducts)
                 .append(code, that.code)
                 .append(message, that.message)
-                .append(products, that.products)
+                .append(unresolvedProducts, that.unresolvedProducts)
                 .isEquals();
     }
 
     @Override
     public int hashCode() {
-        return new HashCodeBuilder(17, 37).append(code).append(message).append(products).toHashCode();
+        return new HashCodeBuilder(17, 37).append(code).append(message).append(unresolvedProducts).toHashCode();
     }
 
     @Override
     public String toString() {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("code", code)
                 .append("message", message)
-                .append("products", products)
+                .append("unresolvedProducts", unresolvedProducts)
                 .build();
     }
 

@@ -34,7 +34,9 @@ public class ProductDiscountDraftTest {
                 new Object[] { "validFrom",
                         ProductDiscountDraft.builder().validFrom(ZonedDateTime.parse("2023-06-01T12:00Z")) },
                 new Object[] { "validUntil",
-                        ProductDiscountDraft.builder().validUntil(ZonedDateTime.parse("2023-06-01T12:00Z")) } };
+                        ProductDiscountDraft.builder().validUntil(ZonedDateTime.parse("2023-06-01T12:00Z")) },
+                new Object[] { "custom", ProductDiscountDraft.builder()
+                        .custom(new com.commercetools.api.models.type.CustomFieldsDraftImpl()) } };
     }
 
     @Test
@@ -100,5 +102,13 @@ public class ProductDiscountDraftTest {
         ProductDiscountDraft value = ProductDiscountDraft.of();
         value.setValidUntil(ZonedDateTime.parse("2023-06-01T12:00Z"));
         Assertions.assertThat(value.getValidUntil()).isEqualTo(ZonedDateTime.parse("2023-06-01T12:00Z"));
+    }
+
+    @Test
+    public void custom() {
+        ProductDiscountDraft value = ProductDiscountDraft.of();
+        value.setCustom(new com.commercetools.api.models.type.CustomFieldsDraftImpl());
+        Assertions.assertThat(value.getCustom())
+                .isEqualTo(new com.commercetools.api.models.type.CustomFieldsDraftImpl());
     }
 }

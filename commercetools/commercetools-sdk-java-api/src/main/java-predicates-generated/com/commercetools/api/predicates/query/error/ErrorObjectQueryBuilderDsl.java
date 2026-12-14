@@ -119,6 +119,13 @@ public class ErrorObjectQueryBuilderDsl {
             ErrorObjectQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ErrorObjectQueryBuilderDsl> asProductsNotAvailable(
+            Function<com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableErrorQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableErrorQueryBuilderDsl.of()),
+            ErrorObjectQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ErrorObjectQueryBuilderDsl> asProductsNotFound(
             Function<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundErrorQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
@@ -528,6 +535,13 @@ public class ErrorObjectQueryBuilderDsl {
             ErrorObjectQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ErrorObjectQueryBuilderDsl> asLanguageNotConfigured(
+            Function<com.commercetools.api.predicates.query.error.LanguageNotConfiguredErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.error.LanguageNotConfiguredErrorQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.error.LanguageNotConfiguredErrorQueryBuilderDsl.of()),
+            ErrorObjectQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ErrorObjectQueryBuilderDsl> asLanguageUsedInStores(
             Function<com.commercetools.api.predicates.query.error.LanguageUsedInStoresErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.error.LanguageUsedInStoresErrorQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
@@ -767,6 +781,13 @@ public class ErrorObjectQueryBuilderDsl {
             Function<com.commercetools.api.predicates.query.error.SearchFacetPathNotFoundErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.error.SearchFacetPathNotFoundErrorQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
             fn.apply(com.commercetools.api.predicates.query.error.SearchFacetPathNotFoundErrorQueryBuilderDsl.of()),
+            ErrorObjectQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<ErrorObjectQueryBuilderDsl> asSearchFeatureNotEnabled(
+            Function<com.commercetools.api.predicates.query.error.SearchFeatureNotEnabledErrorQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.error.SearchFeatureNotEnabledErrorQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.error.SearchFeatureNotEnabledErrorQueryBuilderDsl.of()),
             ErrorObjectQueryBuilderDsl::of);
     }
 

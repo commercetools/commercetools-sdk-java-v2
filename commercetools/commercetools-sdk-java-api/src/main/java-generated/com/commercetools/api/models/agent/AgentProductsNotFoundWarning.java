@@ -4,6 +4,7 @@ package com.commercetools.api.models.agent;
 import java.time.*;
 import java.util.*;
 import java.util.function.Function;
+import java.util.stream.Collectors;
 
 import javax.annotation.Nullable;
 
@@ -12,11 +13,13 @@ import com.fasterxml.jackson.annotation.*;
 
 import io.vrap.rmf.base.client.utils.Generated;
 
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog or are unavailable in the bound Store. The omitted Products are excluded from the created entity.</p>
+ *  <p>Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog. The omitted Products are excluded from the created entity.</p>
+ *  <p>Until the <code>products</code> field is removed, this warning is also returned when all Products resolve but some are not available in the bound Store. In this case, <code>unresolvedProducts</code> is empty. For details about the unavailable Products, see <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentProductsNotAvailableWarning" rel="nofollow">AgentProductsNotAvailableWarning</a>.</p>
  *
  * <hr>
  * Example to create an instance using the builder pattern
@@ -25,6 +28,7 @@ import tools.jackson.databind.annotation.*;
  *     AgentProductsNotFoundWarning agentProductsNotFoundWarning = AgentProductsNotFoundWarning.builder()
  *             .message("{message}")
  *             .plusProducts(productsBuilder -> productsBuilder)
+ *             .plusUnresolvedProducts(unresolvedProductsBuilder -> unresolvedProductsBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -56,12 +60,13 @@ public interface AgentProductsNotFoundWarning extends WarningObject {
     public String getMessage();
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @return products
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @return unresolvedProducts
      */
     @NotNull
-    @JsonProperty("products")
-    public List<String> getProducts();
+    @Valid
+    @JsonProperty("unresolvedProducts")
+    public List<AgentUnresolvedProduct> getUnresolvedProducts();
 
     /**
      *  <p>Plain text description of the omitted Products.</p>
@@ -71,19 +76,19 @@ public interface AgentProductsNotFoundWarning extends WarningObject {
     public void setMessage(final String message);
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @param products values to be set
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param unresolvedProducts values to be set
      */
 
     @JsonIgnore
-    public void setProducts(final String... products);
+    public void setUnresolvedProducts(final AgentUnresolvedProduct... unresolvedProducts);
 
     /**
-     *  <p>Identifiers of the Products that could not be matched to the catalog or are unavailable in the bound Store, as they appeared in the input.</p>
-     * @param products values to be set
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Doesn't include Products that are not available in the bound Store. Empty if the warning is returned only for unavailable Products.</p>
+     * @param unresolvedProducts values to be set
      */
 
-    public void setProducts(final List<String> products);
+    public void setUnresolvedProducts(final List<AgentUnresolvedProduct> unresolvedProducts);
 
     /**
      * factory method
@@ -101,7 +106,7 @@ public interface AgentProductsNotFoundWarning extends WarningObject {
     public static AgentProductsNotFoundWarning of(final AgentProductsNotFoundWarning template) {
         AgentProductsNotFoundWarningImpl instance = new AgentProductsNotFoundWarningImpl();
         instance.setMessage(template.getMessage());
-        instance.setProducts(template.getProducts());
+        instance.setUnresolvedProducts(template.getUnresolvedProducts());
         return instance;
     }
 
@@ -119,7 +124,11 @@ public interface AgentProductsNotFoundWarning extends WarningObject {
         }
         AgentProductsNotFoundWarningImpl instance = new AgentProductsNotFoundWarningImpl();
         instance.setMessage(template.getMessage());
-        instance.setProducts(Optional.ofNullable(template.getProducts()).map(ArrayList::new).orElse(null));
+        instance.setUnresolvedProducts(Optional.ofNullable(template.getUnresolvedProducts())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.agent.AgentUnresolvedProduct::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
         return instance;
     }
 

@@ -20,7 +20,7 @@ public interface ResourceTypeId extends JsonEnum {
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Address" rel="nofollow">Address</a> on <a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">BusinessUnit</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:Cart" rel="nofollow">Cart</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:Order" rel="nofollow">Order</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderEdit" rel="nofollow">OrderEdit</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:Customer" rel="nofollow">Customer</a>, and <a href="https://docs.commercetools.com/apis/ctp:api:type:Channel" rel="nofollow">Channel</a></p> */
     ResourceTypeId ADDRESS = ResourceTypeIdEnum.ADDRESS;
     /**
-    <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Asset" rel="nofollow">Asset</a> on <a href="https://docs.commercetools.com/apis/ctp:api:type:Category" rel="nofollow">Category</a> and <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductVariant" rel="nofollow">ProductVariant</a></p> */
+    <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Asset" rel="nofollow">Asset</a> on <a href="https://docs.commercetools.com/apis/ctp:api:type:Category" rel="nofollow">Category</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductVariant" rel="nofollow">ProductVariant</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:Variant" rel="nofollow">Variant</a>, and <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductVariantTailoring" rel="nofollow">ProductVariantTailoring</a></p> */
     ResourceTypeId ASSET = ResourceTypeIdEnum.ASSET;
     /**
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:ApprovalFlow" rel="nofollow">ApprovalFlow</a> - Only available for <span>B2B</span>-enabled Projects.</p> */
@@ -89,20 +89,17 @@ public interface ResourceTypeId extends JsonEnum {
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:PaymentMethodInfo" rel="nofollow">PaymentMethodInfo</a> on <a href="https://docs.commercetools.com/apis/ctp:api:type:Payment" rel="nofollow">Payment</a></p> */
     ResourceTypeId PAYMENT_METHOD_INFO = ResourceTypeIdEnum.PAYMENT_METHOD_INFO;
     /**
+    <p><a href="https://docs.commercetools.com/apis/ctp:api:type:ProductDiscount" rel="nofollow">ProductDiscount</a></p> */
+    ResourceTypeId PRODUCT_DISCOUNT = ResourceTypeIdEnum.PRODUCT_DISCOUNT;
+    /**
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Embedded Price</a> on <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductVariant" rel="nofollow">ProductVariant</a></p> */
     ResourceTypeId PRODUCT_PRICE = ResourceTypeIdEnum.PRODUCT_PRICE;
     /**
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSelection" rel="nofollow">ProductSelection</a></p> */
     ResourceTypeId PRODUCT_SELECTION = ResourceTypeIdEnum.PRODUCT_SELECTION;
     /**
-    <p><a href="https://docs.commercetools.com/apis/ctp:api:type:ProductTailoring" rel="nofollow">ProductTailoring</a></p> */
-    ResourceTypeId PRODUCT_TAILORING = ResourceTypeIdEnum.PRODUCT_TAILORING;
-    /**
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Quote" rel="nofollow">Quote</a>, <a href="https://docs.commercetools.com/apis/ctp:api:type:QuoteRequest" rel="nofollow">QuoteRequest</a> and <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedQuote" rel="nofollow">StagedQuote</a>. When a <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedQuote" rel="nofollow">StagedQuote</a> is created, the <a href="https://docs.commercetools.com/apis/ctp:api:type:CustomFields" rel="nofollow">CustomFields</a> will be copied from the <a href="https://docs.commercetools.com/apis/ctp:api:type:QuoteRequest" rel="nofollow">QuoteRequest</a> and when a <a href="https://docs.commercetools.com/apis/ctp:api:type:Quote" rel="nofollow">Quote</a> is created, the <a href="https://docs.commercetools.com/apis/ctp:api:type:CustomFields" rel="nofollow">CustomFields</a> will be copied from the <a href="https://docs.commercetools.com/apis/ctp:api:type:StagedQuote" rel="nofollow">StagedQuote</a>. For this reason, the Types for Quotes are also valid for QuoteRequests and StagedQuotes, and hence all have the same identifier: <code>quote</code>.</p> */
     ResourceTypeId QUOTE = ResourceTypeIdEnum.QUOTE;
-    /**
-    <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Reservation" rel="nofollow">Reservation</a></p> */
-    ResourceTypeId RESERVATION = ResourceTypeIdEnum.RESERVATION;
     /**
     <p><a href="https://docs.commercetools.com/apis/ctp:api:type:Review" rel="nofollow">Review</a></p> */
     ResourceTypeId REVIEW = ResourceTypeIdEnum.REVIEW;
@@ -256,6 +253,11 @@ public interface ResourceTypeId extends JsonEnum {
         PAYMENT_METHOD_INFO("payment-method-info"),
 
         /**
+         * product-discount
+         */
+        PRODUCT_DISCOUNT("product-discount"),
+
+        /**
          * product-price
          */
         PRODUCT_PRICE("product-price"),
@@ -266,19 +268,9 @@ public interface ResourceTypeId extends JsonEnum {
         PRODUCT_SELECTION("product-selection"),
 
         /**
-         * product-tailoring
-         */
-        PRODUCT_TAILORING("product-tailoring"),
-
-        /**
          * quote
          */
         QUOTE("quote"),
-
-        /**
-         * reservation
-         */
-        RESERVATION("reservation"),
 
         /**
          * review

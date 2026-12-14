@@ -2,6 +2,7 @@
 package com.commercetools.api.models.agent;
 
 import java.util.*;
+import java.util.function.Function;
 
 import io.vrap.rmf.base.client.Builder;
 import io.vrap.rmf.base.client.utils.Generated;
@@ -14,6 +15,7 @@ import io.vrap.rmf.base.client.utils.Generated;
  * <pre><code class='java'>
  *     AgentProductsNotFoundError agentProductsNotFoundError = AgentProductsNotFoundError.builder()
  *             .message("{message}")
+ *             .plusUnresolvedProducts(unresolvedProductsBuilder -> unresolvedProductsBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -24,6 +26,8 @@ public class AgentProductsNotFoundErrorBuilder implements Builder<AgentProductsN
     private String message;
 
     private Map<String, java.lang.Object> values = new HashMap<>();
+
+    private java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts;
 
     /**
      *  <p>Plain text description of the error.</p>
@@ -63,6 +67,98 @@ public class AgentProductsNotFoundErrorBuilder implements Builder<AgentProductsN
     }
 
     /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param unresolvedProducts value to be set
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder unresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        this.unresolvedProducts = new ArrayList<>(Arrays.asList(unresolvedProducts));
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param unresolvedProducts value to be set
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder unresolvedProducts(
+            final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
+        this.unresolvedProducts = unresolvedProducts;
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param unresolvedProducts value to be set
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder plusUnresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        if (this.unresolvedProducts == null) {
+            this.unresolvedProducts = new ArrayList<>();
+        }
+        this.unresolvedProducts.addAll(Arrays.asList(unresolvedProducts));
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder plusUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProductBuilder> builder) {
+        if (this.unresolvedProducts == null) {
+            this.unresolvedProducts = new ArrayList<>();
+        }
+        this.unresolvedProducts
+                .add(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder withUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProductBuilder> builder) {
+        this.unresolvedProducts = new ArrayList<>();
+        this.unresolvedProducts
+                .add(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder addUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProduct> builder) {
+        return plusUnresolvedProducts(
+            builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()));
+    }
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param builder function to build the unresolvedProducts value
+     * @return Builder
+     */
+
+    public AgentProductsNotFoundErrorBuilder setUnresolvedProducts(
+            Function<com.commercetools.api.models.agent.AgentUnresolvedProductBuilder, com.commercetools.api.models.agent.AgentUnresolvedProduct> builder) {
+        return unresolvedProducts(builder.apply(com.commercetools.api.models.agent.AgentUnresolvedProductBuilder.of()));
+    }
+
+    /**
      *  <p>Plain text description of the error.</p>
      * @return message
      */
@@ -81,12 +177,23 @@ public class AgentProductsNotFoundErrorBuilder implements Builder<AgentProductsN
     }
 
     /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @return unresolvedProducts
+     */
+
+    public java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> getUnresolvedProducts() {
+        return this.unresolvedProducts;
+    }
+
+    /**
      * builds AgentProductsNotFoundError with checking for non-null required values
      * @return AgentProductsNotFoundError
      */
     public AgentProductsNotFoundError build() {
         Objects.requireNonNull(message, AgentProductsNotFoundError.class + ": message is missing");
-        return new AgentProductsNotFoundErrorImpl(message, values);
+        Objects.requireNonNull(unresolvedProducts,
+            AgentProductsNotFoundError.class + ": unresolvedProducts is missing");
+        return new AgentProductsNotFoundErrorImpl(message, values, unresolvedProducts);
     }
 
     /**
@@ -94,7 +201,7 @@ public class AgentProductsNotFoundErrorBuilder implements Builder<AgentProductsN
      * @return AgentProductsNotFoundError
      */
     public AgentProductsNotFoundError buildUnchecked() {
-        return new AgentProductsNotFoundErrorImpl(message, values);
+        return new AgentProductsNotFoundErrorImpl(message, values, unresolvedProducts);
     }
 
     /**
@@ -114,6 +221,7 @@ public class AgentProductsNotFoundErrorBuilder implements Builder<AgentProductsN
         AgentProductsNotFoundErrorBuilder builder = new AgentProductsNotFoundErrorBuilder();
         builder.message = template.getMessage();
         builder.values = template.values();
+        builder.unresolvedProducts = template.getUnresolvedProducts();
         return builder;
     }
 

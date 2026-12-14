@@ -10,9 +10,11 @@ import javax.annotation.Nullable;
 
 import com.commercetools.api.models.cart.InventoryMode;
 import com.commercetools.api.models.cart.ItemShippingDetailsDraft;
+import com.commercetools.api.models.cart.LineItemPriceMode;
 import com.commercetools.api.models.cart.TaxedPriceDraft;
 import com.commercetools.api.models.channel.ChannelResourceIdentifier;
 import com.commercetools.api.models.common.LocalizedString;
+import com.commercetools.api.models.common.Money;
 import com.commercetools.api.models.common.PriceDraft;
 import com.commercetools.api.models.tax_category.TaxRate;
 import com.commercetools.api.models.type.CustomFieldsDraft;
@@ -113,6 +115,25 @@ public interface LineItemImportDraft extends com.commercetools.api.models.Custom
     @Valid
     @JsonProperty("taxedPrice")
     public TaxedPriceDraft getTaxedPrice();
+
+    /**
+     *  <p>Indicates how the price of the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> is set.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and <code>totalPrice</code> is not set, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and the <code>taxCalculationMode</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderImportDraft" rel="nofollow">OrderImportDraft</a> is <code>UnitPriceLevel</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return priceMode
+     */
+
+    @JsonProperty("priceMode")
+    public LineItemPriceMode getPriceMode();
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return totalPrice
+     */
+    @Valid
+    @JsonProperty("totalPrice")
+    public Money getTotalPrice();
 
     /**
      *  <p>The Channel used to <span>select a Price</span>. This Channel must have the <code>ProductDistribution</code> role.</p>
@@ -221,6 +242,23 @@ public interface LineItemImportDraft extends com.commercetools.api.models.Custom
     public void setTaxedPrice(final TaxedPriceDraft taxedPrice);
 
     /**
+     *  <p>Indicates how the price of the resulting <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> is set.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and <code>totalPrice</code> is not set, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     *  <p>If <code>priceMode</code> is <code>ExternalTotal</code> and the <code>taxCalculationMode</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:OrderImportDraft" rel="nofollow">OrderImportDraft</a> is <code>UnitPriceLevel</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param priceMode value to be set
+     */
+
+    public void setPriceMode(final LineItemPriceMode priceMode);
+
+    /**
+     *  <p>Total price of the Line Item. Required if <code>priceMode</code> is <code>ExternalTotal</code>. Must have the same currency as the other prices in the Order.</p>
+     *  <p>If set and <code>priceMode</code> is not <code>ExternalTotal</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param totalPrice value to be set
+     */
+
+    public void setTotalPrice(final Money totalPrice);
+
+    /**
      *  <p>The Channel used to <span>select a Price</span>. This Channel must have the <code>ProductDistribution</code> role.</p>
      * @param distributionChannel value to be set
      */
@@ -293,6 +331,8 @@ public interface LineItemImportDraft extends com.commercetools.api.models.Custom
         instance.setPrice(template.getPrice());
         instance.setTaxRate(template.getTaxRate());
         instance.setTaxedPrice(template.getTaxedPrice());
+        instance.setPriceMode(template.getPriceMode());
+        instance.setTotalPrice(template.getTotalPrice());
         instance.setDistributionChannel(template.getDistributionChannel());
         instance.setSupplyChannel(template.getSupplyChannel());
         instance.setInventoryMode(template.getInventoryMode());
@@ -324,6 +364,8 @@ public interface LineItemImportDraft extends com.commercetools.api.models.Custom
         instance.setPrice(com.commercetools.api.models.common.PriceDraft.deepCopy(template.getPrice()));
         instance.setTaxRate(com.commercetools.api.models.tax_category.TaxRate.deepCopy(template.getTaxRate()));
         instance.setTaxedPrice(com.commercetools.api.models.cart.TaxedPriceDraft.deepCopy(template.getTaxedPrice()));
+        instance.setPriceMode(template.getPriceMode());
+        instance.setTotalPrice(com.commercetools.api.models.common.Money.deepCopy(template.getTotalPrice()));
         instance.setDistributionChannel(
             com.commercetools.api.models.channel.ChannelResourceIdentifier.deepCopy(template.getDistributionChannel()));
         instance.setSupplyChannel(

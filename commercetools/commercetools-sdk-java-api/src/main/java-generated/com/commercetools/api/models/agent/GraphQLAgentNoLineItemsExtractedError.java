@@ -16,7 +16,7 @@ import jakarta.validation.constraints.NotNull;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or files.</p>
+ *  <p>Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or file.</p>
  *
  * <hr>
  * Example to create an instance using the builder pattern

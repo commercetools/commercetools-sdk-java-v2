@@ -19,6 +19,10 @@ public class ProductDiscountValueDraftBuilder {
         return com.commercetools.api.models.product_discount.ProductDiscountValueExternalDraftBuilder.of();
     }
 
+    public com.commercetools.api.models.product_discount.ProductDiscountValueFixedDraftBuilder fixedBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountValueFixedDraftBuilder.of();
+    }
+
     public com.commercetools.api.models.product_discount.ProductDiscountValueRelativeDraftBuilder relativeBuilder() {
         return com.commercetools.api.models.product_discount.ProductDiscountValueRelativeDraftBuilder.of();
     }

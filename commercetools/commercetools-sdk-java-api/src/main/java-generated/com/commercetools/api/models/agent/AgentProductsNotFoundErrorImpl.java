@@ -30,14 +30,18 @@ public class AgentProductsNotFoundErrorImpl implements AgentProductsNotFoundErro
 
     private Map<String, java.lang.Object> values;
 
+    private java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts;
+
     /**
      * create instance with all properties
      */
     @JsonCreator
     AgentProductsNotFoundErrorImpl(@JsonProperty("message") final String message,
-            @JsonAnySetter @JsonProperty("values") final Map<String, java.lang.Object> values) {
+            @JsonAnySetter @JsonProperty("values") final Map<String, java.lang.Object> values,
+            @JsonProperty("unresolvedProducts") final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
         this.message = message;
         this.values = values;
+        this.unresolvedProducts = unresolvedProducts;
         this.code = PRODUCTS_NOT_FOUND;
     }
 
@@ -72,6 +76,14 @@ public class AgentProductsNotFoundErrorImpl implements AgentProductsNotFoundErro
         return values;
     }
 
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     */
+
+    public java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> getUnresolvedProducts() {
+        return this.unresolvedProducts;
+    }
+
     public void setMessage(final String message) {
         this.message = message;
     }
@@ -81,6 +93,16 @@ public class AgentProductsNotFoundErrorImpl implements AgentProductsNotFoundErro
             values = new HashMap<>();
         }
         values.put(key, value);
+    }
+
+    public void setUnresolvedProducts(
+            final com.commercetools.api.models.agent.AgentUnresolvedProduct... unresolvedProducts) {
+        this.unresolvedProducts = new ArrayList<>(Arrays.asList(unresolvedProducts));
+    }
+
+    public void setUnresolvedProducts(
+            final java.util.List<com.commercetools.api.models.agent.AgentUnresolvedProduct> unresolvedProducts) {
+        this.unresolvedProducts = unresolvedProducts;
     }
 
     @Override
@@ -96,15 +118,21 @@ public class AgentProductsNotFoundErrorImpl implements AgentProductsNotFoundErro
         return new EqualsBuilder().append(code, that.code)
                 .append(message, that.message)
                 .append(values, that.values)
+                .append(unresolvedProducts, that.unresolvedProducts)
                 .append(code, that.code)
                 .append(message, that.message)
                 .append(values, that.values)
+                .append(unresolvedProducts, that.unresolvedProducts)
                 .isEquals();
     }
 
     @Override
     public int hashCode() {
-        return new HashCodeBuilder(17, 37).append(code).append(message).append(values).toHashCode();
+        return new HashCodeBuilder(17, 37).append(code)
+                .append(message)
+                .append(values)
+                .append(unresolvedProducts)
+                .toHashCode();
     }
 
     @Override
@@ -112,6 +140,7 @@ public class AgentProductsNotFoundErrorImpl implements AgentProductsNotFoundErro
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("code", code)
                 .append("message", message)
                 .append("values", values)
+                .append("unresolvedProducts", unresolvedProducts)
                 .build();
     }
 

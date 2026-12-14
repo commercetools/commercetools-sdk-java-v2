@@ -19,7 +19,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or files.</p>
+ *  <p>Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or file.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class AgentNoLineItemsExtractedErrorImpl implements AgentNoLineItemsExtractedError, ModelBase {

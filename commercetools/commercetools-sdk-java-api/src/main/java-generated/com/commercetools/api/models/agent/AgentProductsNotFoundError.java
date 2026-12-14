@@ -4,6 +4,7 @@ package com.commercetools.api.models.agent;
 import java.time.*;
 import java.util.*;
 import java.util.function.Function;
+import java.util.stream.Collectors;
 
 import javax.annotation.Nullable;
 
@@ -12,6 +13,7 @@ import com.fasterxml.jackson.annotation.*;
 
 import io.vrap.rmf.base.client.utils.Generated;
 
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import tools.jackson.databind.annotation.*;
 
@@ -24,6 +26,7 @@ import tools.jackson.databind.annotation.*;
  * <pre><code class='java'>
  *     AgentProductsNotFoundError agentProductsNotFoundError = AgentProductsNotFoundError.builder()
  *             .message("{message}")
+ *             .plusUnresolvedProducts(unresolvedProductsBuilder -> unresolvedProductsBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -55,11 +58,35 @@ public interface AgentProductsNotFoundError extends ErrorObject {
     public String getMessage();
 
     /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @return unresolvedProducts
+     */
+    @NotNull
+    @Valid
+    @JsonProperty("unresolvedProducts")
+    public List<AgentUnresolvedProduct> getUnresolvedProducts();
+
+    /**
      *  <p>Plain text description of the error.</p>
      * @param message value to be set
      */
 
     public void setMessage(final String message);
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param unresolvedProducts values to be set
+     */
+
+    @JsonIgnore
+    public void setUnresolvedProducts(final AgentUnresolvedProduct... unresolvedProducts);
+
+    /**
+     *  <p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p>
+     * @param unresolvedProducts values to be set
+     */
+
+    public void setUnresolvedProducts(final List<AgentUnresolvedProduct> unresolvedProducts);
 
     /**
      * factory method
@@ -78,6 +105,7 @@ public interface AgentProductsNotFoundError extends ErrorObject {
         AgentProductsNotFoundErrorImpl instance = new AgentProductsNotFoundErrorImpl();
         instance.setMessage(template.getMessage());
         Optional.ofNullable(template.values()).ifPresent(t -> t.forEach(instance::setValue));
+        instance.setUnresolvedProducts(template.getUnresolvedProducts());
         return instance;
     }
 
@@ -96,6 +124,11 @@ public interface AgentProductsNotFoundError extends ErrorObject {
         AgentProductsNotFoundErrorImpl instance = new AgentProductsNotFoundErrorImpl();
         instance.setMessage(template.getMessage());
         Optional.ofNullable(template.values()).ifPresent(t -> t.forEach(instance::setValue));
+        instance.setUnresolvedProducts(Optional.ofNullable(template.getUnresolvedProducts())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.agent.AgentUnresolvedProduct::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
         return instance;
     }
 

@@ -27,6 +27,7 @@ public class CartDiscountSetRecurringOrderScopeActionBuilder
 
     /**
      *  <p>Scope of the Cart Discount for Recurring Orders.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCode" rel="nofollow">DiscountCodes</a> are not supported for Recurring Orders.</p>
      * @param recurringOrderScope value to be set
      * @return Builder
      */
@@ -39,6 +40,7 @@ public class CartDiscountSetRecurringOrderScopeActionBuilder
 
     /**
      *  <p>Scope of the Cart Discount for Recurring Orders.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCode" rel="nofollow">DiscountCodes</a> are not supported for Recurring Orders.</p>
      * @param builder function to build the recurringOrderScope value
      * @return Builder
      */
@@ -53,6 +55,7 @@ public class CartDiscountSetRecurringOrderScopeActionBuilder
 
     /**
      *  <p>Scope of the Cart Discount for Recurring Orders.</p>
+     *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCode" rel="nofollow">DiscountCodes</a> are not supported for Recurring Orders.</p>
      * @return recurringOrderScope
      */
 

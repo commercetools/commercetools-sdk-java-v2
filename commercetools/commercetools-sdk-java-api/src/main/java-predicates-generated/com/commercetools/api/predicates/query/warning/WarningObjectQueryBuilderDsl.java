@@ -32,6 +32,13 @@ public class WarningObjectQueryBuilderDsl {
             WarningObjectQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asProductsNotAvailable(
+            Function<com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableWarningQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.agent.AgentProductsNotAvailableWarningQueryBuilderDsl.of()),
+            WarningObjectQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asProductsNotFound(
             Function<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundWarningQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

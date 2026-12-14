@@ -19,8 +19,10 @@ public class AgentProductsNotFoundWarningTest {
 
     public static Object[][] objectBuilder() {
         return new Object[][] { new Object[] { "message", AgentProductsNotFoundWarning.builder().message("message") },
-                new Object[] { "products",
-                        AgentProductsNotFoundWarning.builder().products(Collections.singletonList("products")) } };
+                new Object[] { "unresolvedProducts",
+                        AgentProductsNotFoundWarning.builder()
+                                .unresolvedProducts(Collections.singletonList(
+                                    new com.commercetools.api.models.agent.AgentUnresolvedProductImpl())) } };
     }
 
     @Test
@@ -31,9 +33,12 @@ public class AgentProductsNotFoundWarningTest {
     }
 
     @Test
-    public void products() {
+    public void unresolvedProducts() {
         AgentProductsNotFoundWarning value = AgentProductsNotFoundWarning.of();
-        value.setProducts(Collections.singletonList("products"));
-        Assertions.assertThat(value.getProducts()).isEqualTo(Collections.singletonList("products"));
+        value.setUnresolvedProducts(
+            Collections.singletonList(new com.commercetools.api.models.agent.AgentUnresolvedProductImpl()));
+        Assertions.assertThat(value.getUnresolvedProducts())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.api.models.agent.AgentUnresolvedProductImpl()));
     }
 }

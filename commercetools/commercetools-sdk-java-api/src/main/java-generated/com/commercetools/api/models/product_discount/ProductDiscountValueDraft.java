@@ -77,6 +77,14 @@ public interface ProductDiscountValueDraft {
     }
 
     /**
+     * builder for fixed subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.product_discount.ProductDiscountValueFixedDraftBuilder fixedBuilder() {
+        return com.commercetools.api.models.product_discount.ProductDiscountValueFixedDraftBuilder.of();
+    }
+
+    /**
      * builder for relative subtype
      * @return builder
      */

@@ -36,6 +36,11 @@ public class LineItemImportDraftTest {
                 new Object[] { "taxedPrice",
                         LineItemImportDraft.builder()
                                 .taxedPrice(new com.commercetools.api.models.cart.TaxedPriceDraftImpl()) },
+                new Object[] { "priceMode",
+                        LineItemImportDraft.builder()
+                                .priceMode(com.commercetools.api.models.cart.LineItemPriceMode.findEnum("Platform")) },
+                new Object[] { "totalPrice",
+                        LineItemImportDraft.builder().totalPrice(new com.commercetools.api.models.common.MoneyImpl()) },
                 new Object[] { "distributionChannel",
                         LineItemImportDraft.builder()
                                 .distributionChannel(
@@ -112,6 +117,21 @@ public class LineItemImportDraftTest {
         value.setTaxedPrice(new com.commercetools.api.models.cart.TaxedPriceDraftImpl());
         Assertions.assertThat(value.getTaxedPrice())
                 .isEqualTo(new com.commercetools.api.models.cart.TaxedPriceDraftImpl());
+    }
+
+    @Test
+    public void priceMode() {
+        LineItemImportDraft value = LineItemImportDraft.of();
+        value.setPriceMode(com.commercetools.api.models.cart.LineItemPriceMode.findEnum("Platform"));
+        Assertions.assertThat(value.getPriceMode())
+                .isEqualTo(com.commercetools.api.models.cart.LineItemPriceMode.findEnum("Platform"));
+    }
+
+    @Test
+    public void totalPrice() {
+        LineItemImportDraft value = LineItemImportDraft.of();
+        value.setTotalPrice(new com.commercetools.api.models.common.MoneyImpl());
+        Assertions.assertThat(value.getTotalPrice()).isEqualTo(new com.commercetools.api.models.common.MoneyImpl());
     }
 
     @Test

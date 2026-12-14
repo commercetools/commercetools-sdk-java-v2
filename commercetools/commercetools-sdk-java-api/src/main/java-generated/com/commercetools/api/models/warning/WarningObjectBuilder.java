@@ -11,6 +11,14 @@ import io.vrap.rmf.base.client.utils.Generated;
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class WarningObjectBuilder {
 
+    public com.commercetools.api.models.agent.AgentCustomFieldsMisconfiguredWarningBuilder customFieldsMisconfiguredBuilder() {
+        return com.commercetools.api.models.agent.AgentCustomFieldsMisconfiguredWarningBuilder.of();
+    }
+
+    public com.commercetools.api.models.agent.AgentCustomFieldsNotExtractedWarningBuilder customFieldsNotExtractedBuilder() {
+        return com.commercetools.api.models.agent.AgentCustomFieldsNotExtractedWarningBuilder.of();
+    }
+
     public com.commercetools.api.models.agent.AgentFileNotProcessedWarningBuilder fileNotProcessedBuilder() {
         return com.commercetools.api.models.agent.AgentFileNotProcessedWarningBuilder.of();
     }
@@ -21,6 +29,10 @@ public class WarningObjectBuilder {
 
     public com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder productsNotFoundBuilder() {
         return com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder.of();
+    }
+
+    public com.commercetools.api.models.agent.AgentRequiredCustomFieldsMissingWarningBuilder requiredCustomFieldsMissingBuilder() {
+        return com.commercetools.api.models.agent.AgentRequiredCustomFieldsMissingWarningBuilder.of();
     }
 
     public com.commercetools.api.models.warning.CannotChangeReservationExpiryWarningBuilder cannotChangeReservationExpiryBuilder() {

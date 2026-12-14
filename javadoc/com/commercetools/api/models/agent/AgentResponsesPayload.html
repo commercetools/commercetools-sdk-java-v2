@@ -73,7 +73,7 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <hr>
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">AgentResponsesPayload</span></div>
-<div class="block"><p>Structured fields for the <code>payload</code> part of a <code>multipart/form-data</code> <span>/responses</span> request to Intake. <code>prompt</code> is optional when files are attached or <code>shoppingList</code> is set.</p>
+<div class="block"><p>Structured fields for the <code>payload</code> part of a <code>multipart/form-data</code> <span>/responses</span> request to Intake. <code>prompt</code> is optional when a file is attached or <code>shoppingList</code> is set.</p>
   <p>For an <code>application/json</code> request, use <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentResponsesRequest" rel="nofollow">AgentResponsesRequest</a> instead.</p>
 
  <hr>
@@ -278,7 +278,7 @@ loadScripts(document, 'script');</script>
 </span><span class="return-type">@Valid <a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a></span>&nbsp;<span class="element-name">getShoppingList</span>()</div>
 <div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from. Intake reads the list once and uses its Line Items as the Products of the request. The ShoppingList must exist and be accessible to the caller.</p>
   <p>If the Shopping List can't be read, a <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentShoppingListUnresolvedError" rel="nofollow">ShoppingListUnresolved</a> error is returned.</p>
-  <p>If files are attached, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p>
+  <p>If a file is attached, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p>
   <p>If <code>outputType</code> is <code>ShoppingList</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
@@ -347,7 +347,7 @@ loadScripts(document, 'script');</script>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setShoppingList</span><wbr><span class="parameters">(<a href="../shopping_list/ShoppingListResourceIdentifier.html" title="interface in com.commercetools.api.models.shopping_list">ShoppingListResourceIdentifier</a>&nbsp;shoppingList)</span></div>
 <div class="block"><p><a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> to create the Cart or Quote Request from. Intake reads the list once and uses its Line Items as the Products of the request. The ShoppingList must exist and be accessible to the caller.</p>
   <p>If the Shopping List can't be read, a <a href="https://docs.commercetools.com/apis/ctp:api:type:AgentShoppingListUnresolvedError" rel="nofollow">ShoppingListUnresolved</a> error is returned.</p>
-  <p>If files are attached, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p>
+  <p>If a file is attached, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p>
   <p>If <code>outputType</code> is <code>ShoppingList</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidFieldError" rel="nofollow">InvalidField</a> error is returned.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>

@@ -89,6 +89,7 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
  <pre><code class='java'>
      AgentProductsNotFoundError agentProductsNotFoundError = AgentProductsNotFoundError.builder()
              .message("{message}")
+             .plusUnresolvedProducts(unresolvedProductsBuilder -> unresolvedProductsBuilder)
              .build()
  </code></pre>
  </div></div>
@@ -120,25 +121,35 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addValue(java.lang.String,java.lang.Object)" class="member-name-link">addValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;key,
- <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;value)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addUnresolvedProducts(java.util.function.Function)" class="member-name-link">addUnresolvedProducts</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;builder)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addValue(java.lang.String,java.lang.Object)" class="member-name-link">addValue</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;key,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;value)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Error-specific additional fields.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundError</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#build()" class="member-name-link">build</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundError</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#build()" class="member-name-link">build</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">builds AgentProductsNotFoundError with checking for non-null required values</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundError</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#buildUnchecked()" class="member-name-link">buildUnchecked</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundError</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#buildUnchecked()" class="member-name-link">buildUnchecked</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">builds AgentProductsNotFoundError without checking for non-null required values</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMessage()" class="member-name-link">getMessage</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMessage()" class="member-name-link">getMessage</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Plain text description of the error.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getUnresolvedProducts()" class="member-name-link">getUnresolvedProducts</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getValues()" class="member-name-link">getValues</a>()</code></div>
@@ -161,9 +172,39 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <div class="block">create builder for AgentProductsNotFoundError instance</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#values(java.util.Map)" class="member-name-link">values</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;values)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#plusUnresolvedProducts(com.commercetools.api.models.agent.AgentUnresolvedProduct...)" class="member-name-link">plusUnresolvedProducts</a><wbr>(<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>...&nbsp;unresolvedProducts)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#plusUnresolvedProducts(java.util.function.Function)" class="member-name-link">plusUnresolvedProducts</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>&gt;&nbsp;builder)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setUnresolvedProducts(java.util.function.Function)" class="member-name-link">setUnresolvedProducts</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;builder)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#unresolvedProducts(com.commercetools.api.models.agent.AgentUnresolvedProduct...)" class="member-name-link">unresolvedProducts</a><wbr>(<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>...&nbsp;unresolvedProducts)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#unresolvedProducts(java.util.List)" class="member-name-link">unresolvedProducts</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;unresolvedProducts)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#values(java.util.Map)" class="member-name-link">values</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;values)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Error-specific additional fields.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#withUnresolvedProducts(java.util.function.Function)" class="member-name-link">withUnresolvedProducts</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>&gt;&nbsp;builder)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Products that Intake could not match or skipped, with their identifiers.</div>
 </div>
 </div>
 </div>
@@ -238,6 +279,97 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 </section>
 </li>
 <li>
+<section class="detail" id="unresolvedProducts(com.commercetools.api.models.agent.AgentUnresolvedProduct...)">
+<h3>unresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">unresolvedProducts</span><wbr><span class="parameters">(<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>...&nbsp;unresolvedProducts)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>unresolvedProducts</code> - value to be set</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="unresolvedProducts(java.util.List)">
+<h3>unresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">unresolvedProducts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;unresolvedProducts)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>unresolvedProducts</code> - value to be set</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="plusUnresolvedProducts(com.commercetools.api.models.agent.AgentUnresolvedProduct...)">
+<h3>plusUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">plusUnresolvedProducts</span><wbr><span class="parameters">(<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>...&nbsp;unresolvedProducts)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>unresolvedProducts</code> - value to be set</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="plusUnresolvedProducts(java.util.function.Function)">
+<h3>plusUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">plusUnresolvedProducts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>&gt;&nbsp;builder)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>builder</code> - function to build the unresolvedProducts value</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="withUnresolvedProducts(java.util.function.Function)">
+<h3>withUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">withUnresolvedProducts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>&gt;&nbsp;builder)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>builder</code> - function to build the unresolvedProducts value</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="addUnresolvedProducts(java.util.function.Function)">
+<h3>addUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">addUnresolvedProducts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;builder)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>builder</code> - function to build the unresolvedProducts value</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="setUnresolvedProducts(java.util.function.Function)">
+<h3>setUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="AgentProductsNotFoundErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundErrorBuilder</a></span>&nbsp;<span class="element-name">setUnresolvedProducts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Function.html" title="class or interface in java.util.function" class="external-link">Function</a>&lt;<a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a>,<wbr><a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;&nbsp;builder)</span></div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>builder</code> - function to build the unresolvedProducts value</dd>
+<dt>Returns:</dt>
+<dd>Builder</dd>
+</dl>
+</section>
+</li>
+<li>
 <section class="detail" id="getMessage()">
 <h3>getMessage</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getMessage</span>()</div>
@@ -256,6 +388,17 @@ implements <a href="../../../../../io/vrap/rmf/base/client/Builder.html" title="
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>pattern properties</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="getUnresolvedProducts()">
+<h3>getUnresolvedProducts</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a>&gt;</span>&nbsp;<span class="element-name">getUnresolvedProducts</span>()</div>
+<div class="block"><p>Products that Intake could not match or skipped, with their identifiers. Empty if the source list had no lines.</p></div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>unresolvedProducts</dd>
 </dl>
 </section>
 </li>

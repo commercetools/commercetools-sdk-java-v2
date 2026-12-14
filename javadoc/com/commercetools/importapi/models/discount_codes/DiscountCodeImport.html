@@ -357,7 +357,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <div class="member-signature"><span class="annotations">@NotNull
 @Valid
 </span><span class="return-type">@NotNull @Valid <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/CartDiscountKeyReference.html" title="interface in com.commercetools.importapi.models.common">CartDiscountKeyReference</a>&gt;</span>&nbsp;<span class="element-name">getCartDiscounts</span>()</div>
-<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p></div>
+<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>cartDiscounts</dd>
@@ -504,7 +505,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setCartDiscounts(com.commercetools.importapi.models.common.CartDiscountKeyReference...)">
 <h3>setCartDiscounts</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setCartDiscounts</span><wbr><span class="parameters">(<a href="../common/CartDiscountKeyReference.html" title="interface in com.commercetools.importapi.models.common">CartDiscountKeyReference</a>...&nbsp;cartDiscounts)</span></div>
-<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p></div>
+<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>cartDiscounts</code> - values to be set</dd>
@@ -515,7 +517,8 @@ extends <a href="../common/ImportResource.html" title="interface in com.commerce
 <section class="detail" id="setCartDiscounts(java.util.List)">
 <h3>setCartDiscounts</h3>
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">setCartDiscounts</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../common/CartDiscountKeyReference.html" title="interface in com.commercetools.importapi.models.common">CartDiscountKeyReference</a>&gt;&nbsp;cartDiscounts)</span></div>
-<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p></div>
+<div class="block"><p>Maps to <code>DiscountCode.cartDiscounts</code>. If the referenced <a href="https://docs.commercetools.com/apis/ctp:api:type:CartDiscount" rel="nofollow">CartDiscounts</a> do not exist, the <code>state</code> of the <a href="https://docs.commercetools.com/apis/ctp:import:type:ImportOperation" rel="nofollow">ImportOperation</a> will be set to <code>unresolved</code> until the referenced CartDiscounts are created.</p>
+  <p>With a Store-scoped API Client, a DiscountCode is only imported if the referenced CartDiscounts belong to the API Client's Stores. For more information, see <span>Store-scoped Discount Code imports</span>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>cartDiscounts</code> - values to be set</dd>

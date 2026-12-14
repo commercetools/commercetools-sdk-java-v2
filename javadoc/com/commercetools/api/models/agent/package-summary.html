@@ -206,7 +206,7 @@ loadScripts(document, 'script');</script>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentNoLineItemsExtractedError.html" title="interface in com.commercetools.api.models.agent">AgentNoLineItemsExtractedError</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
-<div class="block">Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or files.</div>
+<div class="block">Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or file.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentNoLineItemsExtractedErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentNoLineItemsExtractedErrorBuilder</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
@@ -237,6 +237,28 @@ loadScripts(document, 'script');</script>
  Example to create an instance using the builder pattern
  </div>
 </div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentProductsNotAvailableError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotAvailableError</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="block">Returned by a <span>/responses</span> request when requested Products are not available in the bound Store.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentProductsNotAvailableErrorBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotAvailableErrorBuilder</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">AgentProductsNotAvailableErrorBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentProductsNotAvailableWarning.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotAvailableWarning</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="block">Returned when Intake creates a <a href="https://docs.commercetools.com/apis/ctp:api:type:ShoppingList" rel="nofollow">ShoppingList</a> without some of the requested Products because they are not available in the bound Store.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentProductsNotAvailableWarningBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotAvailableWarningBuilder</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">AgentProductsNotAvailableWarningBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentProductsNotFoundError.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundError</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
 <div class="block">Returned by a <span>/responses</span> request when none of the requested products could be matched to the catalog.</div>
@@ -250,7 +272,7 @@ loadScripts(document, 'script');</script>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentProductsNotFoundWarning.html" title="interface in com.commercetools.api.models.agent">AgentProductsNotFoundWarning</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
-<div class="block">Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog or are unavailable in the bound Store.</div>
+<div class="block">Returned when one or more Products referenced in an Intake <span>API request</span> could not be matched to the catalog.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentProductsNotFoundWarningBuilder.html" title="class in com.commercetools.api.models.agent">AgentProductsNotFoundWarningBuilder</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
@@ -305,7 +327,7 @@ loadScripts(document, 'script');</script>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentResponsesMultipartRequest.html" title="interface in com.commercetools.api.models.agent">AgentResponsesMultipartRequest</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
-<div class="block"><code>multipart/form-data</code> body for a <span>/responses</span> request when files are attached.</div>
+<div class="block"><code>multipart/form-data</code> body for a <span>/responses</span> request when a file is attached.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentResponsesMultipartRequestBuilder.html" title="class in com.commercetools.api.models.agent">AgentResponsesMultipartRequestBuilder</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
@@ -429,6 +451,36 @@ loadScripts(document, 'script');</script>
  Example to create an instance using the builder pattern
  </div>
 </div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentUnavailableProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnavailableProduct</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="block">A SKU that is not available in the bound Store, with the requested Products that resolved to it.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentUnavailableProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnavailableProductBuilder</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">AgentUnavailableProductBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentUnresolvedProduct.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProduct</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="block">A requested Product that Intake omitted, with its identifiers.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="AgentUnresolvedProductBuilder.html" title="class in com.commercetools.api.models.agent">AgentUnresolvedProductBuilder</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">AgentUnresolvedProductBuilder
+ 
+ Example to create an instance using the builder pattern
+ </div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="AgentUnresolvedProductReason.html" title="interface in com.commercetools.api.models.agent">AgentUnresolvedProductReason</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="block">Reason why Intake skipped a line before searching for its Product.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="AgentUnresolvedProductReason.AgentUnresolvedProductReasonEnum.html" title="enum class in com.commercetools.api.models.agent">AgentUnresolvedProductReason.AgentUnresolvedProductReasonEnum</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab3">
+<div class="block">possible values of AgentUnresolvedProductReason</div>
+</div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="GraphQLAgentBusinessUnitAmbiguousError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentBusinessUnitAmbiguousError</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
 <div class="block">Returned by a <span>/responses</span> request when the customer is associated with multiple <a href="https://docs.commercetools.com/apis/ctp:api:type:BusinessUnit" rel="nofollow">Business Units</a> and none could be automatically selected.</div>
@@ -541,7 +593,7 @@ loadScripts(document, 'script');</script>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab1"><a href="GraphQLAgentNoLineItemsExtractedError.html" title="interface in com.commercetools.api.models.agent">GraphQLAgentNoLineItemsExtractedError</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">
-<div class="block">Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or files.</div>
+<div class="block">Returned by a <span>/responses</span> request when no Line Items could be extracted from the provided <code>prompt</code> or file.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="GraphQLAgentNoLineItemsExtractedErrorBuilder.html" title="class in com.commercetools.api.models.agent">GraphQLAgentNoLineItemsExtractedErrorBuilder</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">

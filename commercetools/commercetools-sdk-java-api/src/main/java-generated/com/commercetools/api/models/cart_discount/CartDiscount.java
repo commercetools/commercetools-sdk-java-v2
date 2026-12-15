@@ -48,6 +48,7 @@ import tools.jackson.databind.annotation.*;
  *             .plusReferences(referencesBuilder -> referencesBuilder)
  *             .stackingMode(StackingMode.STACKING)
  *             .recurringOrderScope(recurringOrderScopeBuilder -> recurringOrderScopeBuilder)
+ *             .participateInBestDealSelection(true)
  *             .build()
  * </code></pre>
  * </div>
@@ -258,6 +259,16 @@ public interface CartDiscount
     public RecurringOrderScope getRecurringOrderScope();
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @return participateInBestDealSelection
+     */
+    @NotNull
+    @JsonProperty("participateInBestDealSelection")
+    public Boolean getParticipateInBestDealSelection();
+
+    /**
      *  <p>Unique identifier of the CartDiscount.</p>
      * @param id value to be set
      */
@@ -446,6 +457,15 @@ public interface CartDiscount
     public void setRecurringOrderScope(final RecurringOrderScope recurringOrderScope);
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @param participateInBestDealSelection value to be set
+     */
+
+    public void setParticipateInBestDealSelection(final Boolean participateInBestDealSelection);
+
+    /**
      * factory method
      * @return instance of CartDiscount
      */
@@ -483,6 +503,7 @@ public interface CartDiscount
         instance.setCustom(template.getCustom());
         instance.setDiscountGroup(template.getDiscountGroup());
         instance.setRecurringOrderScope(template.getRecurringOrderScope());
+        instance.setParticipateInBestDealSelection(template.getParticipateInBestDealSelection());
         return instance;
     }
 
@@ -535,6 +556,7 @@ public interface CartDiscount
             com.commercetools.api.models.discount_group.DiscountGroupReference.deepCopy(template.getDiscountGroup()));
         instance.setRecurringOrderScope(com.commercetools.api.models.recurring_order.RecurringOrderScope
                 .deepCopy(template.getRecurringOrderScope()));
+        instance.setParticipateInBestDealSelection(template.getParticipateInBestDealSelection());
         return instance;
     }
 

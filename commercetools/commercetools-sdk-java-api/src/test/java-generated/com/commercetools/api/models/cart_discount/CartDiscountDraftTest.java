@@ -53,9 +53,12 @@ public class CartDiscountDraftTest {
                 new Object[] { "discountGroup", CartDiscountDraft.builder()
                         .discountGroup(
                             new com.commercetools.api.models.discount_group.DiscountGroupResourceIdentifierImpl()) },
-                new Object[] { "recurringOrderScope", CartDiscountDraft.builder()
-                        .recurringOrderScope(
-                            new com.commercetools.api.models.recurring_order.RecurringOrderScopeDraftImpl()) } };
+                new Object[] { "recurringOrderScope",
+                        CartDiscountDraft.builder()
+                                .recurringOrderScope(
+                                    new com.commercetools.api.models.recurring_order.RecurringOrderScopeDraftImpl()) },
+                new Object[] { "participateInBestDealSelection",
+                        CartDiscountDraft.builder().participateInBestDealSelection(true) } };
     }
 
     @Test
@@ -178,5 +181,12 @@ public class CartDiscountDraftTest {
         value.setRecurringOrderScope(new com.commercetools.api.models.recurring_order.RecurringOrderScopeDraftImpl());
         Assertions.assertThat(value.getRecurringOrderScope())
                 .isEqualTo(new com.commercetools.api.models.recurring_order.RecurringOrderScopeDraftImpl());
+    }
+
+    @Test
+    public void participateInBestDealSelection() {
+        CartDiscountDraft value = CartDiscountDraft.of();
+        value.setParticipateInBestDealSelection(true);
+        Assertions.assertThat(value.getParticipateInBestDealSelection()).isEqualTo(true);
     }
 }

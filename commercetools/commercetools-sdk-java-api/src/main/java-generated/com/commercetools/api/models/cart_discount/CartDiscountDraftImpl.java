@@ -55,6 +55,8 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
 
     private com.commercetools.api.models.recurring_order.RecurringOrderScopeDraft recurringOrderScope;
 
+    private Boolean participateInBestDealSelection;
+
     /**
      * create instance with all properties
      */
@@ -74,7 +76,8 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
             @JsonProperty("stackingMode") final com.commercetools.api.models.cart_discount.StackingMode stackingMode,
             @JsonProperty("custom") final com.commercetools.api.models.type.CustomFieldsDraft custom,
             @JsonProperty("discountGroup") final com.commercetools.api.models.discount_group.DiscountGroupResourceIdentifier discountGroup,
-            @JsonProperty("recurringOrderScope") final com.commercetools.api.models.recurring_order.RecurringOrderScopeDraft recurringOrderScope) {
+            @JsonProperty("recurringOrderScope") final com.commercetools.api.models.recurring_order.RecurringOrderScopeDraft recurringOrderScope,
+            @JsonProperty("participateInBestDealSelection") final Boolean participateInBestDealSelection) {
         this.name = name;
         this.key = key;
         this.description = description;
@@ -91,6 +94,7 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
         this.custom = custom;
         this.discountGroup = discountGroup;
         this.recurringOrderScope = recurringOrderScope;
+        this.participateInBestDealSelection = participateInBestDealSelection;
     }
 
     /**
@@ -239,6 +243,16 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
         return this.recurringOrderScope;
     }
 
+    /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     */
+
+    public Boolean getParticipateInBestDealSelection() {
+        return this.participateInBestDealSelection;
+    }
+
     public void setName(final com.commercetools.api.models.common.LocalizedString name) {
         this.name = name;
     }
@@ -309,6 +323,10 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
         this.recurringOrderScope = recurringOrderScope;
     }
 
+    public void setParticipateInBestDealSelection(final Boolean participateInBestDealSelection) {
+        this.participateInBestDealSelection = participateInBestDealSelection;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o)
@@ -335,6 +353,7 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
                 .append(custom, that.custom)
                 .append(discountGroup, that.discountGroup)
                 .append(recurringOrderScope, that.recurringOrderScope)
+                .append(participateInBestDealSelection, that.participateInBestDealSelection)
                 .append(name, that.name)
                 .append(key, that.key)
                 .append(description, that.description)
@@ -351,6 +370,7 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
                 .append(custom, that.custom)
                 .append(discountGroup, that.discountGroup)
                 .append(recurringOrderScope, that.recurringOrderScope)
+                .append(participateInBestDealSelection, that.participateInBestDealSelection)
                 .isEquals();
     }
 
@@ -372,6 +392,7 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
                 .append(custom)
                 .append(discountGroup)
                 .append(recurringOrderScope)
+                .append(participateInBestDealSelection)
                 .toHashCode();
     }
 
@@ -393,6 +414,7 @@ public class CartDiscountDraftImpl implements CartDiscountDraft, ModelBase {
                 .append("custom", custom)
                 .append("discountGroup", discountGroup)
                 .append("recurringOrderScope", recurringOrderScope)
+                .append("participateInBestDealSelection", participateInBestDealSelection)
                 .build();
     }
 

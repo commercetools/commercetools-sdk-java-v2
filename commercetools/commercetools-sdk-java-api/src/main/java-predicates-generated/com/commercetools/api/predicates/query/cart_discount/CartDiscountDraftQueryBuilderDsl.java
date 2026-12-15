@@ -141,4 +141,10 @@ public class CartDiscountDraftQueryBuilderDsl {
             CartDiscountDraftQueryBuilderDsl::of);
     }
 
+    public BooleanComparisonPredicateBuilder<CartDiscountDraftQueryBuilderDsl> participateInBestDealSelection() {
+        return new BooleanComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("participateInBestDealSelection")),
+            p -> new CombinationQueryPredicate<>(p, CartDiscountDraftQueryBuilderDsl::of));
+    }
+
 }

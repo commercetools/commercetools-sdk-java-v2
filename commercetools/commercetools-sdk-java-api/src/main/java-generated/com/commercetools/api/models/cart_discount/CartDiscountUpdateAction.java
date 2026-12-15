@@ -182,6 +182,15 @@ public interface CartDiscountUpdateAction
     }
 
     /**
+     * builder for setParticipateInBestDealSelection subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.cart_discount.CartDiscountSetParticipateInBestDealSelectionActionBuilder setParticipateInBestDealSelectionBuilder() {
+        return com.commercetools.api.models.cart_discount.CartDiscountSetParticipateInBestDealSelectionActionBuilder
+                .of();
+    }
+
+    /**
      * builder for setRecurringOrderScope subtype
      * @return builder
      */

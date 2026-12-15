@@ -71,6 +71,9 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
     @Nullable
     private com.commercetools.api.models.recurring_order.RecurringOrderScopeDraft recurringOrderScope;
 
+    @Nullable
+    private Boolean participateInBestDealSelection;
+
     /**
      *  <p>Name of the CartDiscount.</p>
      * @param builder function to build the name value
@@ -517,6 +520,20 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
     }
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @param participateInBestDealSelection value to be set
+     * @return Builder
+     */
+
+    public CartDiscountDraftBuilder participateInBestDealSelection(
+            @Nullable final Boolean participateInBestDealSelection) {
+        this.participateInBestDealSelection = participateInBestDealSelection;
+        return this;
+    }
+
+    /**
      *  <p>Name of the CartDiscount.</p>
      * @return name
      */
@@ -686,6 +703,18 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
     }
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @return participateInBestDealSelection
+     */
+
+    @Nullable
+    public Boolean getParticipateInBestDealSelection() {
+        return this.participateInBestDealSelection;
+    }
+
+    /**
      * builds CartDiscountDraft with checking for non-null required values
      * @return CartDiscountDraft
      */
@@ -695,7 +724,7 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
         Objects.requireNonNull(cartPredicate, CartDiscountDraft.class + ": cartPredicate is missing");
         return new CartDiscountDraftImpl(name, key, description, value, cartPredicate, target, sortOrder, stores,
             isActive, validFrom, validUntil, requiresDiscountCode, stackingMode, custom, discountGroup,
-            recurringOrderScope);
+            recurringOrderScope, participateInBestDealSelection);
     }
 
     /**
@@ -705,7 +734,7 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
     public CartDiscountDraft buildUnchecked() {
         return new CartDiscountDraftImpl(name, key, description, value, cartPredicate, target, sortOrder, stores,
             isActive, validFrom, validUntil, requiresDiscountCode, stackingMode, custom, discountGroup,
-            recurringOrderScope);
+            recurringOrderScope, participateInBestDealSelection);
     }
 
     /**
@@ -739,6 +768,7 @@ public class CartDiscountDraftBuilder implements Builder<CartDiscountDraft> {
         builder.custom = template.getCustom();
         builder.discountGroup = template.getDiscountGroup();
         builder.recurringOrderScope = template.getRecurringOrderScope();
+        builder.participateInBestDealSelection = template.getParticipateInBestDealSelection();
         return builder;
     }
 

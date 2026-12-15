@@ -30,6 +30,7 @@ import io.vrap.rmf.base.client.utils.Generated;
  *             .plusReferences(referencesBuilder -> referencesBuilder)
  *             .stackingMode(StackingMode.STACKING)
  *             .recurringOrderScope(recurringOrderScopeBuilder -> recurringOrderScopeBuilder)
+ *             .participateInBestDealSelection(true)
  *             .build()
  * </code></pre>
  * </div>
@@ -91,6 +92,8 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
     private com.commercetools.api.models.discount_group.DiscountGroupReference discountGroup;
 
     private com.commercetools.api.models.recurring_order.RecurringOrderScope recurringOrderScope;
+
+    private Boolean participateInBestDealSelection;
 
     /**
      *  <p>Unique identifier of the CartDiscount.</p>
@@ -696,6 +699,19 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
     }
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @param participateInBestDealSelection value to be set
+     * @return Builder
+     */
+
+    public CartDiscountBuilder participateInBestDealSelection(final Boolean participateInBestDealSelection) {
+        this.participateInBestDealSelection = participateInBestDealSelection;
+        return this;
+    }
+
+    /**
      *  <p>Unique identifier of the CartDiscount.</p>
      * @return id
      */
@@ -920,6 +936,17 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
     }
 
     /**
+     *  <p>Whether the Cart Discount competes against Product Discounts when selecting the <span>best deal</span>.</p>
+     *  <p>If <code>false</code>, the Cart Discount is excluded from competing, and is applied on top of the discount type that offers the best deal.</p>
+     *  <p>This is effective only if the <a href="https://docs.commercetools.com/apis/ctp:api:type:DiscountCombinationMode" rel="nofollow">DiscountCombinationMode</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Project" rel="nofollow">Project</a> is <code>BestDeal</code> and the Cart Discount targets (Custom) Line Items.</p>
+     * @return participateInBestDealSelection
+     */
+
+    public Boolean getParticipateInBestDealSelection() {
+        return this.participateInBestDealSelection;
+    }
+
+    /**
      * builds CartDiscount with checking for non-null required values
      * @return CartDiscount
      */
@@ -938,9 +965,12 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
         Objects.requireNonNull(references, CartDiscount.class + ": references is missing");
         Objects.requireNonNull(stackingMode, CartDiscount.class + ": stackingMode is missing");
         Objects.requireNonNull(recurringOrderScope, CartDiscount.class + ": recurringOrderScope is missing");
+        Objects.requireNonNull(participateInBestDealSelection,
+            CartDiscount.class + ": participateInBestDealSelection is missing");
         return new CartDiscountImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, key,
             description, value, cartPredicate, target, sortOrder, stores, isActive, validFrom, validUntil,
-            requiresDiscountCode, references, stackingMode, custom, discountGroup, recurringOrderScope);
+            requiresDiscountCode, references, stackingMode, custom, discountGroup, recurringOrderScope,
+            participateInBestDealSelection);
     }
 
     /**
@@ -950,7 +980,8 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
     public CartDiscount buildUnchecked() {
         return new CartDiscountImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, key,
             description, value, cartPredicate, target, sortOrder, stores, isActive, validFrom, validUntil,
-            requiresDiscountCode, references, stackingMode, custom, discountGroup, recurringOrderScope);
+            requiresDiscountCode, references, stackingMode, custom, discountGroup, recurringOrderScope,
+            participateInBestDealSelection);
     }
 
     /**
@@ -991,6 +1022,7 @@ public class CartDiscountBuilder implements Builder<CartDiscount> {
         builder.custom = template.getCustom();
         builder.discountGroup = template.getDiscountGroup();
         builder.recurringOrderScope = template.getRecurringOrderScope();
+        builder.participateInBestDealSelection = template.getParticipateInBestDealSelection();
         return builder;
     }
 

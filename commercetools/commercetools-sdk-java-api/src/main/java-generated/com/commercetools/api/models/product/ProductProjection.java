@@ -221,6 +221,14 @@ public interface ProductProjection extends BaseResource, ProductDataLike, Produc
     public TaxCategoryReference getTaxCategory();
 
     /**
+     *  <p>Key of the tax class of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>.</p>
      * @return state
      */
@@ -414,6 +422,13 @@ public interface ProductProjection extends BaseResource, ProductDataLike, Produc
     public void setTaxCategory(final TaxCategoryReference taxCategory);
 
     /**
+     *  <p>Key of the tax class of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>.</p>
      * @param state value to be set
      */
@@ -485,6 +500,7 @@ public interface ProductProjection extends BaseResource, ProductDataLike, Produc
         instance.setMasterVariant(template.getMasterVariant());
         instance.setVariants(template.getVariants());
         instance.setTaxCategory(template.getTaxCategory());
+        instance.setTaxClass(template.getTaxClass());
         instance.setState(template.getState());
         instance.setReviewRatingStatistics(template.getReviewRatingStatistics());
         instance.setPriceMode(template.getPriceMode());
@@ -541,6 +557,7 @@ public interface ProductProjection extends BaseResource, ProductDataLike, Produc
                 .orElse(null));
         instance.setTaxCategory(
             com.commercetools.api.models.tax_category.TaxCategoryReference.deepCopy(template.getTaxCategory()));
+        instance.setTaxClass(template.getTaxClass());
         instance.setState(com.commercetools.api.models.state.StateReference.deepCopy(template.getState()));
         instance.setReviewRatingStatistics(
             com.commercetools.api.models.review.ReviewRatingStatistics.deepCopy(template.getReviewRatingStatistics()));

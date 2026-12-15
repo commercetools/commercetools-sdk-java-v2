@@ -43,6 +43,14 @@ public interface VariantData {
     public String getSku();
 
     /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Images of the Variant.</p>
      * @return images
      */
@@ -72,6 +80,13 @@ public interface VariantData {
      */
 
     public void setSku(final String sku);
+
+    /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
 
     /**
      *  <p>Images of the Variant.</p>
@@ -134,6 +149,7 @@ public interface VariantData {
     public static VariantData of(final VariantData template) {
         VariantDataImpl instance = new VariantDataImpl();
         instance.setSku(template.getSku());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(template.getImages());
         instance.setAttributes(template.getAttributes());
         instance.setAssets(template.getAssets());
@@ -154,6 +170,7 @@ public interface VariantData {
         }
         VariantDataImpl instance = new VariantDataImpl();
         instance.setSku(template.getSku());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(Optional.ofNullable(template.getImages())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.common.Image::deepCopy)

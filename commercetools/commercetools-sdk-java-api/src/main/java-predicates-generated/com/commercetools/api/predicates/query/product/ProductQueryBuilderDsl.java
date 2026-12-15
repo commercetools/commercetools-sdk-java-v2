@@ -89,6 +89,12 @@ public class ProductQueryBuilderDsl {
             ProductQueryBuilderDsl::of);
     }
 
+    public StringComparisonPredicateBuilder<ProductQueryBuilderDsl> taxClass() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxClass")),
+            p -> new CombinationQueryPredicate<>(p, ProductQueryBuilderDsl::of));
+    }
+
     public CombinationQueryPredicate<ProductQueryBuilderDsl> state(
             Function<com.commercetools.api.predicates.query.state.StateReferenceQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.state.StateReferenceQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

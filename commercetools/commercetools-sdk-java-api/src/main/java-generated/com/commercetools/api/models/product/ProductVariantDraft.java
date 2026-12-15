@@ -68,6 +68,15 @@ public interface ProductVariantDraft
     public List<Attribute> getAttributes();
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Images for the Product Variant.</p>
      * @return images
      */
@@ -128,6 +137,14 @@ public interface ProductVariantDraft
     public void setAttributes(final List<Attribute> attributes);
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p>Images for the Product Variant.</p>
      * @param images values to be set
      */
@@ -176,6 +193,7 @@ public interface ProductVariantDraft
         instance.setKey(template.getKey());
         instance.setPrices(template.getPrices());
         instance.setAttributes(template.getAttributes());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(template.getImages());
         instance.setAssets(template.getAssets());
         return instance;
@@ -206,6 +224,7 @@ public interface ProductVariantDraft
                         .map(com.commercetools.api.models.product.Attribute::deepCopy)
                         .collect(Collectors.toList()))
                 .orElse(null));
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(Optional.ofNullable(template.getImages())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.common.Image::deepCopy)

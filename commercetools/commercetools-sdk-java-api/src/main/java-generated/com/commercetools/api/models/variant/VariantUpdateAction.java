@@ -237,6 +237,14 @@ public interface VariantUpdateAction {
     }
 
     /**
+     * builder for setTaxClass subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.variant.VariantSetTaxClassActionBuilder setTaxClassBuilder() {
+        return com.commercetools.api.models.variant.VariantSetTaxClassActionBuilder.of();
+    }
+
+    /**
      * builder for unpublish subtype
      * @return builder
      */

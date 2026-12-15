@@ -53,6 +53,7 @@ public class ProductDraftTest {
                 new Object[] { "taxCategory", ProductDraft.builder()
                         .taxCategory(
                             new com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifierImpl()) },
+                new Object[] { "taxClass", ProductDraft.builder().taxClass("taxClass") },
                 new Object[] { "searchKeywords",
                         ProductDraft.builder()
                                 .searchKeywords(new com.commercetools.api.models.product.SearchKeywordsImpl()) },
@@ -170,6 +171,13 @@ public class ProductDraftTest {
         value.setTaxCategory(new com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifierImpl());
         Assertions.assertThat(value.getTaxCategory())
                 .isEqualTo(new com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifierImpl());
+    }
+
+    @Test
+    public void taxClass() {
+        ProductDraft value = ProductDraft.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

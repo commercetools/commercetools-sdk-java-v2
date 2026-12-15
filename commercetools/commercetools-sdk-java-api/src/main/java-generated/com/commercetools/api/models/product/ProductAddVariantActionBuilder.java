@@ -39,6 +39,9 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
     private java.util.List<com.commercetools.api.models.product.Attribute> attributes;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private Boolean staged;
 
     @Nullable
@@ -333,6 +336,18 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
     }
 
     /**
+     *  <p>Key of the tax class of the Product Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>If the <code>taxCategory</code> of the Product doesn't define the tax class in its <code>classRates</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductAddVariantActionBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
+        return this;
+    }
+
+    /**
      *  <p>Whether the new Product Variant is only staged. If <code>false</code> the new Product Variant is both current and staged.</p>
      * @param staged value to be set
      * @return Builder
@@ -483,6 +498,17 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
     }
 
     /**
+     *  <p>Key of the tax class of the Product Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>If the <code>taxCategory</code> of the Product doesn't define the tax class in its <code>classRates</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Whether the new Product Variant is only staged. If <code>false</code> the new Product Variant is both current and staged.</p>
      * @return staged
      */
@@ -507,7 +533,7 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
      * @return ProductAddVariantAction
      */
     public ProductAddVariantAction build() {
-        return new ProductAddVariantActionImpl(sku, key, prices, images, attributes, staged, assets);
+        return new ProductAddVariantActionImpl(sku, key, prices, images, attributes, taxClass, staged, assets);
     }
 
     /**
@@ -515,7 +541,7 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
      * @return ProductAddVariantAction
      */
     public ProductAddVariantAction buildUnchecked() {
-        return new ProductAddVariantActionImpl(sku, key, prices, images, attributes, staged, assets);
+        return new ProductAddVariantActionImpl(sku, key, prices, images, attributes, taxClass, staged, assets);
     }
 
     /**
@@ -538,6 +564,7 @@ public class ProductAddVariantActionBuilder implements Builder<ProductAddVariant
         builder.prices = template.getPrices();
         builder.images = template.getImages();
         builder.attributes = template.getAttributes();
+        builder.taxClass = template.getTaxClass();
         builder.staged = template.getStaged();
         builder.assets = template.getAssets();
         return builder;

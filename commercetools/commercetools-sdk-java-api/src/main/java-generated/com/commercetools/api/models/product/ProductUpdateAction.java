@@ -413,6 +413,14 @@ public interface ProductUpdateAction extends com.commercetools.api.models.Resour
     }
 
     /**
+     * builder for setProductVariantTaxClass subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.product.ProductSetProductVariantTaxClassActionBuilder setProductVariantTaxClassBuilder() {
+        return com.commercetools.api.models.product.ProductSetProductVariantTaxClassActionBuilder.of();
+    }
+
+    /**
      * builder for setSearchKeywords subtype
      * @return builder
      */
@@ -434,6 +442,14 @@ public interface ProductUpdateAction extends com.commercetools.api.models.Resour
      */
     public static com.commercetools.api.models.product.ProductSetTaxCategoryActionBuilder setTaxCategoryBuilder() {
         return com.commercetools.api.models.product.ProductSetTaxCategoryActionBuilder.of();
+    }
+
+    /**
+     * builder for setTaxClass subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.product.ProductSetTaxClassActionBuilder setTaxClassBuilder() {
+        return com.commercetools.api.models.product.ProductSetTaxClassActionBuilder.of();
     }
 
     /**

@@ -49,6 +49,8 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
 
     private com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifier taxCategory;
 
+    private String taxClass;
+
     private com.commercetools.api.models.product.SearchKeywords searchKeywords;
 
     private com.commercetools.api.models.state.StateResourceIdentifier state;
@@ -77,6 +79,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
             @JsonProperty("masterVariant") final com.commercetools.api.models.product.ProductVariantDraft masterVariant,
             @JsonProperty("variants") final java.util.List<com.commercetools.api.models.product.ProductVariantDraft> variants,
             @JsonProperty("taxCategory") final com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifier taxCategory,
+            @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("searchKeywords") final com.commercetools.api.models.product.SearchKeywords searchKeywords,
             @JsonProperty("state") final com.commercetools.api.models.state.StateResourceIdentifier state,
             @JsonProperty("publish") final Boolean publish,
@@ -95,6 +98,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
         this.masterVariant = masterVariant;
         this.variants = variants;
         this.taxCategory = taxCategory;
+        this.taxClass = taxClass;
         this.searchKeywords = searchKeywords;
         this.state = state;
         this.publish = publish;
@@ -216,6 +220,15 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
     }
 
     /**
+     *  <p>Key of the tax class to be assigned to the Product. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Used by <span>Search Term Suggestions</span>, but is also considered for a <span>full text search</span> in the Product Projection Search API.</p>
      */
 
@@ -319,6 +332,10 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
         this.taxCategory = taxCategory;
     }
 
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
+    }
+
     public void setSearchKeywords(final com.commercetools.api.models.product.SearchKeywords searchKeywords) {
         this.searchKeywords = searchKeywords;
     }
@@ -366,6 +383,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
                 .append(masterVariant, that.masterVariant)
                 .append(variants, that.variants)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(searchKeywords, that.searchKeywords)
                 .append(state, that.state)
                 .append(publish, that.publish)
@@ -384,6 +402,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
                 .append(masterVariant, that.masterVariant)
                 .append(variants, that.variants)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(searchKeywords, that.searchKeywords)
                 .append(state, that.state)
                 .append(publish, that.publish)
@@ -407,6 +426,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
                 .append(masterVariant)
                 .append(variants)
                 .append(taxCategory)
+                .append(taxClass)
                 .append(searchKeywords)
                 .append(state)
                 .append(publish)
@@ -430,6 +450,7 @@ public class ProductDraftImpl implements ProductDraft, ModelBase {
                 .append("masterVariant", masterVariant)
                 .append("variants", variants)
                 .append("taxCategory", taxCategory)
+                .append("taxClass", taxClass)
                 .append("searchKeywords", searchKeywords)
                 .append("state", state)
                 .append("publish", publish)

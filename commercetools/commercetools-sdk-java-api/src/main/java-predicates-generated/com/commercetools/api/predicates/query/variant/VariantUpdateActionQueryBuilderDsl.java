@@ -178,6 +178,13 @@ public class VariantUpdateActionQueryBuilderDsl {
             VariantUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<VariantUpdateActionQueryBuilderDsl> asSetTaxClass(
+            Function<com.commercetools.api.predicates.query.variant.VariantSetTaxClassActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.variant.VariantSetTaxClassActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.variant.VariantSetTaxClassActionQueryBuilderDsl.of()),
+            VariantUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<VariantUpdateActionQueryBuilderDsl> asUnpublish(
             Function<com.commercetools.api.predicates.query.variant.VariantUnpublishActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.variant.VariantUnpublishActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

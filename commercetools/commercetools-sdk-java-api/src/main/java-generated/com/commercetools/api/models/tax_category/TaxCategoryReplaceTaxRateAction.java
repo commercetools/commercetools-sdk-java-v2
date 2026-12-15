@@ -16,7 +16,7 @@ import jakarta.validation.constraints.NotNull;
 import tools.jackson.databind.annotation.*;
 
 /**
- * TaxCategoryReplaceTaxRateAction
+ *  <p>The <code>includedInPrice</code> value of the new TaxRate also applies to all TaxRates of <a href="https://docs.commercetools.com/apis/ctp:api:type:ManagedTaxRates" rel="nofollow">ManagedTaxRates</a> with the same <code>country</code> and <code>state</code>. If the new TaxRate has a different <code>country</code> or <code>state</code>, and ManagedTaxRates have a TaxRate for the previous ones, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
  *
  * <hr>
  * Example to create an instance using the builder pattern

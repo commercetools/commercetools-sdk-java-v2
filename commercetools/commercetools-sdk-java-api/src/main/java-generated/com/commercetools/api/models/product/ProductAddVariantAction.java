@@ -81,6 +81,15 @@ public interface ProductAddVariantAction extends ProductUpdateAction {
     public List<Attribute> getAttributes();
 
     /**
+     *  <p>Key of the tax class of the Product Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>If the <code>taxCategory</code> of the Product doesn't define the tax class in its <code>classRates</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Whether the new Product Variant is only staged. If <code>false</code> the new Product Variant is both current and staged.</p>
      * @return staged
      */
@@ -156,6 +165,14 @@ public interface ProductAddVariantAction extends ProductUpdateAction {
     public void setAttributes(final List<Attribute> attributes);
 
     /**
+     *  <p>Key of the tax class of the Product Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>If the <code>taxCategory</code> of the Product doesn't define the tax class in its <code>classRates</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p>Whether the new Product Variant is only staged. If <code>false</code> the new Product Variant is both current and staged.</p>
      * @param staged value to be set
      */
@@ -197,6 +214,7 @@ public interface ProductAddVariantAction extends ProductUpdateAction {
         instance.setPrices(template.getPrices());
         instance.setImages(template.getImages());
         instance.setAttributes(template.getAttributes());
+        instance.setTaxClass(template.getTaxClass());
         instance.setStaged(template.getStaged());
         instance.setAssets(template.getAssets());
         return instance;
@@ -232,6 +250,7 @@ public interface ProductAddVariantAction extends ProductUpdateAction {
                         .map(com.commercetools.api.models.product.Attribute::deepCopy)
                         .collect(Collectors.toList()))
                 .orElse(null));
+        instance.setTaxClass(template.getTaxClass());
         instance.setStaged(template.getStaged());
         instance.setAssets(Optional.ofNullable(template.getAssets())
                 .map(t -> t.stream()

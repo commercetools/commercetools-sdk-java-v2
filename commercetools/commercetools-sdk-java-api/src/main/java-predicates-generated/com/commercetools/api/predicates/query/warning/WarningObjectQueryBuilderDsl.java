@@ -25,6 +25,22 @@ public class WarningObjectQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, WarningObjectQueryBuilderDsl::of));
     }
 
+    public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asCustomFieldsMisconfigured(
+            Function<com.commercetools.api.predicates.query.agent.AgentCustomFieldsMisconfiguredWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentCustomFieldsMisconfiguredWarningQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.agent.AgentCustomFieldsMisconfiguredWarningQueryBuilderDsl.of()),
+            WarningObjectQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asCustomFieldsNotExtracted(
+            Function<com.commercetools.api.predicates.query.agent.AgentCustomFieldsNotExtractedWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentCustomFieldsNotExtractedWarningQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.agent.AgentCustomFieldsNotExtractedWarningQueryBuilderDsl.of()),
+            WarningObjectQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asFileNotProcessed(
             Function<com.commercetools.api.predicates.query.agent.AgentFileNotProcessedWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentFileNotProcessedWarningQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
@@ -43,6 +59,13 @@ public class WarningObjectQueryBuilderDsl {
             Function<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentProductsNotFoundWarningQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
             fn.apply(com.commercetools.api.predicates.query.agent.AgentProductsNotFoundWarningQueryBuilderDsl.of()),
+            WarningObjectQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<WarningObjectQueryBuilderDsl> asRequiredCustomFieldsMissing(
+            Function<com.commercetools.api.predicates.query.agent.AgentRequiredCustomFieldsMissingWarningQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.agent.AgentRequiredCustomFieldsMissingWarningQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.agent.AgentRequiredCustomFieldsMissingWarningQueryBuilderDsl.of()),
             WarningObjectQueryBuilderDsl::of);
     }
 

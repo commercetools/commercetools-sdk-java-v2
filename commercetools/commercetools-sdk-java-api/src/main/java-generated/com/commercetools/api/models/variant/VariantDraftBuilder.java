@@ -36,6 +36,9 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
     private Boolean publish;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     @Nullable
@@ -110,6 +113,18 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
 
     public VariantDraftBuilder publish(@Nullable final Boolean publish) {
         this.publish = publish;
+        return this;
+    }
+
+    /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public VariantDraftBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
         return this;
     }
 
@@ -416,6 +431,17 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
     }
 
     /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Images for the Variant.</p>
      * @return images
      */
@@ -451,7 +477,7 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
      */
     public VariantDraft build() {
         Objects.requireNonNull(product, VariantDraft.class + ": product is missing");
-        return new VariantDraftImpl(key, sku, product, publish, images, attributes, assets);
+        return new VariantDraftImpl(key, sku, product, publish, taxClass, images, attributes, assets);
     }
 
     /**
@@ -459,7 +485,7 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
      * @return VariantDraft
      */
     public VariantDraft buildUnchecked() {
-        return new VariantDraftImpl(key, sku, product, publish, images, attributes, assets);
+        return new VariantDraftImpl(key, sku, product, publish, taxClass, images, attributes, assets);
     }
 
     /**
@@ -481,6 +507,7 @@ public class VariantDraftBuilder implements Builder<VariantDraft> {
         builder.sku = template.getSku();
         builder.product = template.getProduct();
         builder.publish = template.getPublish();
+        builder.taxClass = template.getTaxClass();
         builder.images = template.getImages();
         builder.attributes = template.getAttributes();
         builder.assets = template.getAssets();

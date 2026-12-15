@@ -72,6 +72,12 @@ public class ProductAddVariantActionQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, ProductAddVariantActionQueryBuilderDsl::of));
     }
 
+    public StringComparisonPredicateBuilder<ProductAddVariantActionQueryBuilderDsl> taxClass() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxClass")),
+            p -> new CombinationQueryPredicate<>(p, ProductAddVariantActionQueryBuilderDsl::of));
+    }
+
     public BooleanComparisonPredicateBuilder<ProductAddVariantActionQueryBuilderDsl> staged() {
         return new BooleanComparisonPredicateBuilder<>(
             BinaryQueryPredicate.of().left(new ConstantQueryPredicate("staged")),

@@ -35,6 +35,14 @@ public class TaxCategoryTest {
                         TaxCategory.builder()
                                 .rates(Collections
                                         .singletonList(new com.commercetools.api.models.tax_category.TaxRateImpl())) },
+                new Object[] { "classRates",
+                        TaxCategory.builder()
+                                .classRates(Collections.singletonList(
+                                    new com.commercetools.api.models.tax_category.TaxClassRatesImpl())) },
+                new Object[] { "managedRates",
+                        TaxCategory.builder()
+                                .managedRates(Collections.singletonList(
+                                    new com.commercetools.api.models.tax_category.ManagedTaxRatesImpl())) },
                 new Object[] { "key", TaxCategory.builder().key("key") } };
     }
 
@@ -101,6 +109,26 @@ public class TaxCategoryTest {
         value.setRates(Collections.singletonList(new com.commercetools.api.models.tax_category.TaxRateImpl()));
         Assertions.assertThat(value.getRates())
                 .isEqualTo(Collections.singletonList(new com.commercetools.api.models.tax_category.TaxRateImpl()));
+    }
+
+    @Test
+    public void classRates() {
+        TaxCategory value = TaxCategory.of();
+        value.setClassRates(
+            Collections.singletonList(new com.commercetools.api.models.tax_category.TaxClassRatesImpl()));
+        Assertions.assertThat(value.getClassRates())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.api.models.tax_category.TaxClassRatesImpl()));
+    }
+
+    @Test
+    public void managedRates() {
+        TaxCategory value = TaxCategory.of();
+        value.setManagedRates(
+            Collections.singletonList(new com.commercetools.api.models.tax_category.ManagedTaxRatesImpl()));
+        Assertions.assertThat(value.getManagedRates())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.api.models.tax_category.ManagedTaxRatesImpl()));
     }
 
     @Test

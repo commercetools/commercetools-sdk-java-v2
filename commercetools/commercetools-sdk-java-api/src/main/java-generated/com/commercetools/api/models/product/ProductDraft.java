@@ -152,6 +152,15 @@ public interface ProductDraft
     public TaxCategoryResourceIdentifier getTaxCategory();
 
     /**
+     *  <p>Key of the tax class to be assigned to the Product. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Used by <span>Search Term Suggestions</span>, but is also considered for a <span>full text search</span> in the Product Projection Search API.</p>
      * @return searchKeywords
      */
@@ -303,6 +312,14 @@ public interface ProductDraft
     public void setTaxCategory(final TaxCategoryResourceIdentifier taxCategory);
 
     /**
+     *  <p>Key of the tax class to be assigned to the Product. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p>Used by <span>Search Term Suggestions</span>, but is also considered for a <span>full text search</span> in the Product Projection Search API.</p>
      * @param searchKeywords value to be set
      */
@@ -373,6 +390,7 @@ public interface ProductDraft
         instance.setMasterVariant(template.getMasterVariant());
         instance.setVariants(template.getVariants());
         instance.setTaxCategory(template.getTaxCategory());
+        instance.setTaxClass(template.getTaxClass());
         instance.setSearchKeywords(template.getSearchKeywords());
         instance.setState(template.getState());
         instance.setPublish(template.getPublish());
@@ -422,6 +440,7 @@ public interface ProductDraft
                 .orElse(null));
         instance.setTaxCategory(com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifier
                 .deepCopy(template.getTaxCategory()));
+        instance.setTaxClass(template.getTaxClass());
         instance.setSearchKeywords(
             com.commercetools.api.models.product.SearchKeywords.deepCopy(template.getSearchKeywords()));
         instance.setState(com.commercetools.api.models.state.StateResourceIdentifier.deepCopy(template.getState()));

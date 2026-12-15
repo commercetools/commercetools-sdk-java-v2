@@ -29,6 +29,7 @@ public class ProductVariantTest {
                                         .singletonList(new com.commercetools.api.models.product.AttributeImpl())) },
                 new Object[] { "price",
                         ProductVariant.builder().price(new com.commercetools.api.models.common.PriceImpl()) },
+                new Object[] { "taxClass", ProductVariant.builder().taxClass("taxClass") },
                 new Object[] { "images", ProductVariant.builder()
                         .images(Collections.singletonList(new com.commercetools.api.models.common.ImageImpl())) },
                 new Object[] { "assets", ProductVariant.builder()
@@ -88,6 +89,13 @@ public class ProductVariantTest {
         ProductVariant value = ProductVariant.of();
         value.setPrice(new com.commercetools.api.models.common.PriceImpl());
         Assertions.assertThat(value.getPrice()).isEqualTo(new com.commercetools.api.models.common.PriceImpl());
+    }
+
+    @Test
+    public void taxClass() {
+        ProductVariant value = ProductVariant.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

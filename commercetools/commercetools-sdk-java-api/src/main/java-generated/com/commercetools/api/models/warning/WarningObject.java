@@ -21,9 +21,10 @@ import tools.jackson.databind.annotation.*;
  * Example to create a subtype instance using the builder pattern
  * <div class=code-example>
  * <pre><code class='java'>
- *     WarningObject warningObject = WarningObject.fileNotProcessedBuilder()
+ *     WarningObject warningObject = WarningObject.customFieldsMisconfiguredBuilder()
  *             message("{message}")
- *             fileName("{fileName}")
+ *             typeName("{typeName}")
+ *             plusFields(fieldsBuilder -> fieldsBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -78,6 +79,22 @@ public interface WarningObject {
     }
 
     /**
+     * builder for customFieldsMisconfigured subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentCustomFieldsMisconfiguredWarningBuilder customFieldsMisconfiguredBuilder() {
+        return com.commercetools.api.models.agent.AgentCustomFieldsMisconfiguredWarningBuilder.of();
+    }
+
+    /**
+     * builder for customFieldsNotExtracted subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentCustomFieldsNotExtractedWarningBuilder customFieldsNotExtractedBuilder() {
+        return com.commercetools.api.models.agent.AgentCustomFieldsNotExtractedWarningBuilder.of();
+    }
+
+    /**
      * builder for fileNotProcessed subtype
      * @return builder
      */
@@ -99,6 +116,14 @@ public interface WarningObject {
      */
     public static com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder productsNotFoundBuilder() {
         return com.commercetools.api.models.agent.AgentProductsNotFoundWarningBuilder.of();
+    }
+
+    /**
+     * builder for requiredCustomFieldsMissing subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.agent.AgentRequiredCustomFieldsMissingWarningBuilder requiredCustomFieldsMissingBuilder() {
+        return com.commercetools.api.models.agent.AgentRequiredCustomFieldsMissingWarningBuilder.of();
     }
 
     /**

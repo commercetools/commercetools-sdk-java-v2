@@ -34,6 +34,8 @@ import tools.jackson.databind.annotation.*;
  *             .lastModifiedAt(ZonedDateTime.parse("2022-01-01T12:00:00.301Z"))
  *             .name("{name}")
  *             .plusRates(ratesBuilder -> ratesBuilder)
+ *             .plusClassRates(classRatesBuilder -> classRatesBuilder)
+ *             .plusManagedRates(managedRatesBuilder -> managedRatesBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -119,6 +121,24 @@ public interface TaxCategory
     public List<TaxRate> getRates();
 
     /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @return classRates
+     */
+    @NotNull
+    @Valid
+    @JsonProperty("classRates")
+    public List<TaxClassRates> getClassRates();
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @return managedRates
+     */
+    @NotNull
+    @Valid
+    @JsonProperty("managedRates")
+    public List<ManagedTaxRates> getManagedRates();
+
+    /**
      *  <p>User-defined unique identifier of the TaxCategory.</p>
      * @return key
      */
@@ -198,6 +218,36 @@ public interface TaxCategory
     public void setRates(final List<TaxRate> rates);
 
     /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates values to be set
+     */
+
+    @JsonIgnore
+    public void setClassRates(final TaxClassRates... classRates);
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates values to be set
+     */
+
+    public void setClassRates(final List<TaxClassRates> classRates);
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param managedRates values to be set
+     */
+
+    @JsonIgnore
+    public void setManagedRates(final ManagedTaxRates... managedRates);
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param managedRates values to be set
+     */
+
+    public void setManagedRates(final List<ManagedTaxRates> managedRates);
+
+    /**
      *  <p>User-defined unique identifier of the TaxCategory.</p>
      * @param key value to be set
      */
@@ -228,6 +278,8 @@ public interface TaxCategory
         instance.setName(template.getName());
         instance.setDescription(template.getDescription());
         instance.setRates(template.getRates());
+        instance.setClassRates(template.getClassRates());
+        instance.setManagedRates(template.getManagedRates());
         instance.setKey(template.getKey());
         return instance;
     }
@@ -257,6 +309,16 @@ public interface TaxCategory
         instance.setRates(Optional.ofNullable(template.getRates())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.tax_category.TaxRate::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
+        instance.setClassRates(Optional.ofNullable(template.getClassRates())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.tax_category.TaxClassRates::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
+        instance.setManagedRates(Optional.ofNullable(template.getManagedRates())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.tax_category.ManagedTaxRates::deepCopy)
                         .collect(Collectors.toList()))
                 .orElse(null));
         instance.setKey(template.getKey());

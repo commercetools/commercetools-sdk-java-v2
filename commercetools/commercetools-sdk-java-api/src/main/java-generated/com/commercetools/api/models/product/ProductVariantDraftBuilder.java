@@ -36,6 +36,9 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
     private java.util.List<com.commercetools.api.models.product.Attribute> attributes;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     @Nullable
@@ -238,6 +241,18 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
     public ProductVariantDraftBuilder setAttributes(
             Function<com.commercetools.api.models.product.AttributeBuilder, com.commercetools.api.models.product.Attribute> builder) {
         return attributes(builder.apply(com.commercetools.api.models.product.AttributeBuilder.of()));
+    }
+
+    /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductVariantDraftBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
+        return this;
     }
 
     /**
@@ -456,6 +471,17 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
     }
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Images for the Product Variant.</p>
      * @return images
      */
@@ -480,7 +506,7 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
      * @return ProductVariantDraft
      */
     public ProductVariantDraft build() {
-        return new ProductVariantDraftImpl(sku, key, prices, attributes, images, assets);
+        return new ProductVariantDraftImpl(sku, key, prices, attributes, taxClass, images, assets);
     }
 
     /**
@@ -488,7 +514,7 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
      * @return ProductVariantDraft
      */
     public ProductVariantDraft buildUnchecked() {
-        return new ProductVariantDraftImpl(sku, key, prices, attributes, images, assets);
+        return new ProductVariantDraftImpl(sku, key, prices, attributes, taxClass, images, assets);
     }
 
     /**
@@ -510,6 +536,7 @@ public class ProductVariantDraftBuilder implements Builder<ProductVariantDraft> 
         builder.key = template.getKey();
         builder.prices = template.getPrices();
         builder.attributes = template.getAttributes();
+        builder.taxClass = template.getTaxClass();
         builder.images = template.getImages();
         builder.assets = template.getAssets();
         return builder;

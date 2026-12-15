@@ -38,6 +38,38 @@ public class TaxCategoryDraftQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, TaxCategoryDraftQueryBuilderDsl::of));
     }
 
+    public CombinationQueryPredicate<TaxCategoryDraftQueryBuilderDsl> managedRates(
+            Function<com.commercetools.api.predicates.query.tax_category.ManagedTaxRatesDraftQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.tax_category.ManagedTaxRatesDraftQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("managedRates"))
+                    .inner(fn.apply(
+                        com.commercetools.api.predicates.query.tax_category.ManagedTaxRatesDraftQueryBuilderDsl.of())),
+            TaxCategoryDraftQueryBuilderDsl::of);
+    }
+
+    public CollectionPredicateBuilder<TaxCategoryDraftQueryBuilderDsl> managedRates() {
+        return new CollectionPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("managedRates")),
+            p -> new CombinationQueryPredicate<>(p, TaxCategoryDraftQueryBuilderDsl::of));
+    }
+
+    public CombinationQueryPredicate<TaxCategoryDraftQueryBuilderDsl> classRates(
+            Function<com.commercetools.api.predicates.query.tax_category.TaxClassRatesDraftQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.tax_category.TaxClassRatesDraftQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("classRates"))
+                    .inner(fn.apply(
+                        com.commercetools.api.predicates.query.tax_category.TaxClassRatesDraftQueryBuilderDsl.of())),
+            TaxCategoryDraftQueryBuilderDsl::of);
+    }
+
+    public CollectionPredicateBuilder<TaxCategoryDraftQueryBuilderDsl> classRates() {
+        return new CollectionPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("classRates")),
+            p -> new CombinationQueryPredicate<>(p, TaxCategoryDraftQueryBuilderDsl::of));
+    }
+
     public StringComparisonPredicateBuilder<TaxCategoryDraftQueryBuilderDsl> key() {
         return new StringComparisonPredicateBuilder<>(BinaryQueryPredicate.of().left(new ConstantQueryPredicate("key")),
             p -> new CombinationQueryPredicate<>(p, TaxCategoryDraftQueryBuilderDsl::of));

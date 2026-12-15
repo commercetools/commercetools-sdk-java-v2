@@ -17,6 +17,7 @@ import tools.jackson.databind.annotation.*;
 
 /**
  *  <p>Cannot be staged. Published Products are immediately updated.</p>
+ *  <p>If the Product or any of its Variants uses a <code>taxClass</code> that the new TaxCategory does not define, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned. This also applies when the TaxCategory is removed.</p>
  *
  * <hr>
  * Example to create an instance using the builder pattern

@@ -54,6 +54,9 @@ public class ProductBuilder implements Builder<Product> {
     private com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private com.commercetools.api.models.state.StateReference state;
 
     @Nullable
@@ -298,6 +301,17 @@ public class ProductBuilder implements Builder<Product> {
     public ProductBuilder taxCategory(
             @Nullable final com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory) {
         this.taxCategory = taxCategory;
+        return this;
+    }
+
+    /**
+     *  <p>Key of the tax class of the Product, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
         return this;
     }
 
@@ -548,6 +562,16 @@ public class ProductBuilder implements Builder<Product> {
     }
 
     /**
+     *  <p>Key of the tax class of the Product, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the Product.</p>
      * @return state
      */
@@ -599,7 +623,7 @@ public class ProductBuilder implements Builder<Product> {
         Objects.requireNonNull(productType, Product.class + ": productType is missing");
         Objects.requireNonNull(masterData, Product.class + ": masterData is missing");
         return new ProductImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, key, productType,
-            masterData, taxCategory, state, reviewRatingStatistics, priceMode, warnings);
+            masterData, taxCategory, taxClass, state, reviewRatingStatistics, priceMode, warnings);
     }
 
     /**
@@ -608,7 +632,7 @@ public class ProductBuilder implements Builder<Product> {
      */
     public Product buildUnchecked() {
         return new ProductImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, key, productType,
-            masterData, taxCategory, state, reviewRatingStatistics, priceMode, warnings);
+            masterData, taxCategory, taxClass, state, reviewRatingStatistics, priceMode, warnings);
     }
 
     /**
@@ -636,6 +660,7 @@ public class ProductBuilder implements Builder<Product> {
         builder.productType = template.getProductType();
         builder.masterData = template.getMasterData();
         builder.taxCategory = template.getTaxCategory();
+        builder.taxClass = template.getTaxClass();
         builder.state = template.getState();
         builder.reviewRatingStatistics = template.getReviewRatingStatistics();
         builder.priceMode = template.getPriceMode();

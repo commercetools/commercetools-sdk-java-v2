@@ -27,6 +27,9 @@ public class VariantDataBuilder implements Builder<VariantData> {
     private String sku;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     @Nullable
@@ -43,6 +46,17 @@ public class VariantDataBuilder implements Builder<VariantData> {
 
     public VariantDataBuilder sku(@Nullable final String sku) {
         this.sku = sku;
+        return this;
+    }
+
+    /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public VariantDataBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
         return this;
     }
 
@@ -317,6 +331,16 @@ public class VariantDataBuilder implements Builder<VariantData> {
     }
 
     /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Images of the Variant.</p>
      * @return images
      */
@@ -351,7 +375,7 @@ public class VariantDataBuilder implements Builder<VariantData> {
      * @return VariantData
      */
     public VariantData build() {
-        return new VariantDataImpl(sku, images, attributes, assets);
+        return new VariantDataImpl(sku, taxClass, images, attributes, assets);
     }
 
     /**
@@ -359,7 +383,7 @@ public class VariantDataBuilder implements Builder<VariantData> {
      * @return VariantData
      */
     public VariantData buildUnchecked() {
-        return new VariantDataImpl(sku, images, attributes, assets);
+        return new VariantDataImpl(sku, taxClass, images, attributes, assets);
     }
 
     /**
@@ -378,6 +402,7 @@ public class VariantDataBuilder implements Builder<VariantData> {
     public static VariantDataBuilder of(final VariantData template) {
         VariantDataBuilder builder = new VariantDataBuilder();
         builder.sku = template.getSku();
+        builder.taxClass = template.getTaxClass();
         builder.images = template.getImages();
         builder.attributes = template.getAttributes();
         builder.assets = template.getAssets();

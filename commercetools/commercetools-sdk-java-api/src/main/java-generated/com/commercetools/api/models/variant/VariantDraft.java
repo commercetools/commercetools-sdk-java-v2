@@ -71,6 +71,15 @@ public interface VariantDraft extends io.vrap.rmf.base.client.Draft<VariantDraft
     public Boolean getPublish();
 
     /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Images for the Variant.</p>
      * @return images
      */
@@ -121,6 +130,14 @@ public interface VariantDraft extends io.vrap.rmf.base.client.Draft<VariantDraft
      */
 
     public void setPublish(final Boolean publish);
+
+    /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
 
     /**
      *  <p>Images for the Variant.</p>
@@ -186,6 +203,7 @@ public interface VariantDraft extends io.vrap.rmf.base.client.Draft<VariantDraft
         instance.setSku(template.getSku());
         instance.setProduct(template.getProduct());
         instance.setPublish(template.getPublish());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(template.getImages());
         instance.setAttributes(template.getAttributes());
         instance.setAssets(template.getAssets());
@@ -210,6 +228,7 @@ public interface VariantDraft extends io.vrap.rmf.base.client.Draft<VariantDraft
         instance.setProduct(
             com.commercetools.api.models.product.ProductResourceIdentifier.deepCopy(template.getProduct()));
         instance.setPublish(template.getPublish());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(Optional.ofNullable(template.getImages())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.common.Image::deepCopy)

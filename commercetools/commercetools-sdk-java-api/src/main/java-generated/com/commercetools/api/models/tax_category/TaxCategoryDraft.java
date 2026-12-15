@@ -60,6 +60,22 @@ public interface TaxCategoryDraft
     public List<TaxRateDraft> getRates();
 
     /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>. Each TaxRate of the ManagedTaxRates requires a base TaxRate in <code>rates</code> for the same <code>country</code> and <code>state</code>.</p>
+     * @return managedRates
+     */
+    @Valid
+    @JsonProperty("managedRates")
+    public List<ManagedTaxRatesDraft> getManagedRates();
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @return classRates
+     */
+    @Valid
+    @JsonProperty("classRates")
+    public List<TaxClassRatesDraft> getClassRates();
+
+    /**
      *  <p>User-defined unique identifier for the TaxCategory.</p>
      *  <p>If the value is used by another TaxCategory in the Project, a <a href="https://docs.commercetools.com/apis/ctp:api:type:DuplicateFieldError" rel="nofollow">DuplicateField</a> error is returned.</p>
      * @return key
@@ -99,6 +115,36 @@ public interface TaxCategoryDraft
     public void setRates(final List<TaxRateDraft> rates);
 
     /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>. Each TaxRate of the ManagedTaxRates requires a base TaxRate in <code>rates</code> for the same <code>country</code> and <code>state</code>.</p>
+     * @param managedRates values to be set
+     */
+
+    @JsonIgnore
+    public void setManagedRates(final ManagedTaxRatesDraft... managedRates);
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>. Each TaxRate of the ManagedTaxRates requires a base TaxRate in <code>rates</code> for the same <code>country</code> and <code>state</code>.</p>
+     * @param managedRates values to be set
+     */
+
+    public void setManagedRates(final List<ManagedTaxRatesDraft> managedRates);
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates values to be set
+     */
+
+    @JsonIgnore
+    public void setClassRates(final TaxClassRatesDraft... classRates);
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates values to be set
+     */
+
+    public void setClassRates(final List<TaxClassRatesDraft> classRates);
+
+    /**
      *  <p>User-defined unique identifier for the TaxCategory.</p>
      *  <p>If the value is used by another TaxCategory in the Project, a <a href="https://docs.commercetools.com/apis/ctp:api:type:DuplicateFieldError" rel="nofollow">DuplicateField</a> error is returned.</p>
      * @param key value to be set
@@ -124,6 +170,8 @@ public interface TaxCategoryDraft
         instance.setName(template.getName());
         instance.setDescription(template.getDescription());
         instance.setRates(template.getRates());
+        instance.setManagedRates(template.getManagedRates());
+        instance.setClassRates(template.getClassRates());
         instance.setKey(template.getKey());
         return instance;
     }
@@ -146,6 +194,16 @@ public interface TaxCategoryDraft
         instance.setRates(Optional.ofNullable(template.getRates())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.tax_category.TaxRateDraft::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
+        instance.setManagedRates(Optional.ofNullable(template.getManagedRates())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.tax_category.ManagedTaxRatesDraft::deepCopy)
+                        .collect(Collectors.toList()))
+                .orElse(null));
+        instance.setClassRates(Optional.ofNullable(template.getClassRates())
+                .map(t -> t.stream()
+                        .map(com.commercetools.api.models.tax_category.TaxClassRatesDraft::deepCopy)
                         .collect(Collectors.toList()))
                 .orElse(null));
         instance.setKey(template.getKey());

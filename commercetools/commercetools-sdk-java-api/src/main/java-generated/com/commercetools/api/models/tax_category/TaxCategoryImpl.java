@@ -41,6 +41,10 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
 
     private java.util.List<com.commercetools.api.models.tax_category.TaxRate> rates;
 
+    private java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> classRates;
+
+    private java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> managedRates;
+
     private String key;
 
     /**
@@ -54,6 +58,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
             @JsonProperty("createdBy") final com.commercetools.api.models.common.CreatedBy createdBy,
             @JsonProperty("name") final String name, @JsonProperty("description") final String description,
             @JsonProperty("rates") final java.util.List<com.commercetools.api.models.tax_category.TaxRate> rates,
+            @JsonProperty("classRates") final java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> classRates,
+            @JsonProperty("managedRates") final java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> managedRates,
             @JsonProperty("key") final String key) {
         this.id = id;
         this.version = version;
@@ -64,6 +70,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
         this.name = name;
         this.description = description;
         this.rates = rates;
+        this.classRates = classRates;
+        this.managedRates = managedRates;
         this.key = key;
     }
 
@@ -146,6 +154,22 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
     }
 
     /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> getClassRates() {
+        return this.classRates;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> getManagedRates() {
+        return this.managedRates;
+    }
+
+    /**
      *  <p>User-defined unique identifier of the TaxCategory.</p>
      */
 
@@ -193,6 +217,24 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
         this.rates = rates;
     }
 
+    public void setClassRates(final com.commercetools.api.models.tax_category.TaxClassRates... classRates) {
+        this.classRates = new ArrayList<>(Arrays.asList(classRates));
+    }
+
+    public void setClassRates(
+            final java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> classRates) {
+        this.classRates = classRates;
+    }
+
+    public void setManagedRates(final com.commercetools.api.models.tax_category.ManagedTaxRates... managedRates) {
+        this.managedRates = new ArrayList<>(Arrays.asList(managedRates));
+    }
+
+    public void setManagedRates(
+            final java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> managedRates) {
+        this.managedRates = managedRates;
+    }
+
     public void setKey(final String key) {
         this.key = key;
     }
@@ -216,6 +258,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
                 .append(name, that.name)
                 .append(description, that.description)
                 .append(rates, that.rates)
+                .append(classRates, that.classRates)
+                .append(managedRates, that.managedRates)
                 .append(key, that.key)
                 .append(id, that.id)
                 .append(version, that.version)
@@ -226,6 +270,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
                 .append(name, that.name)
                 .append(description, that.description)
                 .append(rates, that.rates)
+                .append(classRates, that.classRates)
+                .append(managedRates, that.managedRates)
                 .append(key, that.key)
                 .isEquals();
     }
@@ -241,6 +287,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
                 .append(name)
                 .append(description)
                 .append(rates)
+                .append(classRates)
+                .append(managedRates)
                 .append(key)
                 .toHashCode();
     }
@@ -256,6 +304,8 @@ public class TaxCategoryImpl implements TaxCategory, ModelBase {
                 .append("name", name)
                 .append("description", description)
                 .append("rates", rates)
+                .append("classRates", classRates)
+                .append("managedRates", managedRates)
                 .append("key", key)
                 .build();
     }

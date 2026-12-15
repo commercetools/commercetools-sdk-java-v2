@@ -19,6 +19,7 @@ public class VariantDataTest {
 
     public static Object[][] objectBuilder() {
         return new Object[][] { new Object[] { "sku", VariantData.builder().sku("sku") },
+                new Object[] { "taxClass", VariantData.builder().taxClass("taxClass") },
                 new Object[] { "images", VariantData.builder()
                         .images(Collections.singletonList(new com.commercetools.api.models.common.ImageImpl())) },
                 new Object[] { "attributes",
@@ -34,6 +35,13 @@ public class VariantDataTest {
         VariantData value = VariantData.of();
         value.setSku("sku");
         Assertions.assertThat(value.getSku()).isEqualTo("sku");
+    }
+
+    @Test
+    public void taxClass() {
+        VariantData value = VariantData.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

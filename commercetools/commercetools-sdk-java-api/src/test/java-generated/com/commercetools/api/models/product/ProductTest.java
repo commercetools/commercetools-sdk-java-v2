@@ -37,6 +37,7 @@ public class ProductTest {
                                 .masterData(new com.commercetools.api.models.product.ProductCatalogDataImpl()) },
                 new Object[] { "taxCategory", Product.builder()
                         .taxCategory(new com.commercetools.api.models.tax_category.TaxCategoryReferenceImpl()) },
+                new Object[] { "taxClass", Product.builder().taxClass("taxClass") },
                 new Object[] { "state",
                         Product.builder().state(new com.commercetools.api.models.state.StateReferenceImpl()) },
                 new Object[] { "reviewRatingStatistics", Product.builder()
@@ -121,6 +122,13 @@ public class ProductTest {
         value.setTaxCategory(new com.commercetools.api.models.tax_category.TaxCategoryReferenceImpl());
         Assertions.assertThat(value.getTaxCategory())
                 .isEqualTo(new com.commercetools.api.models.tax_category.TaxCategoryReferenceImpl());
+    }
+
+    @Test
+    public void taxClass() {
+        Product value = Product.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

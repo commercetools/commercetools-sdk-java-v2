@@ -85,6 +85,9 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
     private com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private com.commercetools.api.models.state.StateReference state;
 
     @Nullable
@@ -757,6 +760,17 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
     }
 
     /**
+     *  <p>Key of the tax class of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductProjectionBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
+        return this;
+    }
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>.</p>
      * @param builder function to build the state value
      * @return Builder
@@ -1123,6 +1137,16 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
     }
 
     /**
+     *  <p>Key of the tax class of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>.</p>
      * @return state
      */
@@ -1180,8 +1204,8 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
         Objects.requireNonNull(attributes, ProductProjection.class + ": attributes is missing");
         return new ProductProjectionImpl(id, version, createdAt, lastModifiedAt, key, productType, name, description,
             slug, categories, categoryOrderHints, metaTitle, metaDescription, metaKeywords, searchKeywords,
-            hasStagedChanges, published, masterVariant, variants, taxCategory, state, reviewRatingStatistics, priceMode,
-            attributes);
+            hasStagedChanges, published, masterVariant, variants, taxCategory, taxClass, state, reviewRatingStatistics,
+            priceMode, attributes);
     }
 
     /**
@@ -1191,8 +1215,8 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
     public ProductProjection buildUnchecked() {
         return new ProductProjectionImpl(id, version, createdAt, lastModifiedAt, key, productType, name, description,
             slug, categories, categoryOrderHints, metaTitle, metaDescription, metaKeywords, searchKeywords,
-            hasStagedChanges, published, masterVariant, variants, taxCategory, state, reviewRatingStatistics, priceMode,
-            attributes);
+            hasStagedChanges, published, masterVariant, variants, taxCategory, taxClass, state, reviewRatingStatistics,
+            priceMode, attributes);
     }
 
     /**
@@ -1230,6 +1254,7 @@ public class ProductProjectionBuilder implements Builder<ProductProjection> {
         builder.masterVariant = template.getMasterVariant();
         builder.variants = template.getVariants();
         builder.taxCategory = template.getTaxCategory();
+        builder.taxClass = template.getTaxClass();
         builder.state = template.getState();
         builder.reviewRatingStatistics = template.getReviewRatingStatistics();
         builder.priceMode = template.getPriceMode();

@@ -52,6 +52,12 @@ public class ProductVariantDraftQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, ProductVariantDraftQueryBuilderDsl::of));
     }
 
+    public StringComparisonPredicateBuilder<ProductVariantDraftQueryBuilderDsl> taxClass() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxClass")),
+            p -> new CombinationQueryPredicate<>(p, ProductVariantDraftQueryBuilderDsl::of));
+    }
+
     public CombinationQueryPredicate<ProductVariantDraftQueryBuilderDsl> images(
             Function<com.commercetools.api.predicates.query.common.ImageQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.common.ImageQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

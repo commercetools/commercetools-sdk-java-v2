@@ -24,6 +24,14 @@ public class TaxCategoryDraftTest {
                         TaxCategoryDraft.builder()
                                 .rates(Collections.singletonList(
                                     new com.commercetools.api.models.tax_category.TaxRateDraftImpl())) },
+                new Object[] { "managedRates",
+                        TaxCategoryDraft.builder()
+                                .managedRates(Collections.singletonList(
+                                    new com.commercetools.api.models.tax_category.ManagedTaxRatesDraftImpl())) },
+                new Object[] { "classRates",
+                        TaxCategoryDraft.builder()
+                                .classRates(Collections.singletonList(
+                                    new com.commercetools.api.models.tax_category.TaxClassRatesDraftImpl())) },
                 new Object[] { "key", TaxCategoryDraft.builder().key("key") } };
     }
 
@@ -47,6 +55,26 @@ public class TaxCategoryDraftTest {
         value.setRates(Collections.singletonList(new com.commercetools.api.models.tax_category.TaxRateDraftImpl()));
         Assertions.assertThat(value.getRates())
                 .isEqualTo(Collections.singletonList(new com.commercetools.api.models.tax_category.TaxRateDraftImpl()));
+    }
+
+    @Test
+    public void managedRates() {
+        TaxCategoryDraft value = TaxCategoryDraft.of();
+        value.setManagedRates(
+            Collections.singletonList(new com.commercetools.api.models.tax_category.ManagedTaxRatesDraftImpl()));
+        Assertions.assertThat(value.getManagedRates())
+                .isEqualTo(Collections
+                        .singletonList(new com.commercetools.api.models.tax_category.ManagedTaxRatesDraftImpl()));
+    }
+
+    @Test
+    public void classRates() {
+        TaxCategoryDraft value = TaxCategoryDraft.of();
+        value.setClassRates(
+            Collections.singletonList(new com.commercetools.api.models.tax_category.TaxClassRatesDraftImpl()));
+        Assertions.assertThat(value.getClassRates())
+                .isEqualTo(
+                    Collections.singletonList(new com.commercetools.api.models.tax_category.TaxClassRatesDraftImpl()));
     }
 
     @Test

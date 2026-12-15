@@ -30,6 +30,7 @@ public class ProductAddVariantActionTest {
                         ProductAddVariantAction.builder()
                                 .attributes(Collections
                                         .singletonList(new com.commercetools.api.models.product.AttributeImpl())) },
+                new Object[] { "taxClass", ProductAddVariantAction.builder().taxClass("taxClass") },
                 new Object[] { "staged", ProductAddVariantAction.builder().staged(true) },
                 new Object[] { "assets", ProductAddVariantAction.builder()
                         .assets(
@@ -72,6 +73,13 @@ public class ProductAddVariantActionTest {
         value.setAttributes(Collections.singletonList(new com.commercetools.api.models.product.AttributeImpl()));
         Assertions.assertThat(value.getAttributes())
                 .isEqualTo(Collections.singletonList(new com.commercetools.api.models.product.AttributeImpl()));
+    }
+
+    @Test
+    public void taxClass() {
+        ProductAddVariantAction value = ProductAddVariantAction.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

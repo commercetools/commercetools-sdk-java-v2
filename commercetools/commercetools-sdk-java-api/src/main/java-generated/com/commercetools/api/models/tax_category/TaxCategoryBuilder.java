@@ -22,6 +22,8 @@ import io.vrap.rmf.base.client.utils.Generated;
  *             .lastModifiedAt(ZonedDateTime.parse("2022-01-01T12:00:00.301Z"))
  *             .name("{name}")
  *             .plusRates(ratesBuilder -> ratesBuilder)
+ *             .plusClassRates(classRatesBuilder -> classRatesBuilder)
+ *             .plusManagedRates(managedRatesBuilder -> managedRatesBuilder)
  *             .build()
  * </code></pre>
  * </div>
@@ -49,6 +51,10 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
     private String description;
 
     private java.util.List<com.commercetools.api.models.tax_category.TaxRate> rates;
+
+    private java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> classRates;
+
+    private java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> managedRates;
 
     @Nullable
     private String key;
@@ -277,6 +283,185 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
     }
 
     /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder classRates(final com.commercetools.api.models.tax_category.TaxClassRates... classRates) {
+        this.classRates = new ArrayList<>(Arrays.asList(classRates));
+        return this;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder classRates(
+            final java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> classRates) {
+        this.classRates = classRates;
+        return this;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param classRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder plusClassRates(
+            final com.commercetools.api.models.tax_category.TaxClassRates... classRates) {
+        if (this.classRates == null) {
+            this.classRates = new ArrayList<>();
+        }
+        this.classRates.addAll(Arrays.asList(classRates));
+        return this;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param builder function to build the classRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder plusClassRates(
+            Function<com.commercetools.api.models.tax_category.TaxClassRatesBuilder, com.commercetools.api.models.tax_category.TaxClassRatesBuilder> builder) {
+        if (this.classRates == null) {
+            this.classRates = new ArrayList<>();
+        }
+        this.classRates.add(builder.apply(com.commercetools.api.models.tax_category.TaxClassRatesBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param builder function to build the classRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder withClassRates(
+            Function<com.commercetools.api.models.tax_category.TaxClassRatesBuilder, com.commercetools.api.models.tax_category.TaxClassRatesBuilder> builder) {
+        this.classRates = new ArrayList<>();
+        this.classRates.add(builder.apply(com.commercetools.api.models.tax_category.TaxClassRatesBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param builder function to build the classRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder addClassRates(
+            Function<com.commercetools.api.models.tax_category.TaxClassRatesBuilder, com.commercetools.api.models.tax_category.TaxClassRates> builder) {
+        return plusClassRates(builder.apply(com.commercetools.api.models.tax_category.TaxClassRatesBuilder.of()));
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @param builder function to build the classRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder setClassRates(
+            Function<com.commercetools.api.models.tax_category.TaxClassRatesBuilder, com.commercetools.api.models.tax_category.TaxClassRates> builder) {
+        return classRates(builder.apply(com.commercetools.api.models.tax_category.TaxClassRatesBuilder.of()));
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param managedRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder managedRates(
+            final com.commercetools.api.models.tax_category.ManagedTaxRates... managedRates) {
+        this.managedRates = new ArrayList<>(Arrays.asList(managedRates));
+        return this;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param managedRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder managedRates(
+            final java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> managedRates) {
+        this.managedRates = managedRates;
+        return this;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param managedRates value to be set
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder plusManagedRates(
+            final com.commercetools.api.models.tax_category.ManagedTaxRates... managedRates) {
+        if (this.managedRates == null) {
+            this.managedRates = new ArrayList<>();
+        }
+        this.managedRates.addAll(Arrays.asList(managedRates));
+        return this;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param builder function to build the managedRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder plusManagedRates(
+            Function<com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder, com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder> builder) {
+        if (this.managedRates == null) {
+            this.managedRates = new ArrayList<>();
+        }
+        this.managedRates
+                .add(builder.apply(com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param builder function to build the managedRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder withManagedRates(
+            Function<com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder, com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder> builder) {
+        this.managedRates = new ArrayList<>();
+        this.managedRates
+                .add(builder.apply(com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder.of()).build());
+        return this;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param builder function to build the managedRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder addManagedRates(
+            Function<com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder, com.commercetools.api.models.tax_category.ManagedTaxRates> builder) {
+        return plusManagedRates(builder.apply(com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder.of()));
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @param builder function to build the managedRates value
+     * @return Builder
+     */
+
+    public TaxCategoryBuilder setManagedRates(
+            Function<com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder, com.commercetools.api.models.tax_category.ManagedTaxRates> builder) {
+        return managedRates(builder.apply(com.commercetools.api.models.tax_category.ManagedTaxRatesBuilder.of()));
+    }
+
+    /**
      *  <p>User-defined unique identifier of the TaxCategory.</p>
      * @param key value to be set
      * @return Builder
@@ -372,6 +557,24 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
     }
 
     /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     * @return classRates
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.TaxClassRates> getClassRates() {
+        return this.classRates;
+    }
+
+    /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>.</p>
+     * @return managedRates
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRates> getManagedRates() {
+        return this.managedRates;
+    }
+
+    /**
      *  <p>User-defined unique identifier of the TaxCategory.</p>
      * @return key
      */
@@ -392,8 +595,10 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
         Objects.requireNonNull(lastModifiedAt, TaxCategory.class + ": lastModifiedAt is missing");
         Objects.requireNonNull(name, TaxCategory.class + ": name is missing");
         Objects.requireNonNull(rates, TaxCategory.class + ": rates is missing");
+        Objects.requireNonNull(classRates, TaxCategory.class + ": classRates is missing");
+        Objects.requireNonNull(managedRates, TaxCategory.class + ": managedRates is missing");
         return new TaxCategoryImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, description,
-            rates, key);
+            rates, classRates, managedRates, key);
     }
 
     /**
@@ -402,7 +607,7 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
      */
     public TaxCategory buildUnchecked() {
         return new TaxCategoryImpl(id, version, createdAt, lastModifiedAt, lastModifiedBy, createdBy, name, description,
-            rates, key);
+            rates, classRates, managedRates, key);
     }
 
     /**
@@ -429,6 +634,8 @@ public class TaxCategoryBuilder implements Builder<TaxCategory> {
         builder.name = template.getName();
         builder.description = template.getDescription();
         builder.rates = template.getRates();
+        builder.classRates = template.getClassRates();
+        builder.managedRates = template.getManagedRates();
         builder.key = template.getKey();
         return builder;
     }

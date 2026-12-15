@@ -29,6 +29,10 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
 
     private java.util.List<com.commercetools.api.models.tax_category.TaxRateDraft> rates;
 
+    private java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRatesDraft> managedRates;
+
+    private java.util.List<com.commercetools.api.models.tax_category.TaxClassRatesDraft> classRates;
+
     private String key;
 
     /**
@@ -37,10 +41,14 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
     @JsonCreator
     TaxCategoryDraftImpl(@JsonProperty("name") final String name, @JsonProperty("description") final String description,
             @JsonProperty("rates") final java.util.List<com.commercetools.api.models.tax_category.TaxRateDraft> rates,
+            @JsonProperty("managedRates") final java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRatesDraft> managedRates,
+            @JsonProperty("classRates") final java.util.List<com.commercetools.api.models.tax_category.TaxClassRatesDraft> classRates,
             @JsonProperty("key") final String key) {
         this.name = name;
         this.description = description;
         this.rates = rates;
+        this.managedRates = managedRates;
+        this.classRates = classRates;
         this.key = key;
     }
 
@@ -76,6 +84,22 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
     }
 
     /**
+     *  <p>Named TaxRates that the <code>classRates</code> can reference instead of the base <code>rates</code>. Each TaxRate of the ManagedTaxRates requires a base TaxRate in <code>rates</code> for the same <code>country</code> and <code>state</code>.</p>
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRatesDraft> getManagedRates() {
+        return this.managedRates;
+    }
+
+    /**
+     *  <p>Tax classes of the TaxCategory and the countries and states where each deviates from the base <code>rates</code>. A tax class is applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a> or a Product Variant by setting its <code>taxClass</code>.</p>
+     */
+
+    public java.util.List<com.commercetools.api.models.tax_category.TaxClassRatesDraft> getClassRates() {
+        return this.classRates;
+    }
+
+    /**
      *  <p>User-defined unique identifier for the TaxCategory.</p>
      *  <p>If the value is used by another TaxCategory in the Project, a <a href="https://docs.commercetools.com/apis/ctp:api:type:DuplicateFieldError" rel="nofollow">DuplicateField</a> error is returned.</p>
      */
@@ -100,6 +124,24 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
         this.rates = rates;
     }
 
+    public void setManagedRates(final com.commercetools.api.models.tax_category.ManagedTaxRatesDraft... managedRates) {
+        this.managedRates = new ArrayList<>(Arrays.asList(managedRates));
+    }
+
+    public void setManagedRates(
+            final java.util.List<com.commercetools.api.models.tax_category.ManagedTaxRatesDraft> managedRates) {
+        this.managedRates = managedRates;
+    }
+
+    public void setClassRates(final com.commercetools.api.models.tax_category.TaxClassRatesDraft... classRates) {
+        this.classRates = new ArrayList<>(Arrays.asList(classRates));
+    }
+
+    public void setClassRates(
+            final java.util.List<com.commercetools.api.models.tax_category.TaxClassRatesDraft> classRates) {
+        this.classRates = classRates;
+    }
+
     public void setKey(final String key) {
         this.key = key;
     }
@@ -117,17 +159,27 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
         return new EqualsBuilder().append(name, that.name)
                 .append(description, that.description)
                 .append(rates, that.rates)
+                .append(managedRates, that.managedRates)
+                .append(classRates, that.classRates)
                 .append(key, that.key)
                 .append(name, that.name)
                 .append(description, that.description)
                 .append(rates, that.rates)
+                .append(managedRates, that.managedRates)
+                .append(classRates, that.classRates)
                 .append(key, that.key)
                 .isEquals();
     }
 
     @Override
     public int hashCode() {
-        return new HashCodeBuilder(17, 37).append(name).append(description).append(rates).append(key).toHashCode();
+        return new HashCodeBuilder(17, 37).append(name)
+                .append(description)
+                .append(rates)
+                .append(managedRates)
+                .append(classRates)
+                .append(key)
+                .toHashCode();
     }
 
     @Override
@@ -135,6 +187,8 @@ public class TaxCategoryDraftImpl implements TaxCategoryDraft, ModelBase {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("name", name)
                 .append("description", description)
                 .append("rates", rates)
+                .append("managedRates", managedRates)
+                .append("classRates", classRates)
                 .append("key", key)
                 .build();
     }

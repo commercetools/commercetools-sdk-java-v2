@@ -42,6 +42,9 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
     private com.commercetools.api.models.common.Price price;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     @Nullable
@@ -311,6 +314,17 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
 
     public ProductVariantBuilder price(@Nullable final com.commercetools.api.models.common.Price price) {
         this.price = price;
+        return this;
+    }
+
+    /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductVariantBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
         return this;
     }
 
@@ -734,6 +748,16 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
     }
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Images of the Product Variant.</p>
      * @return images
      */
@@ -809,7 +833,7 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
      */
     public ProductVariant build() {
         Objects.requireNonNull(id, ProductVariant.class + ": id is missing");
-        return new ProductVariantImpl(id, sku, key, prices, attributes, price, images, assets, availability,
+        return new ProductVariantImpl(id, sku, key, prices, attributes, price, taxClass, images, assets, availability,
             isMatchingVariant, scopedPrice, scopedPriceDiscounted, recurrencePrices);
     }
 
@@ -818,7 +842,7 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
      * @return ProductVariant
      */
     public ProductVariant buildUnchecked() {
-        return new ProductVariantImpl(id, sku, key, prices, attributes, price, images, assets, availability,
+        return new ProductVariantImpl(id, sku, key, prices, attributes, price, taxClass, images, assets, availability,
             isMatchingVariant, scopedPrice, scopedPriceDiscounted, recurrencePrices);
     }
 
@@ -843,6 +867,7 @@ public class ProductVariantBuilder implements Builder<ProductVariant> {
         builder.prices = template.getPrices();
         builder.attributes = template.getAttributes();
         builder.price = template.getPrice();
+        builder.taxClass = template.getTaxClass();
         builder.images = template.getImages();
         builder.assets = template.getAssets();
         builder.availability = template.getAvailability();

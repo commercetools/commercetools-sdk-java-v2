@@ -35,6 +35,8 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
 
     private java.util.List<com.commercetools.api.models.product.Attribute> attributes;
 
+    private String taxClass;
+
     private Boolean staged;
 
     private java.util.List<com.commercetools.api.models.common.AssetDraft> assets;
@@ -47,13 +49,14 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
             @JsonProperty("prices") final java.util.List<com.commercetools.api.models.common.PriceDraft> prices,
             @JsonProperty("images") final java.util.List<com.commercetools.api.models.common.Image> images,
             @JsonProperty("attributes") final java.util.List<com.commercetools.api.models.product.Attribute> attributes,
-            @JsonProperty("staged") final Boolean staged,
+            @JsonProperty("taxClass") final String taxClass, @JsonProperty("staged") final Boolean staged,
             @JsonProperty("assets") final java.util.List<com.commercetools.api.models.common.AssetDraft> assets) {
         this.sku = sku;
         this.key = key;
         this.prices = prices;
         this.images = images;
         this.attributes = attributes;
+        this.taxClass = taxClass;
         this.staged = staged;
         this.assets = assets;
         this.action = ADD_VARIANT;
@@ -115,6 +118,15 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
     }
 
     /**
+     *  <p>Key of the tax class of the Product Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>If the <code>taxCategory</code> of the Product doesn't define the tax class in its <code>classRates</code>, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Whether the new Product Variant is only staged. If <code>false</code> the new Product Variant is both current and staged.</p>
      */
 
@@ -162,6 +174,10 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
         this.attributes = attributes;
     }
 
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
+    }
+
     public void setStaged(final Boolean staged) {
         this.staged = staged;
     }
@@ -190,6 +206,7 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
                 .append(prices, that.prices)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
+                .append(taxClass, that.taxClass)
                 .append(staged, that.staged)
                 .append(assets, that.assets)
                 .append(action, that.action)
@@ -198,6 +215,7 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
                 .append(prices, that.prices)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
+                .append(taxClass, that.taxClass)
                 .append(staged, that.staged)
                 .append(assets, that.assets)
                 .isEquals();
@@ -211,6 +229,7 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
                 .append(prices)
                 .append(images)
                 .append(attributes)
+                .append(taxClass)
                 .append(staged)
                 .append(assets)
                 .toHashCode();
@@ -224,6 +243,7 @@ public class ProductAddVariantActionImpl implements ProductAddVariantAction, Mod
                 .append("prices", prices)
                 .append("images", images)
                 .append("attributes", attributes)
+                .append("taxClass", taxClass)
                 .append("staged", staged)
                 .append("assets", assets)
                 .build();

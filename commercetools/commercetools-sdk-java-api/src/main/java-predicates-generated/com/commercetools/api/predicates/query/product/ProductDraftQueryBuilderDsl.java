@@ -142,6 +142,12 @@ public class ProductDraftQueryBuilderDsl {
             ProductDraftQueryBuilderDsl::of);
     }
 
+    public StringComparisonPredicateBuilder<ProductDraftQueryBuilderDsl> taxClass() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxClass")),
+            p -> new CombinationQueryPredicate<>(p, ProductDraftQueryBuilderDsl::of));
+    }
+
     public CombinationQueryPredicate<ProductDraftQueryBuilderDsl> searchKeywords(
             Function<com.commercetools.api.predicates.query.product.SearchKeywordsQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product.SearchKeywordsQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

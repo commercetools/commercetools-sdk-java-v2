@@ -187,6 +187,10 @@ public class ProductUpdateActionBuilder {
         return com.commercetools.api.models.product.ProductSetProductVariantKeyActionBuilder.of();
     }
 
+    public com.commercetools.api.models.product.ProductSetProductVariantTaxClassActionBuilder setProductVariantTaxClassBuilder() {
+        return com.commercetools.api.models.product.ProductSetProductVariantTaxClassActionBuilder.of();
+    }
+
     public com.commercetools.api.models.product.ProductSetSearchKeywordsActionBuilder setSearchKeywordsBuilder() {
         return com.commercetools.api.models.product.ProductSetSearchKeywordsActionBuilder.of();
     }
@@ -197,6 +201,10 @@ public class ProductUpdateActionBuilder {
 
     public com.commercetools.api.models.product.ProductSetTaxCategoryActionBuilder setTaxCategoryBuilder() {
         return com.commercetools.api.models.product.ProductSetTaxCategoryActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.product.ProductSetTaxClassActionBuilder setTaxClassBuilder() {
+        return com.commercetools.api.models.product.ProductSetTaxClassActionBuilder.of();
     }
 
     public com.commercetools.api.models.product.ProductTransitionStateActionBuilder transitionStateBuilder() {

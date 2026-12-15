@@ -31,6 +31,8 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
 
     private Boolean publish;
 
+    private String taxClass;
+
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     private java.util.List<com.commercetools.api.models.product.Attribute> attributes;
@@ -43,7 +45,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
     @JsonCreator
     VariantDraftImpl(@JsonProperty("key") final String key, @JsonProperty("sku") final String sku,
             @JsonProperty("product") final com.commercetools.api.models.product.ProductResourceIdentifier product,
-            @JsonProperty("publish") final Boolean publish,
+            @JsonProperty("publish") final Boolean publish, @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("images") final java.util.List<com.commercetools.api.models.common.Image> images,
             @JsonProperty("attributes") final java.util.List<com.commercetools.api.models.product.Attribute> attributes,
             @JsonProperty("assets") final java.util.List<com.commercetools.api.models.common.AssetDraft> assets) {
@@ -51,6 +53,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
         this.sku = sku;
         this.product = product;
         this.publish = publish;
+        this.taxClass = taxClass;
         this.images = images;
         this.attributes = attributes;
         this.assets = assets;
@@ -95,6 +98,15 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
     }
 
     /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Images for the Variant.</p>
      */
 
@@ -132,6 +144,10 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
 
     public void setPublish(final Boolean publish) {
         this.publish = publish;
+    }
+
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
     }
 
     public void setImages(final com.commercetools.api.models.common.Image... images) {
@@ -172,6 +188,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
                 .append(sku, that.sku)
                 .append(product, that.product)
                 .append(publish, that.publish)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
                 .append(assets, that.assets)
@@ -179,6 +196,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
                 .append(sku, that.sku)
                 .append(product, that.product)
                 .append(publish, that.publish)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
                 .append(assets, that.assets)
@@ -191,6 +209,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
                 .append(sku)
                 .append(product)
                 .append(publish)
+                .append(taxClass)
                 .append(images)
                 .append(attributes)
                 .append(assets)
@@ -203,6 +222,7 @@ public class VariantDraftImpl implements VariantDraft, ModelBase {
                 .append("sku", sku)
                 .append("product", product)
                 .append("publish", publish)
+                .append("taxClass", taxClass)
                 .append("images", images)
                 .append("attributes", attributes)
                 .append("assets", assets)

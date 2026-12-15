@@ -63,6 +63,8 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
 
     private com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory;
 
+    private String taxClass;
+
     private com.commercetools.api.models.state.StateReference state;
 
     private com.commercetools.api.models.review.ReviewRatingStatistics reviewRatingStatistics;
@@ -94,6 +96,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
             @JsonProperty("masterVariant") final com.commercetools.api.models.product.ProductVariant masterVariant,
             @JsonProperty("variants") final java.util.List<com.commercetools.api.models.product.ProductVariant> variants,
             @JsonProperty("taxCategory") final com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory,
+            @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("state") final com.commercetools.api.models.state.StateReference state,
             @JsonProperty("reviewRatingStatistics") final com.commercetools.api.models.review.ReviewRatingStatistics reviewRatingStatistics,
             @JsonProperty("priceMode") final com.commercetools.api.models.product.ProductPriceModeEnum priceMode,
@@ -118,6 +121,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
         this.masterVariant = masterVariant;
         this.variants = variants;
         this.taxCategory = taxCategory;
+        this.taxClass = taxClass;
         this.state = state;
         this.reviewRatingStatistics = reviewRatingStatistics;
         this.priceMode = priceMode;
@@ -293,6 +297,14 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
     }
 
     /**
+     *  <p>Key of the tax class of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Product" rel="nofollow">Product</a>.</p>
      */
 
@@ -415,6 +427,10 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
         this.taxCategory = taxCategory;
     }
 
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
+    }
+
     public void setState(final com.commercetools.api.models.state.StateReference state) {
         this.state = state;
     }
@@ -466,6 +482,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
                 .append(masterVariant, that.masterVariant)
                 .append(variants, that.variants)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(state, that.state)
                 .append(reviewRatingStatistics, that.reviewRatingStatistics)
                 .append(priceMode, that.priceMode)
@@ -490,6 +507,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
                 .append(masterVariant, that.masterVariant)
                 .append(variants, that.variants)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(state, that.state)
                 .append(reviewRatingStatistics, that.reviewRatingStatistics)
                 .append(priceMode, that.priceMode)
@@ -519,6 +537,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
                 .append(masterVariant)
                 .append(variants)
                 .append(taxCategory)
+                .append(taxClass)
                 .append(state)
                 .append(reviewRatingStatistics)
                 .append(priceMode)
@@ -548,6 +567,7 @@ public class ProductProjectionImpl implements ProductProjection, ModelBase {
                 .append("masterVariant", masterVariant)
                 .append("variants", variants)
                 .append("taxCategory", taxCategory)
+                .append("taxClass", taxClass)
                 .append("state", state)
                 .append("reviewRatingStatistics", reviewRatingStatistics)
                 .append("priceMode", priceMode)

@@ -339,6 +339,13 @@ public class ProductUpdateActionQueryBuilderDsl {
             ProductUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ProductUpdateActionQueryBuilderDsl> asSetProductVariantTaxClass(
+            Function<com.commercetools.api.predicates.query.product.ProductSetProductVariantTaxClassActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product.ProductSetProductVariantTaxClassActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.product.ProductSetProductVariantTaxClassActionQueryBuilderDsl.of()),
+            ProductUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ProductUpdateActionQueryBuilderDsl> asSetSearchKeywords(
             Function<com.commercetools.api.predicates.query.product.ProductSetSearchKeywordsActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product.ProductSetSearchKeywordsActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
@@ -357,6 +364,13 @@ public class ProductUpdateActionQueryBuilderDsl {
             Function<com.commercetools.api.predicates.query.product.ProductSetTaxCategoryActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product.ProductSetTaxCategoryActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
             fn.apply(com.commercetools.api.predicates.query.product.ProductSetTaxCategoryActionQueryBuilderDsl.of()),
+            ProductUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<ProductUpdateActionQueryBuilderDsl> asSetTaxClass(
+            Function<com.commercetools.api.predicates.query.product.ProductSetTaxClassActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product.ProductSetTaxClassActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.product.ProductSetTaxClassActionQueryBuilderDsl.of()),
             ProductUpdateActionQueryBuilderDsl::of);
     }
 

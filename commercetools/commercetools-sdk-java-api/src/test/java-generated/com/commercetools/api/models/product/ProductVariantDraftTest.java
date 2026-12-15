@@ -28,6 +28,7 @@ public class ProductVariantDraftTest {
                         ProductVariantDraft.builder()
                                 .attributes(Collections
                                         .singletonList(new com.commercetools.api.models.product.AttributeImpl())) },
+                new Object[] { "taxClass", ProductVariantDraft.builder().taxClass("taxClass") },
                 new Object[] { "images", ProductVariantDraft.builder()
                         .images(Collections.singletonList(new com.commercetools.api.models.common.ImageImpl())) },
                 new Object[] { "assets", ProductVariantDraft.builder()
@@ -63,6 +64,13 @@ public class ProductVariantDraftTest {
         value.setAttributes(Collections.singletonList(new com.commercetools.api.models.product.AttributeImpl()));
         Assertions.assertThat(value.getAttributes())
                 .isEqualTo(Collections.singletonList(new com.commercetools.api.models.product.AttributeImpl()));
+    }
+
+    @Test
+    public void taxClass() {
+        ProductVariantDraft value = ProductVariantDraft.of();
+        value.setTaxClass("taxClass");
+        Assertions.assertThat(value.getTaxClass()).isEqualTo("taxClass");
     }
 
     @Test

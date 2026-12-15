@@ -25,6 +25,8 @@ public class VariantDataImpl implements VariantData, ModelBase {
 
     private String sku;
 
+    private String taxClass;
+
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     private java.util.List<com.commercetools.api.models.product.Attribute> attributes;
@@ -35,11 +37,12 @@ public class VariantDataImpl implements VariantData, ModelBase {
      * create instance with all properties
      */
     @JsonCreator
-    VariantDataImpl(@JsonProperty("sku") final String sku,
+    VariantDataImpl(@JsonProperty("sku") final String sku, @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("images") final java.util.List<com.commercetools.api.models.common.Image> images,
             @JsonProperty("attributes") final java.util.List<com.commercetools.api.models.product.Attribute> attributes,
             @JsonProperty("assets") final java.util.List<com.commercetools.api.models.common.Asset> assets) {
         this.sku = sku;
+        this.taxClass = taxClass;
         this.images = images;
         this.attributes = attributes;
         this.assets = assets;
@@ -57,6 +60,14 @@ public class VariantDataImpl implements VariantData, ModelBase {
 
     public String getSku() {
         return this.sku;
+    }
+
+    /**
+     *  <p>Key of the tax class of the Variant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
     }
 
     /**
@@ -85,6 +96,10 @@ public class VariantDataImpl implements VariantData, ModelBase {
 
     public void setSku(final String sku) {
         this.sku = sku;
+    }
+
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
     }
 
     public void setImages(final com.commercetools.api.models.common.Image... images) {
@@ -122,10 +137,12 @@ public class VariantDataImpl implements VariantData, ModelBase {
         VariantDataImpl that = (VariantDataImpl) o;
 
         return new EqualsBuilder().append(sku, that.sku)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
                 .append(assets, that.assets)
                 .append(sku, that.sku)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(attributes, that.attributes)
                 .append(assets, that.assets)
@@ -134,12 +151,18 @@ public class VariantDataImpl implements VariantData, ModelBase {
 
     @Override
     public int hashCode() {
-        return new HashCodeBuilder(17, 37).append(sku).append(images).append(attributes).append(assets).toHashCode();
+        return new HashCodeBuilder(17, 37).append(sku)
+                .append(taxClass)
+                .append(images)
+                .append(attributes)
+                .append(assets)
+                .toHashCode();
     }
 
     @Override
     public String toString() {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("sku", sku)
+                .append("taxClass", taxClass)
                 .append("images", images)
                 .append("attributes", attributes)
                 .append("assets", assets)

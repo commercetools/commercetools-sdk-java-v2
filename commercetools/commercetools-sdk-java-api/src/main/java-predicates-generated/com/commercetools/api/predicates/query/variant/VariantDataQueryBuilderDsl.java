@@ -18,6 +18,12 @@ public class VariantDataQueryBuilderDsl {
             p -> new CombinationQueryPredicate<>(p, VariantDataQueryBuilderDsl::of));
     }
 
+    public StringComparisonPredicateBuilder<VariantDataQueryBuilderDsl> taxClass() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxClass")),
+            p -> new CombinationQueryPredicate<>(p, VariantDataQueryBuilderDsl::of));
+    }
+
     public CombinationQueryPredicate<VariantDataQueryBuilderDsl> images(
             Function<com.commercetools.api.predicates.query.common.ImageQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.common.ImageQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

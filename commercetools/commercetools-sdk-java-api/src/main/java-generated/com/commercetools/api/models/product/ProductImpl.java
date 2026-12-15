@@ -43,6 +43,8 @@ public class ProductImpl implements Product, ModelBase {
 
     private com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory;
 
+    private String taxClass;
+
     private com.commercetools.api.models.state.StateReference state;
 
     private com.commercetools.api.models.review.ReviewRatingStatistics reviewRatingStatistics;
@@ -64,6 +66,7 @@ public class ProductImpl implements Product, ModelBase {
             @JsonProperty("productType") final com.commercetools.api.models.product_type.ProductTypeReference productType,
             @JsonProperty("masterData") final com.commercetools.api.models.product.ProductCatalogData masterData,
             @JsonProperty("taxCategory") final com.commercetools.api.models.tax_category.TaxCategoryReference taxCategory,
+            @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("state") final com.commercetools.api.models.state.StateReference state,
             @JsonProperty("reviewRatingStatistics") final com.commercetools.api.models.review.ReviewRatingStatistics reviewRatingStatistics,
             @JsonProperty("priceMode") final com.commercetools.api.models.product.ProductPriceModeEnum priceMode,
@@ -78,6 +81,7 @@ public class ProductImpl implements Product, ModelBase {
         this.productType = productType;
         this.masterData = masterData;
         this.taxCategory = taxCategory;
+        this.taxClass = taxClass;
         this.state = state;
         this.reviewRatingStatistics = reviewRatingStatistics;
         this.priceMode = priceMode;
@@ -172,6 +176,14 @@ public class ProductImpl implements Product, ModelBase {
     }
 
     /**
+     *  <p>Key of the tax class of the Product, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the Product.</p>
      */
 
@@ -243,6 +255,10 @@ public class ProductImpl implements Product, ModelBase {
         this.taxCategory = taxCategory;
     }
 
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
+    }
+
     public void setState(final com.commercetools.api.models.state.StateReference state) {
         this.state = state;
     }
@@ -284,6 +300,7 @@ public class ProductImpl implements Product, ModelBase {
                 .append(productType, that.productType)
                 .append(masterData, that.masterData)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(state, that.state)
                 .append(reviewRatingStatistics, that.reviewRatingStatistics)
                 .append(priceMode, that.priceMode)
@@ -298,6 +315,7 @@ public class ProductImpl implements Product, ModelBase {
                 .append(productType, that.productType)
                 .append(masterData, that.masterData)
                 .append(taxCategory, that.taxCategory)
+                .append(taxClass, that.taxClass)
                 .append(state, that.state)
                 .append(reviewRatingStatistics, that.reviewRatingStatistics)
                 .append(priceMode, that.priceMode)
@@ -317,6 +335,7 @@ public class ProductImpl implements Product, ModelBase {
                 .append(productType)
                 .append(masterData)
                 .append(taxCategory)
+                .append(taxClass)
                 .append(state)
                 .append(reviewRatingStatistics)
                 .append(priceMode)
@@ -336,6 +355,7 @@ public class ProductImpl implements Product, ModelBase {
                 .append("productType", productType)
                 .append("masterData", masterData)
                 .append("taxCategory", taxCategory)
+                .append("taxClass", taxClass)
                 .append("state", state)
                 .append("reviewRatingStatistics", reviewRatingStatistics)
                 .append("priceMode", priceMode)

@@ -89,6 +89,14 @@ public interface ProductVariant extends AttributeContainer, com.commercetools.ap
     public Price getPrice();
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p>Images of the Product Variant.</p>
      * @return images
      */
@@ -206,6 +214,13 @@ public interface ProductVariant extends AttributeContainer, com.commercetools.ap
     public void setPrice(final Price price);
 
     /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p>Images of the Product Variant.</p>
      * @param images values to be set
      */
@@ -299,6 +314,7 @@ public interface ProductVariant extends AttributeContainer, com.commercetools.ap
         instance.setPrices(template.getPrices());
         instance.setAttributes(template.getAttributes());
         instance.setPrice(template.getPrice());
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(template.getImages());
         instance.setAssets(template.getAssets());
         instance.setAvailability(template.getAvailability());
@@ -336,6 +352,7 @@ public interface ProductVariant extends AttributeContainer, com.commercetools.ap
                         .collect(Collectors.toList()))
                 .orElse(null));
         instance.setPrice(com.commercetools.api.models.common.Price.deepCopy(template.getPrice()));
+        instance.setTaxClass(template.getTaxClass());
         instance.setImages(Optional.ofNullable(template.getImages())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.common.Image::deepCopy)

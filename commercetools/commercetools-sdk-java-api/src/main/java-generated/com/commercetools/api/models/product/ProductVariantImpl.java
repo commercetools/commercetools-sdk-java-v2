@@ -36,6 +36,8 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
 
     private com.commercetools.api.models.common.Price price;
 
+    private String taxClass;
+
     private java.util.List<com.commercetools.api.models.common.Image> images;
 
     private java.util.List<com.commercetools.api.models.common.Asset> assets;
@@ -59,6 +61,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
             @JsonProperty("prices") final java.util.List<com.commercetools.api.models.common.Price> prices,
             @JsonProperty("attributes") final java.util.List<com.commercetools.api.models.product.Attribute> attributes,
             @JsonProperty("price") final com.commercetools.api.models.common.Price price,
+            @JsonProperty("taxClass") final String taxClass,
             @JsonProperty("images") final java.util.List<com.commercetools.api.models.common.Image> images,
             @JsonProperty("assets") final java.util.List<com.commercetools.api.models.common.Asset> assets,
             @JsonProperty("availability") final com.commercetools.api.models.product.ProductVariantAvailability availability,
@@ -72,6 +75,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
         this.prices = prices;
         this.attributes = attributes;
         this.price = price;
+        this.taxClass = taxClass;
         this.images = images;
         this.assets = assets;
         this.availability = availability;
@@ -135,6 +139,14 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
 
     public com.commercetools.api.models.common.Price getPrice() {
         return this.price;
+    }
+
+    /**
+     *  <p>Key of the tax class of the ProductVariant, as defined in the <code>classRates</code> of the <code>taxCategory</code> of the Product. Overrides the <code>taxClass</code> of the Product.</p>
+     */
+
+    public String getTaxClass() {
+        return this.taxClass;
     }
 
     /**
@@ -225,6 +237,10 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
         this.price = price;
     }
 
+    public void setTaxClass(final String taxClass) {
+        this.taxClass = taxClass;
+    }
+
     public void setImages(final com.commercetools.api.models.common.Image... images) {
         this.images = new ArrayList<>(Arrays.asList(images));
     }
@@ -281,6 +297,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
                 .append(prices, that.prices)
                 .append(attributes, that.attributes)
                 .append(price, that.price)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(assets, that.assets)
                 .append(availability, that.availability)
@@ -294,6 +311,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
                 .append(prices, that.prices)
                 .append(attributes, that.attributes)
                 .append(price, that.price)
+                .append(taxClass, that.taxClass)
                 .append(images, that.images)
                 .append(assets, that.assets)
                 .append(availability, that.availability)
@@ -312,6 +330,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
                 .append(prices)
                 .append(attributes)
                 .append(price)
+                .append(taxClass)
                 .append(images)
                 .append(assets)
                 .append(availability)
@@ -330,6 +349,7 @@ public class ProductVariantImpl implements ProductVariant, ModelBase {
                 .append("prices", prices)
                 .append("attributes", attributes)
                 .append("price", price)
+                .append("taxClass", taxClass)
                 .append("images", images)
                 .append("assets", assets)
                 .append("availability", availability)

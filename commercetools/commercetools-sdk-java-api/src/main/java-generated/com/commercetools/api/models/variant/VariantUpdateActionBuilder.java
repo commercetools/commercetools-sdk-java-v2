@@ -99,6 +99,10 @@ public class VariantUpdateActionBuilder {
         return com.commercetools.api.models.variant.VariantSetSkuActionBuilder.of();
     }
 
+    public com.commercetools.api.models.variant.VariantSetTaxClassActionBuilder setTaxClassBuilder() {
+        return com.commercetools.api.models.variant.VariantSetTaxClassActionBuilder.of();
+    }
+
     public com.commercetools.api.models.variant.VariantUnpublishActionBuilder unpublishBuilder() {
         return com.commercetools.api.models.variant.VariantUnpublishActionBuilder.of();
     }

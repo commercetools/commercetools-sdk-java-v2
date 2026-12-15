@@ -133,6 +133,14 @@ public interface Product extends BaseResource, ProductMixin, com.commercetools.a
     public TaxCategoryReference getTaxCategory();
 
     /**
+     *  <p>Key of the tax class of the Product, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @return taxClass
+     */
+
+    @JsonProperty("taxClass")
+    public String getTaxClass();
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the Product.</p>
      * @return state
      */
@@ -236,6 +244,13 @@ public interface Product extends BaseResource, ProductMixin, com.commercetools.a
     public void setTaxCategory(final TaxCategoryReference taxCategory);
 
     /**
+     *  <p>Key of the tax class of the Product, as defined in the <code>classRates</code> of its <code>taxCategory</code>. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     * @param taxClass value to be set
+     */
+
+    public void setTaxClass(final String taxClass);
+
+    /**
      *  <p><a href="https://docs.commercetools.com/apis/ctp:api:type:State" rel="nofollow">State</a> of the Product.</p>
      * @param state value to be set
      */
@@ -296,6 +311,7 @@ public interface Product extends BaseResource, ProductMixin, com.commercetools.a
         instance.setProductType(template.getProductType());
         instance.setMasterData(template.getMasterData());
         instance.setTaxCategory(template.getTaxCategory());
+        instance.setTaxClass(template.getTaxClass());
         instance.setState(template.getState());
         instance.setReviewRatingStatistics(template.getReviewRatingStatistics());
         instance.setPriceMode(template.getPriceMode());
@@ -330,6 +346,7 @@ public interface Product extends BaseResource, ProductMixin, com.commercetools.a
             com.commercetools.api.models.product.ProductCatalogData.deepCopy(template.getMasterData()));
         instance.setTaxCategory(
             com.commercetools.api.models.tax_category.TaxCategoryReference.deepCopy(template.getTaxCategory()));
+        instance.setTaxClass(template.getTaxClass());
         instance.setState(com.commercetools.api.models.state.StateReference.deepCopy(template.getState()));
         instance.setReviewRatingStatistics(
             com.commercetools.api.models.review.ReviewRatingStatistics.deepCopy(template.getReviewRatingStatistics()));

@@ -63,6 +63,9 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
     private com.commercetools.api.models.tax_category.TaxCategoryResourceIdentifier taxCategory;
 
     @Nullable
+    private String taxClass;
+
+    @Nullable
     private com.commercetools.api.models.product.SearchKeywords searchKeywords;
 
     @Nullable
@@ -647,6 +650,18 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
     }
 
     /**
+     *  <p>Key of the tax class to be assigned to the Product. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @param taxClass value to be set
+     * @return Builder
+     */
+
+    public ProductDraftBuilder taxClass(@Nullable final String taxClass) {
+        this.taxClass = taxClass;
+        return this;
+    }
+
+    /**
      *  <p>Used by <span>Search Term Suggestions</span>, but is also considered for a <span>full text search</span> in the Product Projection Search API.</p>
      * @param builder function to build the searchKeywords value
      * @return Builder
@@ -960,6 +975,17 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
     }
 
     /**
+     *  <p>Key of the tax class to be assigned to the Product. Applies to all ProductVariants that do not set their own <code>taxClass</code>.</p>
+     *  <p>The Product must have a <code>taxCategory</code> that defines the tax class in its <code>classRates</code>; otherwise, an <a href="https://docs.commercetools.com/apis/ctp:api:type:InvalidOperationError" rel="nofollow">InvalidOperation</a> error is returned.</p>
+     * @return taxClass
+     */
+
+    @Nullable
+    public String getTaxClass() {
+        return this.taxClass;
+    }
+
+    /**
      *  <p>Used by <span>Search Term Suggestions</span>, but is also considered for a <span>full text search</span> in the Product Projection Search API.</p>
      * @return searchKeywords
      */
@@ -1018,8 +1044,8 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
         Objects.requireNonNull(name, ProductDraft.class + ": name is missing");
         Objects.requireNonNull(slug, ProductDraft.class + ": slug is missing");
         return new ProductDraftImpl(productType, name, slug, key, description, categories, categoryOrderHints,
-            metaTitle, metaDescription, metaKeywords, masterVariant, variants, taxCategory, searchKeywords, state,
-            publish, priceMode, attributes);
+            metaTitle, metaDescription, metaKeywords, masterVariant, variants, taxCategory, taxClass, searchKeywords,
+            state, publish, priceMode, attributes);
     }
 
     /**
@@ -1028,8 +1054,8 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
      */
     public ProductDraft buildUnchecked() {
         return new ProductDraftImpl(productType, name, slug, key, description, categories, categoryOrderHints,
-            metaTitle, metaDescription, metaKeywords, masterVariant, variants, taxCategory, searchKeywords, state,
-            publish, priceMode, attributes);
+            metaTitle, metaDescription, metaKeywords, masterVariant, variants, taxCategory, taxClass, searchKeywords,
+            state, publish, priceMode, attributes);
     }
 
     /**
@@ -1060,6 +1086,7 @@ public class ProductDraftBuilder implements Builder<ProductDraft> {
         builder.masterVariant = template.getMasterVariant();
         builder.variants = template.getVariants();
         builder.taxCategory = template.getTaxCategory();
+        builder.taxClass = template.getTaxClass();
         builder.searchKeywords = template.getSearchKeywords();
         builder.state = template.getState();
         builder.publish = template.getPublish();

@@ -32,6 +32,8 @@
 - added type `ProductDiscountValueFixedDraft`
 - added type `ProductDiscountSetCustomFieldAction`
 - added type `ProductDiscountSetCustomTypeAction`
+- added type `ProductSearchUserQuery`
+- added type `ProductSearchUserQueryMode`
 - added type `ProductSetProductVariantTaxClassAction`
 - added type `ProductSetTaxClassAction`
 - added type `ManagedTaxRateDraft`
@@ -73,6 +75,7 @@
 - added property `totalPrice` to type `LineItemImportDraft`
 - added property `custom` to type `ProductDiscount`
 - added property `custom` to type `ProductDiscountDraft`
+- added property `userQuery` to type `ProductSearchRequest`
 - added property `taxClass` to type `Product`
 - added property `taxClass` to type `ProductDraft`
 - added property `taxClass` to type `ProductProjection`

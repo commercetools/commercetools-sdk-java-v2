@@ -25,6 +25,8 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
 
     private com.commercetools.api.models.search.SearchQuery query;
 
+    private com.commercetools.api.models.product_search.ProductSearchUserQuery userQuery;
+
     private java.util.List<com.commercetools.api.models.search.SearchSorting> sort;
 
     private Integer limit;
@@ -45,6 +47,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
      */
     @JsonCreator
     ProductSearchRequestImpl(@JsonProperty("query") final com.commercetools.api.models.search.SearchQuery query,
+            @JsonProperty("userQuery") final com.commercetools.api.models.product_search.ProductSearchUserQuery userQuery,
             @JsonProperty("sort") final java.util.List<com.commercetools.api.models.search.SearchSorting> sort,
             @JsonProperty("limit") final Integer limit, @JsonProperty("offset") final Integer offset,
             @JsonProperty("markMatchingVariants") final Boolean markMatchingVariants,
@@ -52,6 +55,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
             @JsonProperty("facets") final java.util.List<com.commercetools.api.models.product_search.ProductSearchFacetExpression> facets,
             @JsonProperty("postFilter") final com.commercetools.api.models.search.SearchQuery postFilter) {
         this.query = query;
+        this.userQuery = userQuery;
         this.sort = sort;
         this.limit = limit;
         this.offset = offset;
@@ -73,6 +77,14 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
 
     public com.commercetools.api.models.search.SearchQuery getQuery() {
         return this.query;
+    }
+
+    /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     */
+
+    public com.commercetools.api.models.product_search.ProductSearchUserQuery getUserQuery() {
+        return this.userQuery;
     }
 
     /**
@@ -135,6 +147,10 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
         this.query = query;
     }
 
+    public void setUserQuery(final com.commercetools.api.models.product_search.ProductSearchUserQuery userQuery) {
+        this.userQuery = userQuery;
+    }
+
     public void setSort(final com.commercetools.api.models.search.SearchSorting... sort) {
         this.sort = new ArrayList<>(Arrays.asList(sort));
     }
@@ -185,6 +201,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
         ProductSearchRequestImpl that = (ProductSearchRequestImpl) o;
 
         return new EqualsBuilder().append(query, that.query)
+                .append(userQuery, that.userQuery)
                 .append(sort, that.sort)
                 .append(limit, that.limit)
                 .append(offset, that.offset)
@@ -193,6 +210,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
                 .append(facets, that.facets)
                 .append(postFilter, that.postFilter)
                 .append(query, that.query)
+                .append(userQuery, that.userQuery)
                 .append(sort, that.sort)
                 .append(limit, that.limit)
                 .append(offset, that.offset)
@@ -206,6 +224,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
     @Override
     public int hashCode() {
         return new HashCodeBuilder(17, 37).append(query)
+                .append(userQuery)
                 .append(sort)
                 .append(limit)
                 .append(offset)
@@ -219,6 +238,7 @@ public class ProductSearchRequestImpl implements ProductSearchRequest, ModelBase
     @Override
     public String toString() {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("query", query)
+                .append("userQuery", userQuery)
                 .append("sort", sort)
                 .append("limit", limit)
                 .append("offset", offset)

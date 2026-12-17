@@ -22,6 +22,15 @@ public class ProductSearchRequestQueryBuilderDsl {
             ProductSearchRequestQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ProductSearchRequestQueryBuilderDsl> userQuery(
+            Function<com.commercetools.api.predicates.query.product_search.ProductSearchUserQueryQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.product_search.ProductSearchUserQueryQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(ContainerQueryPredicate.of()
+                .parent(ConstantQueryPredicate.of().constant("userQuery"))
+                .inner(fn.apply(
+                    com.commercetools.api.predicates.query.product_search.ProductSearchUserQueryQueryBuilderDsl.of())),
+            ProductSearchRequestQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ProductSearchRequestQueryBuilderDsl> sort(
             Function<com.commercetools.api.predicates.query.search.SearchSortingQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.search.SearchSortingQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

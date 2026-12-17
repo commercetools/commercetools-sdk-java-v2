@@ -27,6 +27,9 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
     private com.commercetools.api.models.search.SearchQuery query;
 
     @Nullable
+    private com.commercetools.api.models.product_search.ProductSearchUserQuery userQuery;
+
+    @Nullable
     private java.util.List<com.commercetools.api.models.search.SearchSorting> sort;
 
     @Nullable
@@ -80,6 +83,43 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
 
     public ProductSearchRequestBuilder query(@Nullable final com.commercetools.api.models.search.SearchQuery query) {
         this.query = query;
+        return this;
+    }
+
+    /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @param builder function to build the userQuery value
+     * @return Builder
+     */
+
+    public ProductSearchRequestBuilder userQuery(
+            Function<com.commercetools.api.models.product_search.ProductSearchUserQueryBuilder, com.commercetools.api.models.product_search.ProductSearchUserQueryBuilder> builder) {
+        this.userQuery = builder.apply(com.commercetools.api.models.product_search.ProductSearchUserQueryBuilder.of())
+                .build();
+        return this;
+    }
+
+    /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @param builder function to build the userQuery value
+     * @return Builder
+     */
+
+    public ProductSearchRequestBuilder withUserQuery(
+            Function<com.commercetools.api.models.product_search.ProductSearchUserQueryBuilder, com.commercetools.api.models.product_search.ProductSearchUserQuery> builder) {
+        this.userQuery = builder.apply(com.commercetools.api.models.product_search.ProductSearchUserQueryBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @param userQuery value to be set
+     * @return Builder
+     */
+
+    public ProductSearchRequestBuilder userQuery(
+            @Nullable final com.commercetools.api.models.product_search.ProductSearchUserQuery userQuery) {
+        this.userQuery = userQuery;
         return this;
     }
 
@@ -385,6 +425,16 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
     }
 
     /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @return userQuery
+     */
+
+    @Nullable
+    public com.commercetools.api.models.product_search.ProductSearchUserQuery getUserQuery() {
+        return this.userQuery;
+    }
+
+    /**
      *  <p>Controls how results to your query are <span>sorted</span>. If not provided, the results are sorted by relevance score in descending order.</p>
      * @return sort
      */
@@ -459,7 +509,7 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
      * @return ProductSearchRequest
      */
     public ProductSearchRequest build() {
-        return new ProductSearchRequestImpl(query, sort, limit, offset, markMatchingVariants,
+        return new ProductSearchRequestImpl(query, userQuery, sort, limit, offset, markMatchingVariants,
             productProjectionParameters, facets, postFilter);
     }
 
@@ -468,7 +518,7 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
      * @return ProductSearchRequest
      */
     public ProductSearchRequest buildUnchecked() {
-        return new ProductSearchRequestImpl(query, sort, limit, offset, markMatchingVariants,
+        return new ProductSearchRequestImpl(query, userQuery, sort, limit, offset, markMatchingVariants,
             productProjectionParameters, facets, postFilter);
     }
 
@@ -488,6 +538,7 @@ public class ProductSearchRequestBuilder implements Builder<ProductSearchRequest
     public static ProductSearchRequestBuilder of(final ProductSearchRequest template) {
         ProductSearchRequestBuilder builder = new ProductSearchRequestBuilder();
         builder.query = template.getQuery();
+        builder.userQuery = template.getUserQuery();
         builder.sort = template.getSort();
         builder.limit = template.getLimit();
         builder.offset = template.getOffset();

@@ -42,6 +42,14 @@ public interface ProductSearchRequest {
     public SearchQuery getQuery();
 
     /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @return userQuery
+     */
+    @Valid
+    @JsonProperty("userQuery")
+    public ProductSearchUserQuery getUserQuery();
+
+    /**
      *  <p>Controls how results to your query are <span>sorted</span>. If not provided, the results are sorted by relevance score in descending order.</p>
      * @return sort
      */
@@ -104,6 +112,13 @@ public interface ProductSearchRequest {
      */
 
     public void setQuery(final SearchQuery query);
+
+    /**
+     *  <p>Search text entered by a shopper, matched using the selected <a href="https://docs.commercetools.com/apis/ctp:api:type:ProductSearchUserQueryMode" rel="nofollow">search mode</a>. The <code>semantic</code> and <code>hybrid</code> modes require the <span>AI Product Search Add-On</span>. The <code>lexical</code> mode works on every Project by default. You can combine <code>userQuery</code> with <code>query</code>, <code>postFilter</code>, <code>facets</code>, <code>sort</code>, and pagination. If <code>sort</code> is not set, the results are sorted by <code>userQuery</code> relevance.</p>
+     * @param userQuery value to be set
+     */
+
+    public void setUserQuery(final ProductSearchUserQuery userQuery);
 
     /**
      *  <p>Controls how results to your query are <span>sorted</span>. If not provided, the results are sorted by relevance score in descending order.</p>
@@ -186,6 +201,7 @@ public interface ProductSearchRequest {
     public static ProductSearchRequest of(final ProductSearchRequest template) {
         ProductSearchRequestImpl instance = new ProductSearchRequestImpl();
         instance.setQuery(template.getQuery());
+        instance.setUserQuery(template.getUserQuery());
         instance.setSort(template.getSort());
         instance.setLimit(template.getLimit());
         instance.setOffset(template.getOffset());
@@ -210,6 +226,8 @@ public interface ProductSearchRequest {
         }
         ProductSearchRequestImpl instance = new ProductSearchRequestImpl();
         instance.setQuery(com.commercetools.api.models.search.SearchQuery.deepCopy(template.getQuery()));
+        instance.setUserQuery(
+            com.commercetools.api.models.product_search.ProductSearchUserQuery.deepCopy(template.getUserQuery()));
         instance.setSort(Optional.ofNullable(template.getSort())
                 .map(t -> t.stream()
                         .map(com.commercetools.api.models.search.SearchSorting::deepCopy)

@@ -22,6 +22,8 @@ public class ProductSearchRequestTest {
                 new Object[] { "query",
                         ProductSearchRequest.builder()
                                 .query(new com.commercetools.api.models.search.SearchQueryImpl()) },
+                new Object[] { "userQuery", ProductSearchRequest.builder()
+                        .userQuery(new com.commercetools.api.models.product_search.ProductSearchUserQueryImpl()) },
                 new Object[] { "sort",
                         ProductSearchRequest.builder()
                                 .sort(Collections
@@ -44,6 +46,14 @@ public class ProductSearchRequestTest {
         ProductSearchRequest value = ProductSearchRequest.of();
         value.setQuery(new com.commercetools.api.models.search.SearchQueryImpl());
         Assertions.assertThat(value.getQuery()).isEqualTo(new com.commercetools.api.models.search.SearchQueryImpl());
+    }
+
+    @Test
+    public void userQuery() {
+        ProductSearchRequest value = ProductSearchRequest.of();
+        value.setUserQuery(new com.commercetools.api.models.product_search.ProductSearchUserQueryImpl());
+        Assertions.assertThat(value.getUserQuery())
+                .isEqualTo(new com.commercetools.api.models.product_search.ProductSearchUserQueryImpl());
     }
 
     @Test

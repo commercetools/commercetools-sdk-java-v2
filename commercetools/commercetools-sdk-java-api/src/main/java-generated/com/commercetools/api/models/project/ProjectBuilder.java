@@ -65,6 +65,9 @@ public class ProjectBuilder implements Builder<Project> {
     private com.commercetools.api.models.project.ExternalOAuth externalOAuth;
 
     @Nullable
+    private com.commercetools.api.models.project.ExternalIdpSettings externalIdpSettings;
+
+    @Nullable
     private com.commercetools.api.models.project.SearchIndexingConfiguration searchIndexing;
 
     @Nullable
@@ -410,6 +413,43 @@ public class ProjectBuilder implements Builder<Project> {
     }
 
     /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @param builder function to build the externalIdpSettings value
+     * @return Builder
+     */
+
+    public ProjectBuilder externalIdpSettings(
+            Function<com.commercetools.api.models.project.ExternalIdpSettingsBuilder, com.commercetools.api.models.project.ExternalIdpSettingsBuilder> builder) {
+        this.externalIdpSettings = builder.apply(com.commercetools.api.models.project.ExternalIdpSettingsBuilder.of())
+                .build();
+        return this;
+    }
+
+    /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @param builder function to build the externalIdpSettings value
+     * @return Builder
+     */
+
+    public ProjectBuilder withExternalIdpSettings(
+            Function<com.commercetools.api.models.project.ExternalIdpSettingsBuilder, com.commercetools.api.models.project.ExternalIdpSettings> builder) {
+        this.externalIdpSettings = builder.apply(com.commercetools.api.models.project.ExternalIdpSettingsBuilder.of());
+        return this;
+    }
+
+    /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @param externalIdpSettings value to be set
+     * @return Builder
+     */
+
+    public ProjectBuilder externalIdpSettings(
+            @Nullable final com.commercetools.api.models.project.ExternalIdpSettings externalIdpSettings) {
+        this.externalIdpSettings = externalIdpSettings;
+        return this;
+    }
+
+    /**
      *  <p>Controls indexing of resources to be provided on high performance read-only search endpoints.</p>
      * @param builder function to build the searchIndexing value
      * @return Builder
@@ -690,6 +730,16 @@ public class ProjectBuilder implements Builder<Project> {
     }
 
     /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @return externalIdpSettings
+     */
+
+    @Nullable
+    public com.commercetools.api.models.project.ExternalIdpSettings getExternalIdpSettings() {
+        return this.externalIdpSettings;
+    }
+
+    /**
      *  <p>Controls indexing of resources to be provided on high performance read-only search endpoints.</p>
      * @return searchIndexing
      */
@@ -755,8 +805,8 @@ public class ProjectBuilder implements Builder<Project> {
         Objects.requireNonNull(inventory, Project.class + ": inventory is missing");
         Objects.requireNonNull(discounts, Project.class + ": discounts is missing");
         return new ProjectImpl(version, key, name, countries, currencies, languages, createdAt, trialUntil, messages,
-            carts, shoppingLists, shippingRateInputType, externalOAuth, searchIndexing, businessUnits, inventory,
-            discounts, productCatalogModel);
+            carts, shoppingLists, shippingRateInputType, externalOAuth, externalIdpSettings, searchIndexing,
+            businessUnits, inventory, discounts, productCatalogModel);
     }
 
     /**
@@ -765,8 +815,8 @@ public class ProjectBuilder implements Builder<Project> {
      */
     public Project buildUnchecked() {
         return new ProjectImpl(version, key, name, countries, currencies, languages, createdAt, trialUntil, messages,
-            carts, shoppingLists, shippingRateInputType, externalOAuth, searchIndexing, businessUnits, inventory,
-            discounts, productCatalogModel);
+            carts, shoppingLists, shippingRateInputType, externalOAuth, externalIdpSettings, searchIndexing,
+            businessUnits, inventory, discounts, productCatalogModel);
     }
 
     /**
@@ -797,6 +847,7 @@ public class ProjectBuilder implements Builder<Project> {
         builder.shoppingLists = template.getShoppingLists();
         builder.shippingRateInputType = template.getShippingRateInputType();
         builder.externalOAuth = template.getExternalOAuth();
+        builder.externalIdpSettings = template.getExternalIdpSettings();
         builder.searchIndexing = template.getSearchIndexing();
         builder.businessUnits = template.getBusinessUnits();
         builder.inventory = template.getInventory();

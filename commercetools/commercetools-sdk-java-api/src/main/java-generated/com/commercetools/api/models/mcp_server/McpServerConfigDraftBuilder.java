@@ -15,6 +15,10 @@ public class McpServerConfigDraftBuilder {
         return com.commercetools.api.models.mcp_server.CommerceMcpServerConfigDraftBuilder.of();
     }
 
+    public com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigDraftBuilder ucpShopperMcpBuilder() {
+        return com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigDraftBuilder.of();
+    }
+
     /**
      * factory method for an instance of McpServerConfigDraftBuilder
      * @return builder

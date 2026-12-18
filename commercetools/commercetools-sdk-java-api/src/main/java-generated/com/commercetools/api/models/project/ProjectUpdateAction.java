@@ -197,6 +197,14 @@ public interface ProjectUpdateAction extends com.commercetools.api.models.Resour
     }
 
     /**
+     * builder for setExternalIdpSettings subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.project.ProjectSetExternalIdpSettingsActionBuilder setExternalIdpSettingsBuilder() {
+        return com.commercetools.api.models.project.ProjectSetExternalIdpSettingsActionBuilder.of();
+    }
+
+    /**
      * builder for setExternalOAuth subtype
      * @return builder
      */

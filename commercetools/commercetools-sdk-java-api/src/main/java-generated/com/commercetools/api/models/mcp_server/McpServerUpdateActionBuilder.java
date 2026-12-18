@@ -31,20 +31,52 @@ public class McpServerUpdateActionBuilder {
         return com.commercetools.api.models.mcp_server.McpServerSetAuthenticationModeActionBuilder.of();
     }
 
+    public com.commercetools.api.models.mcp_server.McpServerSetCountryActionBuilder setCountryBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetCountryActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.mcp_server.McpServerSetCurrencyCodeActionBuilder setCurrencyCodeBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetCurrencyCodeActionBuilder.of();
+    }
+
     public com.commercetools.api.models.mcp_server.McpServerSetDescriptionActionBuilder setDescriptionBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetDescriptionActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.mcp_server.McpServerSetDistributionChannelActionBuilder setDistributionChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetDistributionChannelActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.mcp_server.McpServerSetInventoryModeActionBuilder setInventoryModeBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetInventoryModeActionBuilder.of();
     }
 
     public com.commercetools.api.models.mcp_server.McpServerSetJsonOutputFilteringActionBuilder setJsonOutputFilteringBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetJsonOutputFilteringActionBuilder.of();
     }
 
+    public com.commercetools.api.models.mcp_server.McpServerSetLocaleActionBuilder setLocaleBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetLocaleActionBuilder.of();
+    }
+
     public com.commercetools.api.models.mcp_server.McpServerSetNameActionBuilder setNameBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetNameActionBuilder.of();
     }
 
+    public com.commercetools.api.models.mcp_server.McpServerSetRequireStockForChannelActionBuilder setRequireStockForChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetRequireStockForChannelActionBuilder.of();
+    }
+
     public com.commercetools.api.models.mcp_server.McpServerSetStateActionBuilder setStateBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetStateActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.mcp_server.McpServerSetStoreActionBuilder setStoreBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetStoreActionBuilder.of();
+    }
+
+    public com.commercetools.api.models.mcp_server.McpServerSetSupplyChannelActionBuilder setSupplyChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetSupplyChannelActionBuilder.of();
     }
 
     public com.commercetools.api.models.mcp_server.McpServerSetToolCustomizationsActionBuilder setToolCustomizationsBuilder() {

@@ -18,7 +18,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Connection configuration for creating or updating an MCP Server. The <code>type</code> discriminator determines the concrete configuration shape and the set of tools available for this MCP Server. Only <a href="https://docs.commercetools.com/apis/ctp:api:type:CommerceMcpServerConfigDraft" rel="nofollow">CommerceMcpServerConfigDraft</a> is supported.</p>
+ *  <p>Connection configuration for creating or updating an MCP Server. The <code>type</code> discriminator determines the concrete configuration shape and the set of tools available for this MCP Server. Supported values are <a href="https://docs.commercetools.com/apis/ctp:api:type:CommerceMcpServerConfigDraft" rel="nofollow">CommerceMcpServerConfigDraft</a> and <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfigDraft" rel="nofollow">UCPShopperMcpServerConfigDraft</a>.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class McpServerConfigDraftImpl implements McpServerConfigDraft, ModelBase {

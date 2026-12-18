@@ -101,11 +101,43 @@ public interface McpServerUpdateAction {
     }
 
     /**
+     * builder for setCountry subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetCountryActionBuilder setCountryBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetCountryActionBuilder.of();
+    }
+
+    /**
+     * builder for setCurrencyCode subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetCurrencyCodeActionBuilder setCurrencyCodeBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetCurrencyCodeActionBuilder.of();
+    }
+
+    /**
      * builder for setDescription subtype
      * @return builder
      */
     public static com.commercetools.api.models.mcp_server.McpServerSetDescriptionActionBuilder setDescriptionBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetDescriptionActionBuilder.of();
+    }
+
+    /**
+     * builder for setDistributionChannel subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetDistributionChannelActionBuilder setDistributionChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetDistributionChannelActionBuilder.of();
+    }
+
+    /**
+     * builder for setInventoryMode subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetInventoryModeActionBuilder setInventoryModeBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetInventoryModeActionBuilder.of();
     }
 
     /**
@@ -117,6 +149,14 @@ public interface McpServerUpdateAction {
     }
 
     /**
+     * builder for setLocale subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetLocaleActionBuilder setLocaleBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetLocaleActionBuilder.of();
+    }
+
+    /**
      * builder for setName subtype
      * @return builder
      */
@@ -125,11 +165,35 @@ public interface McpServerUpdateAction {
     }
 
     /**
+     * builder for setRequireStockForChannel subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetRequireStockForChannelActionBuilder setRequireStockForChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetRequireStockForChannelActionBuilder.of();
+    }
+
+    /**
      * builder for setState subtype
      * @return builder
      */
     public static com.commercetools.api.models.mcp_server.McpServerSetStateActionBuilder setStateBuilder() {
         return com.commercetools.api.models.mcp_server.McpServerSetStateActionBuilder.of();
+    }
+
+    /**
+     * builder for setStore subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetStoreActionBuilder setStoreBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetStoreActionBuilder.of();
+    }
+
+    /**
+     * builder for setSupplyChannel subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.McpServerSetSupplyChannelActionBuilder setSupplyChannelBuilder() {
+        return com.commercetools.api.models.mcp_server.McpServerSetSupplyChannelActionBuilder.of();
     }
 
     /**

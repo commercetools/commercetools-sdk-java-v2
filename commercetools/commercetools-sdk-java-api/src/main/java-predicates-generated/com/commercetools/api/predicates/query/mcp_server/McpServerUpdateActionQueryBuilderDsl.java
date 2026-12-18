@@ -55,11 +55,42 @@ public class McpServerUpdateActionQueryBuilderDsl {
             McpServerUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetCountry(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetCountryActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetCountryActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.mcp_server.McpServerSetCountryActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetCurrencyCode(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetCurrencyCodeActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetCurrencyCodeActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.mcp_server.McpServerSetCurrencyCodeActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetDescription(
             Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetDescriptionActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetDescriptionActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
             fn.apply(
                 com.commercetools.api.predicates.query.mcp_server.McpServerSetDescriptionActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetDistributionChannel(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetDistributionChannelActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetDistributionChannelActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.mcp_server.McpServerSetDistributionChannelActionQueryBuilderDsl
+                    .of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetInventoryMode(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetInventoryModeActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetInventoryModeActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.mcp_server.McpServerSetInventoryModeActionQueryBuilderDsl.of()),
             McpServerUpdateActionQueryBuilderDsl::of);
     }
 
@@ -71,6 +102,13 @@ public class McpServerUpdateActionQueryBuilderDsl {
             McpServerUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetLocale(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetLocaleActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetLocaleActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.mcp_server.McpServerSetLocaleActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetName(
             Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetNameActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetNameActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
@@ -78,10 +116,33 @@ public class McpServerUpdateActionQueryBuilderDsl {
             McpServerUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetRequireStockForChannel(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetRequireStockForChannelActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetRequireStockForChannelActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.mcp_server.McpServerSetRequireStockForChannelActionQueryBuilderDsl
+                    .of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetState(
             Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetStateActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetStateActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(
             fn.apply(com.commercetools.api.predicates.query.mcp_server.McpServerSetStateActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetStore(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetStoreActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetStoreActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(com.commercetools.api.predicates.query.mcp_server.McpServerSetStoreActionQueryBuilderDsl.of()),
+            McpServerUpdateActionQueryBuilderDsl::of);
+    }
+
+    public CombinationQueryPredicate<McpServerUpdateActionQueryBuilderDsl> asSetSupplyChannel(
+            Function<com.commercetools.api.predicates.query.mcp_server.McpServerSetSupplyChannelActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.McpServerSetSupplyChannelActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.mcp_server.McpServerSetSupplyChannelActionQueryBuilderDsl.of()),
             McpServerUpdateActionQueryBuilderDsl::of);
     }
 

@@ -38,6 +38,8 @@ public class ProjectTest {
                         .shippingRateInputType(new com.commercetools.api.models.project.ShippingRateInputTypeImpl()) },
                 new Object[] { "externalOAuth",
                         Project.builder().externalOAuth(new com.commercetools.api.models.project.ExternalOAuthImpl()) },
+                new Object[] { "externalIdpSettings", Project.builder()
+                        .externalIdpSettings(new com.commercetools.api.models.project.ExternalIdpSettingsImpl()) },
                 new Object[] { "searchIndexing", Project.builder()
                         .searchIndexing(new com.commercetools.api.models.project.SearchIndexingConfigurationImpl()) },
                 new Object[] { "businessUnits", Project.builder()
@@ -148,6 +150,14 @@ public class ProjectTest {
         value.setExternalOAuth(new com.commercetools.api.models.project.ExternalOAuthImpl());
         Assertions.assertThat(value.getExternalOAuth())
                 .isEqualTo(new com.commercetools.api.models.project.ExternalOAuthImpl());
+    }
+
+    @Test
+    public void externalIdpSettings() {
+        Project value = Project.of();
+        value.setExternalIdpSettings(new com.commercetools.api.models.project.ExternalIdpSettingsImpl());
+        Assertions.assertThat(value.getExternalIdpSettings())
+                .isEqualTo(new com.commercetools.api.models.project.ExternalIdpSettingsImpl());
     }
 
     @Test

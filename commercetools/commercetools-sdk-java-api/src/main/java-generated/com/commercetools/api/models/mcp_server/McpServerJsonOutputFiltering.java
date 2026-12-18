@@ -16,6 +16,7 @@ import tools.jackson.databind.annotation.*;
 
 /**
  *  <p>Response field-filtering rules applied to <code>tools/call</code> results on the MCP Server. Every field is optional; an empty object filters nothing.</p>
+ *  <p>On a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">Shopper MCP Server</a>, only <code>fieldPaths</code> are accepted under <code>redact</code> and <code>drop</code>; <code>fieldNames</code>, <code>fieldNameContains</code>, and <code>fieldPathsToKeep</code> are rejected. See <span>Trim catalog responses</span>.</p>
  *
  * <hr>
  * Example to create an instance using the builder pattern

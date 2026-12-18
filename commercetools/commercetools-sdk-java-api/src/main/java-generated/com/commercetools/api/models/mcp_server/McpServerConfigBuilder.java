@@ -15,6 +15,10 @@ public class McpServerConfigBuilder {
         return com.commercetools.api.models.mcp_server.CommerceMcpServerConfigBuilder.of();
     }
 
+    public com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigBuilder ucpShopperMcpBuilder() {
+        return com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigBuilder.of();
+    }
+
     /**
      * factory method for an instance of McpServerConfigBuilder
      * @return builder

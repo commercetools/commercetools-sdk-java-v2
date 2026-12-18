@@ -109,6 +109,16 @@ public class ProjectQueryBuilderDsl {
             ProjectQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<ProjectQueryBuilderDsl> externalIdpSettings(
+            Function<com.commercetools.api.predicates.query.project.ExternalIdpSettingsQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.project.ExternalIdpSettingsQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            ContainerQueryPredicate.of()
+                    .parent(ConstantQueryPredicate.of().constant("externalIdpSettings"))
+                    .inner(fn.apply(
+                        com.commercetools.api.predicates.query.project.ExternalIdpSettingsQueryBuilderDsl.of())),
+            ProjectQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<ProjectQueryBuilderDsl> searchIndexing(
             Function<com.commercetools.api.predicates.query.project.SearchIndexingConfigurationQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.project.SearchIndexingConfigurationQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(ContainerQueryPredicate.of()

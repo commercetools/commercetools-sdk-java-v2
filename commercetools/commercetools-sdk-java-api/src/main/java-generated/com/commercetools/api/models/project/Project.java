@@ -151,6 +151,14 @@ public interface Project extends com.commercetools.api.models.WithKey {
     public ExternalOAuth getExternalOAuth();
 
     /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @return externalIdpSettings
+     */
+    @Valid
+    @JsonProperty("externalIdpSettings")
+    public ExternalIdpSettings getExternalIdpSettings();
+
+    /**
      *  <p>Controls indexing of resources to be provided on high performance read-only search endpoints.</p>
      * @return searchIndexing
      */
@@ -309,6 +317,13 @@ public interface Project extends com.commercetools.api.models.WithKey {
     public void setExternalOAuth(final ExternalOAuth externalOAuth);
 
     /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     * @param externalIdpSettings value to be set
+     */
+
+    public void setExternalIdpSettings(final ExternalIdpSettings externalIdpSettings);
+
+    /**
      *  <p>Controls indexing of resources to be provided on high performance read-only search endpoints.</p>
      * @param searchIndexing value to be set
      */
@@ -372,6 +387,7 @@ public interface Project extends com.commercetools.api.models.WithKey {
         instance.setShoppingLists(template.getShoppingLists());
         instance.setShippingRateInputType(template.getShippingRateInputType());
         instance.setExternalOAuth(template.getExternalOAuth());
+        instance.setExternalIdpSettings(template.getExternalIdpSettings());
         instance.setSearchIndexing(template.getSearchIndexing());
         instance.setBusinessUnits(template.getBusinessUnits());
         instance.setInventory(template.getInventory());
@@ -410,6 +426,8 @@ public interface Project extends com.commercetools.api.models.WithKey {
             com.commercetools.api.models.project.ShippingRateInputType.deepCopy(template.getShippingRateInputType()));
         instance.setExternalOAuth(
             com.commercetools.api.models.project.ExternalOAuth.deepCopy(template.getExternalOAuth()));
+        instance.setExternalIdpSettings(
+            com.commercetools.api.models.project.ExternalIdpSettings.deepCopy(template.getExternalIdpSettings()));
         instance.setSearchIndexing(
             com.commercetools.api.models.project.SearchIndexingConfiguration.deepCopy(template.getSearchIndexing()));
         instance.setBusinessUnits(

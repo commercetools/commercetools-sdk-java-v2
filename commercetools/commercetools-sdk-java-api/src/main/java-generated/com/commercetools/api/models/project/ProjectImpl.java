@@ -49,6 +49,8 @@ public class ProjectImpl implements Project, ModelBase {
 
     private com.commercetools.api.models.project.ExternalOAuth externalOAuth;
 
+    private com.commercetools.api.models.project.ExternalIdpSettings externalIdpSettings;
+
     private com.commercetools.api.models.project.SearchIndexingConfiguration searchIndexing;
 
     private com.commercetools.api.models.project.BusinessUnitConfiguration businessUnits;
@@ -74,6 +76,7 @@ public class ProjectImpl implements Project, ModelBase {
             @JsonProperty("shoppingLists") final com.commercetools.api.models.project.ShoppingListsConfiguration shoppingLists,
             @JsonProperty("shippingRateInputType") final com.commercetools.api.models.project.ShippingRateInputType shippingRateInputType,
             @JsonProperty("externalOAuth") final com.commercetools.api.models.project.ExternalOAuth externalOAuth,
+            @JsonProperty("externalIdpSettings") final com.commercetools.api.models.project.ExternalIdpSettings externalIdpSettings,
             @JsonProperty("searchIndexing") final com.commercetools.api.models.project.SearchIndexingConfiguration searchIndexing,
             @JsonProperty("businessUnits") final com.commercetools.api.models.project.BusinessUnitConfiguration businessUnits,
             @JsonProperty("inventory") final com.commercetools.api.models.project.InventoryConfiguration inventory,
@@ -92,6 +95,7 @@ public class ProjectImpl implements Project, ModelBase {
         this.shoppingLists = shoppingLists;
         this.shippingRateInputType = shippingRateInputType;
         this.externalOAuth = externalOAuth;
+        this.externalIdpSettings = externalIdpSettings;
         this.searchIndexing = searchIndexing;
         this.businessUnits = businessUnits;
         this.inventory = inventory;
@@ -210,6 +214,14 @@ public class ProjectImpl implements Project, ModelBase {
     }
 
     /**
+     *  <p>Settings of an external OpenID Connect identity provider.</p>
+     */
+
+    public com.commercetools.api.models.project.ExternalIdpSettings getExternalIdpSettings() {
+        return this.externalIdpSettings;
+    }
+
+    /**
      *  <p>Controls indexing of resources to be provided on high performance read-only search endpoints.</p>
      */
 
@@ -315,6 +327,11 @@ public class ProjectImpl implements Project, ModelBase {
         this.externalOAuth = externalOAuth;
     }
 
+    public void setExternalIdpSettings(
+            final com.commercetools.api.models.project.ExternalIdpSettings externalIdpSettings) {
+        this.externalIdpSettings = externalIdpSettings;
+    }
+
     public void setSearchIndexing(
             final com.commercetools.api.models.project.SearchIndexingConfiguration searchIndexing) {
         this.searchIndexing = searchIndexing;
@@ -360,6 +377,7 @@ public class ProjectImpl implements Project, ModelBase {
                 .append(shoppingLists, that.shoppingLists)
                 .append(shippingRateInputType, that.shippingRateInputType)
                 .append(externalOAuth, that.externalOAuth)
+                .append(externalIdpSettings, that.externalIdpSettings)
                 .append(searchIndexing, that.searchIndexing)
                 .append(businessUnits, that.businessUnits)
                 .append(inventory, that.inventory)
@@ -378,6 +396,7 @@ public class ProjectImpl implements Project, ModelBase {
                 .append(shoppingLists, that.shoppingLists)
                 .append(shippingRateInputType, that.shippingRateInputType)
                 .append(externalOAuth, that.externalOAuth)
+                .append(externalIdpSettings, that.externalIdpSettings)
                 .append(searchIndexing, that.searchIndexing)
                 .append(businessUnits, that.businessUnits)
                 .append(inventory, that.inventory)
@@ -401,6 +420,7 @@ public class ProjectImpl implements Project, ModelBase {
                 .append(shoppingLists)
                 .append(shippingRateInputType)
                 .append(externalOAuth)
+                .append(externalIdpSettings)
                 .append(searchIndexing)
                 .append(businessUnits)
                 .append(inventory)
@@ -424,6 +444,7 @@ public class ProjectImpl implements Project, ModelBase {
                 .append("shoppingLists", shoppingLists)
                 .append("shippingRateInputType", shippingRateInputType)
                 .append("externalOAuth", externalOAuth)
+                .append("externalIdpSettings", externalIdpSettings)
                 .append("searchIndexing", searchIndexing)
                 .append("businessUnits", businessUnits)
                 .append("inventory", inventory)

@@ -15,7 +15,7 @@ import jakarta.validation.constraints.NotNull;
 import tools.jackson.databind.annotation.*;
 
 /**
- *  <p>Connection configuration of an MCP Server. The <code>type</code> discriminator determines the concrete configuration shape and the set of tools available for this MCP Server. Only <a href="https://docs.commercetools.com/apis/ctp:api:type:CommerceMcpServerConfig" rel="nofollow">CommerceMcpServerConfig</a> is supported.</p>
+ *  <p>Connection configuration of an MCP Server. The <code>type</code> discriminator determines the concrete configuration shape and the set of tools available for this MCP Server. Supported values are <a href="https://docs.commercetools.com/apis/ctp:api:type:CommerceMcpServerConfig" rel="nofollow">CommerceMcpServerConfig</a> and <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p>
  *
  * <hr>
  * Example to create a subtype instance using the builder pattern
@@ -69,6 +69,14 @@ public interface McpServerConfig {
      */
     public static com.commercetools.api.models.mcp_server.CommerceMcpServerConfigBuilder commerceMcpBuilder() {
         return com.commercetools.api.models.mcp_server.CommerceMcpServerConfigBuilder.of();
+    }
+
+    /**
+     * builder for ucpShopperMcp subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigBuilder ucpShopperMcpBuilder() {
+        return com.commercetools.api.models.mcp_server.UCPShopperMcpServerConfigBuilder.of();
     }
 
     /**

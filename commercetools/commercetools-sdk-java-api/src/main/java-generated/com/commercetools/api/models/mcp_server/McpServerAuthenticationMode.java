@@ -22,6 +22,9 @@ public interface McpServerAuthenticationMode extends JsonEnum {
     /**
     <p>Users sign in with an <span>Identity account</span>, the same account that is used for the Merchant Center. The MCP Server exposes only the configured tools that the Merchant Center permissions of the user who signs in allow. Use this mode for human-in-the-loop scenarios.</p> */
     McpServerAuthenticationMode COMMERCETOOLS_IDENTITY = McpServerAuthenticationModeEnum.COMMERCETOOLS_IDENTITY;
+    /**
+    <p>Only valid on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>. Links the session to an individual shopper, either a Customer or an anonymous session, instead of an API Client. Created carts are linked to that shopper, and cart and Order reads are limited to their records. See <span>Shopper MCP</span>.</p> */
+    McpServerAuthenticationMode BUYER_IDENTITY = McpServerAuthenticationModeEnum.BUYER_IDENTITY;
 
     /**
      * possible values of McpServerAuthenticationMode
@@ -35,7 +38,12 @@ public interface McpServerAuthenticationMode extends JsonEnum {
         /**
          * CommercetoolsIdentity
          */
-        COMMERCETOOLS_IDENTITY("CommercetoolsIdentity");
+        COMMERCETOOLS_IDENTITY("CommercetoolsIdentity"),
+
+        /**
+         * BuyerIdentity
+         */
+        BUYER_IDENTITY("BuyerIdentity");
         private final String jsonName;
 
         private McpServerAuthenticationModeEnum(final String jsonName) {

@@ -11,7 +11,7 @@ import io.vrap.rmf.base.client.JsonEnum;
 import io.vrap.rmf.base.client.utils.Generated;
 
 /**
- *  <p>Identifies a tool that can be enabled on an MCP Server. For more information about the functions of each tool, see <span>Commerce MCP Server tools</span>.</p>
+ *  <p>Identifies a tool that can be enabled on an MCP Server. For more information about the functions of each tool, see <span>Commerce MCP Server tools</span> and <span>Shopper MCP tools</span>.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public interface McpServerTool extends JsonEnum {
@@ -22,6 +22,30 @@ public interface McpServerTool extends JsonEnum {
     /**
     <p>Enables all read-only tools.</p> */
     McpServerTool READ_ALL = McpServerToolEnum.READ_ALL;
+    /**
+    <p>Searches the catalog for Products, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>. Requires Product Search to be active on the Project.</p> */
+    McpServerTool SEARCH_CATALOG = McpServerToolEnum.SEARCH_CATALOG;
+    /**
+    <p>Retrieves multiple Products by ID from the catalog, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool LOOKUP_CATALOG = McpServerToolEnum.LOOKUP_CATALOG;
+    /**
+    <p>Retrieves a single Product by ID from the catalog, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool GET_PRODUCT = McpServerToolEnum.GET_PRODUCT;
+    /**
+    <p>Creates a cart, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool CREATE_CART = McpServerToolEnum.CREATE_CART;
+    /**
+    <p>Retrieves a cart by ID, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool GET_CART = McpServerToolEnum.GET_CART;
+    /**
+    <p>Replaces a cart's line items, context, and buyer, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool UPDATE_CART = McpServerToolEnum.UPDATE_CART;
+    /**
+    <p>Deletes a cart, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>.</p> */
+    McpServerTool CANCEL_CART = McpServerToolEnum.CANCEL_CART;
+    /**
+    <p>Retrieves an Order by ID or Order number, on a <a href="https://docs.commercetools.com/apis/ctp:api:type:UCPShopperMcpServerConfig" rel="nofollow">UCPShopperMcpServerConfig</a>. Requires the <code>BuyerIdentity</code> authentication mode.</p> */
+    McpServerTool GET_ORDER = McpServerToolEnum.GET_ORDER;
     /**
     <p>Creates Applications.</p> */
     McpServerTool CREATE_APPLICATIONS = McpServerToolEnum.CREATE_APPLICATIONS;
@@ -396,6 +420,46 @@ public interface McpServerTool extends JsonEnum {
          * read_all
          */
         READ_ALL("read_all"),
+
+        /**
+         * search_catalog
+         */
+        SEARCH_CATALOG("search_catalog"),
+
+        /**
+         * lookup_catalog
+         */
+        LOOKUP_CATALOG("lookup_catalog"),
+
+        /**
+         * get_product
+         */
+        GET_PRODUCT("get_product"),
+
+        /**
+         * create_cart
+         */
+        CREATE_CART("create_cart"),
+
+        /**
+         * get_cart
+         */
+        GET_CART("get_cart"),
+
+        /**
+         * update_cart
+         */
+        UPDATE_CART("update_cart"),
+
+        /**
+         * cancel_cart
+         */
+        CANCEL_CART("cancel_cart"),
+
+        /**
+         * get_order
+         */
+        GET_ORDER("get_order"),
 
         /**
          * create_applications

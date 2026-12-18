@@ -19,6 +19,7 @@ import tools.jackson.databind.annotation.*;
 
 /**
  *  <p>Sets the <a href="https://docs.commercetools.com/apis/ctp:api:type:McpServerJsonOutputFiltering" rel="nofollow">response field-filtering rules</a> applied to tool responses.</p>
+ *  <p>On a Shopper MCP Server, the filter is checked when the action is applied. A filter that matches nothing in the catalog responses, or that would make one of them invalid, is rejected with an <code>InvalidField</code> error. See <span>Trim catalog responses</span>.</p>
  */
 @Generated(value = "io.vrap.rmf.codegen.rendering.CoreCodeGenerator", comments = "https://github.com/commercetools/rmf-codegen")
 public class McpServerSetJsonOutputFilteringActionImpl implements McpServerSetJsonOutputFilteringAction, ModelBase {

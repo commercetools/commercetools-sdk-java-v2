@@ -26,4 +26,12 @@ public class McpServerConfigDraftQueryBuilderDsl {
                 com.commercetools.api.predicates.query.mcp_server.CommerceMcpServerConfigDraftQueryBuilderDsl.of()),
             McpServerConfigDraftQueryBuilderDsl::of);
     }
+
+    public CombinationQueryPredicate<McpServerConfigDraftQueryBuilderDsl> asUcpShopperMcp(
+            Function<com.commercetools.api.predicates.query.mcp_server.UCPShopperMcpServerConfigDraftQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.mcp_server.UCPShopperMcpServerConfigDraftQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.mcp_server.UCPShopperMcpServerConfigDraftQueryBuilderDsl.of()),
+            McpServerConfigDraftQueryBuilderDsl::of);
+    }
 }

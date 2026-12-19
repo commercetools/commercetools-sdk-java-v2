@@ -15,6 +15,6 @@ shadowJar {
 }
 
 dependencies {
-    implementation 'com.github.javaparser:javaparser-core:3.28.2'
-    implementation 'org.codehaus.plexus:plexus-utils:4.1.0'
+    implementation 'com.github.javaparser:javaparser-core:3.29.0'
+    implementation 'org.codehaus.plexus:plexus-utils:4.3.0'
 }

@@ -32,6 +32,9 @@ public class PaymentIntentRefundActionBuilder implements Builder<PaymentIntentRe
     @Nullable
     private String merchantReference;
 
+    @Nullable
+    private String refundReason;
+
     /**
      *  <p>Amount to be refunded. It must be less than or equal to the <span>captured</span> amount.</p>
      * @param builder function to build the amount value
@@ -90,6 +93,17 @@ public class PaymentIntentRefundActionBuilder implements Builder<PaymentIntentRe
     }
 
     /**
+     *  <p>Reason for the refund, as free text. It can contain letters, digits, spaces, and the punctuation characters <code>. , : ; ! ? ' ( ) / &amp; # % + _ -</code>. Checkout rejects any other character with a 400 Bad Request error.</p>
+     * @param refundReason value to be set
+     * @return Builder
+     */
+
+    public PaymentIntentRefundActionBuilder refundReason(@Nullable final String refundReason) {
+        this.refundReason = refundReason;
+        return this;
+    }
+
+    /**
      *  <p>Amount to be refunded. It must be less than or equal to the <span>captured</span> amount.</p>
      * @return amount
      */
@@ -119,12 +133,22 @@ public class PaymentIntentRefundActionBuilder implements Builder<PaymentIntentRe
     }
 
     /**
+     *  <p>Reason for the refund, as free text. It can contain letters, digits, spaces, and the punctuation characters <code>. , : ; ! ? ' ( ) / &amp; # % + _ -</code>. Checkout rejects any other character with a 400 Bad Request error.</p>
+     * @return refundReason
+     */
+
+    @Nullable
+    public String getRefundReason() {
+        return this.refundReason;
+    }
+
+    /**
      * builds PaymentIntentRefundAction with checking for non-null required values
      * @return PaymentIntentRefundAction
      */
     public PaymentIntentRefundAction build() {
         Objects.requireNonNull(amount, PaymentIntentRefundAction.class + ": amount is missing");
-        return new PaymentIntentRefundActionImpl(amount, transactionId, merchantReference);
+        return new PaymentIntentRefundActionImpl(amount, transactionId, merchantReference, refundReason);
     }
 
     /**
@@ -132,7 +156,7 @@ public class PaymentIntentRefundActionBuilder implements Builder<PaymentIntentRe
      * @return PaymentIntentRefundAction
      */
     public PaymentIntentRefundAction buildUnchecked() {
-        return new PaymentIntentRefundActionImpl(amount, transactionId, merchantReference);
+        return new PaymentIntentRefundActionImpl(amount, transactionId, merchantReference, refundReason);
     }
 
     /**
@@ -153,6 +177,7 @@ public class PaymentIntentRefundActionBuilder implements Builder<PaymentIntentRe
         builder.amount = template.getAmount();
         builder.transactionId = template.getTransactionId();
         builder.merchantReference = template.getMerchantReference();
+        builder.refundReason = template.getRefundReason();
         return builder;
     }
 

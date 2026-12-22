@@ -22,7 +22,8 @@ public class PaymentIntentRefundActionTest {
                                 .amount(new com.commercetools.checkout.models.common.AmountImpl()) },
                 new Object[] { "transactionId", PaymentIntentRefundAction.builder().transactionId("transactionId") },
                 new Object[] { "merchantReference",
-                        PaymentIntentRefundAction.builder().merchantReference("merchantReference") } };
+                        PaymentIntentRefundAction.builder().merchantReference("merchantReference") },
+                new Object[] { "refundReason", PaymentIntentRefundAction.builder().refundReason("refundReason") } };
     }
 
     @Test
@@ -44,5 +45,12 @@ public class PaymentIntentRefundActionTest {
         PaymentIntentRefundAction value = PaymentIntentRefundAction.of();
         value.setMerchantReference("merchantReference");
         Assertions.assertThat(value.getMerchantReference()).isEqualTo("merchantReference");
+    }
+
+    @Test
+    public void refundReason() {
+        PaymentIntentRefundAction value = PaymentIntentRefundAction.of();
+        value.setRefundReason("refundReason");
+        Assertions.assertThat(value.getRefundReason()).isEqualTo("refundReason");
     }
 }

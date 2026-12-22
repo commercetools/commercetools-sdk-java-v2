@@ -65,6 +65,14 @@ public interface PaymentIntentRefundAction extends PaymentIntentAction {
     public String getMerchantReference();
 
     /**
+     *  <p>Reason for the refund, as free text. It can contain letters, digits, spaces, and the punctuation characters <code>. , : ; ! ? ' ( ) / &amp; # % + _ -</code>. Checkout rejects any other character with a 400 Bad Request error.</p>
+     * @return refundReason
+     */
+
+    @JsonProperty("refundReason")
+    public String getRefundReason();
+
+    /**
      *  <p>Amount to be refunded. It must be less than or equal to the <span>captured</span> amount.</p>
      * @param amount value to be set
      */
@@ -86,6 +94,13 @@ public interface PaymentIntentRefundAction extends PaymentIntentAction {
     public void setMerchantReference(final String merchantReference);
 
     /**
+     *  <p>Reason for the refund, as free text. It can contain letters, digits, spaces, and the punctuation characters <code>. , : ; ! ? ' ( ) / &amp; # % + _ -</code>. Checkout rejects any other character with a 400 Bad Request error.</p>
+     * @param refundReason value to be set
+     */
+
+    public void setRefundReason(final String refundReason);
+
+    /**
      * factory method
      * @return instance of PaymentIntentRefundAction
      */
@@ -103,6 +118,7 @@ public interface PaymentIntentRefundAction extends PaymentIntentAction {
         instance.setAmount(template.getAmount());
         instance.setTransactionId(template.getTransactionId());
         instance.setMerchantReference(template.getMerchantReference());
+        instance.setRefundReason(template.getRefundReason());
         return instance;
     }
 
@@ -122,6 +138,7 @@ public interface PaymentIntentRefundAction extends PaymentIntentAction {
         instance.setAmount(com.commercetools.checkout.models.common.Amount.deepCopy(template.getAmount()));
         instance.setTransactionId(template.getTransactionId());
         instance.setMerchantReference(template.getMerchantReference());
+        instance.setRefundReason(template.getRefundReason());
         return instance;
     }
 

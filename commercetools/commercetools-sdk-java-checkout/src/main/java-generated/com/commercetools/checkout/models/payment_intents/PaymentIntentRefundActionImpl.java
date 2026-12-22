@@ -31,16 +31,20 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
 
     private String merchantReference;
 
+    private String refundReason;
+
     /**
      * create instance with all properties
      */
     @JsonCreator
     PaymentIntentRefundActionImpl(@JsonProperty("amount") final com.commercetools.checkout.models.common.Amount amount,
             @JsonProperty("transactionId") final String transactionId,
-            @JsonProperty("merchantReference") final String merchantReference) {
+            @JsonProperty("merchantReference") final String merchantReference,
+            @JsonProperty("refundReason") final String refundReason) {
         this.amount = amount;
         this.transactionId = transactionId;
         this.merchantReference = merchantReference;
+        this.refundReason = refundReason;
         this.action = PaymentIntentOperation.findEnum("refundPayment");
     }
 
@@ -83,6 +87,14 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
         return this.merchantReference;
     }
 
+    /**
+     *  <p>Reason for the refund, as free text. It can contain letters, digits, spaces, and the punctuation characters <code>. , : ; ! ? ' ( ) / &amp; # % + _ -</code>. Checkout rejects any other character with a 400 Bad Request error.</p>
+     */
+
+    public String getRefundReason() {
+        return this.refundReason;
+    }
+
     public void setAmount(final com.commercetools.checkout.models.common.Amount amount) {
         this.amount = amount;
     }
@@ -93,6 +105,10 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
 
     public void setMerchantReference(final String merchantReference) {
         this.merchantReference = merchantReference;
+    }
+
+    public void setRefundReason(final String refundReason) {
+        this.refundReason = refundReason;
     }
 
     @Override
@@ -109,10 +125,12 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
                 .append(amount, that.amount)
                 .append(transactionId, that.transactionId)
                 .append(merchantReference, that.merchantReference)
+                .append(refundReason, that.refundReason)
                 .append(action, that.action)
                 .append(amount, that.amount)
                 .append(transactionId, that.transactionId)
                 .append(merchantReference, that.merchantReference)
+                .append(refundReason, that.refundReason)
                 .isEquals();
     }
 
@@ -122,6 +140,7 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
                 .append(amount)
                 .append(transactionId)
                 .append(merchantReference)
+                .append(refundReason)
                 .toHashCode();
     }
 
@@ -131,6 +150,7 @@ public class PaymentIntentRefundActionImpl implements PaymentIntentRefundAction,
                 .append("amount", amount)
                 .append("transactionId", transactionId)
                 .append("merchantReference", merchantReference)
+                .append("refundReason", refundReason)
                 .build();
     }
 

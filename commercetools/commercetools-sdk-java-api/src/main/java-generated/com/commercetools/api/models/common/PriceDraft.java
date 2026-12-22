@@ -59,6 +59,15 @@ public interface PriceDraft extends com.commercetools.api.models.CustomizableDra
     public Money getValue();
 
     /**
+     *  <p>Set this field to specify whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @JsonProperty("taxBasis")
+    public TaxBasis getTaxBasis();
+
+    /**
      *  <p>Set this field if this Price is only valid for the specified country.</p>
      * @return country
      */
@@ -152,6 +161,14 @@ public interface PriceDraft extends com.commercetools.api.models.CustomizableDra
      */
 
     public void setValue(final Money value);
+
+    /**
+     *  <p>Set this field to specify whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     */
+
+    public void setTaxBasis(final TaxBasis taxBasis);
 
     /**
      *  <p>Set this field if this Price is only valid for the specified country.</p>
@@ -249,6 +266,7 @@ public interface PriceDraft extends com.commercetools.api.models.CustomizableDra
         PriceDraftImpl instance = new PriceDraftImpl();
         instance.setKey(template.getKey());
         instance.setValue(template.getValue());
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(template.getCustomerGroup());
         instance.setChannel(template.getChannel());
@@ -276,6 +294,7 @@ public interface PriceDraft extends com.commercetools.api.models.CustomizableDra
         PriceDraftImpl instance = new PriceDraftImpl();
         instance.setKey(template.getKey());
         instance.setValue(com.commercetools.api.models.common.Money.deepCopy(template.getValue()));
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(com.commercetools.api.models.customer_group.CustomerGroupResourceIdentifier
                 .deepCopy(template.getCustomerGroup()));

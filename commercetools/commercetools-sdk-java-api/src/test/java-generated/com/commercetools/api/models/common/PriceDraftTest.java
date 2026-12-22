@@ -22,6 +22,8 @@ public class PriceDraftTest {
         return new Object[][] { new Object[] { "key", PriceDraft.builder().key("key") },
                 new Object[] { "value",
                         PriceDraft.builder().value(new com.commercetools.api.models.common.MoneyImpl()) },
+                new Object[] { "taxBasis",
+                        PriceDraft.builder().taxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross")) },
                 new Object[] { "country", PriceDraft.builder().country("country") },
                 new Object[] { "customerGroup", PriceDraft.builder()
                         .customerGroup(
@@ -58,6 +60,14 @@ public class PriceDraftTest {
         PriceDraft value = PriceDraft.of();
         value.setValue(new com.commercetools.api.models.common.MoneyImpl());
         Assertions.assertThat(value.getValue()).isEqualTo(new com.commercetools.api.models.common.MoneyImpl());
+    }
+
+    @Test
+    public void taxBasis() {
+        PriceDraft value = PriceDraft.of();
+        value.setTaxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
+        Assertions.assertThat(value.getTaxBasis())
+                .isEqualTo(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
     }
 
     @Test

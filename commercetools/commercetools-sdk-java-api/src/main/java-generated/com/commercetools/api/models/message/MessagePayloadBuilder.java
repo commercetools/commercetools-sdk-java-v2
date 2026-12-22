@@ -1245,6 +1245,10 @@ public class MessagePayloadBuilder {
         return com.commercetools.api.models.message.StandalonePriceStagedChangesRemovedMessagePayloadBuilder.of();
     }
 
+    public com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessagePayloadBuilder standalonePriceTaxBasisSetBuilder() {
+        return com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessagePayloadBuilder.of();
+    }
+
     public com.commercetools.api.models.message.StandalonePriceTierAddedMessagePayloadBuilder standalonePriceTierAddedBuilder() {
         return com.commercetools.api.models.message.StandalonePriceTierAddedMessagePayloadBuilder.of();
     }

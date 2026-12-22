@@ -24,6 +24,7 @@
 - added type `GraphQLAgentMissingCurrencyError`
 - added type `GraphQLAgentShoppingListUnresolvedError`
 - added type `CartDiscountSetParticipateInBestDealSelectionAction`
+- added type `TaxBasis`
 - added type `LanguageNotConfiguredError`
 - added type `SearchFeatureNotEnabledError`
 - added type `GraphQLLanguageNotConfiguredError`
@@ -38,6 +39,8 @@
 - added type `McpServerSetRequireStockForChannelAction`
 - added type `McpServerSetStoreAction`
 - added type `McpServerSetSupplyChannelAction`
+- added type `StandalonePriceTaxBasisSetMessage`
+- added type `StandalonePriceTaxBasisSetMessagePayload`
 - added type `ProductDiscountValueFixed`
 - added type `ProductDiscountValueFixedDraft`
 - added type `ProductDiscountSetCustomFieldAction`
@@ -51,6 +54,7 @@
 - added type `IdpClientSecretBasic`
 - added type `IdpClientSecretPost`
 - added type `ProjectSetExternalIdpSettingsAction`
+- added type `StandalonePriceSetTaxBasisAction`
 - added type `ManagedTaxRateDraft`
 - added type `ManagedTaxRates`
 - added type `ManagedTaxRatesDraft`
@@ -84,6 +88,9 @@
 - added property `shoppingList` to type `AgentResponsesRequest`
 - added property `participateInBestDealSelection` to type `CartDiscount`
 - added property `participateInBestDealSelection` to type `CartDiscountDraft`
+- added property `taxBasis` to type `Price`
+- added property `taxBasis` to type `PriceDraft`
+- added property `taxBasis` to type `ScopedPrice`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessage`
 - added property `oldBusinessUnit` to type `OrderBusinessUnitSetMessagePayload`
 - added property `priceMode` to type `LineItemImportDraft`
@@ -98,6 +105,8 @@
 - added property `taxClass` to type `ProductVariantDraft`
 - added property `taxClass` to type `ProductAddVariantAction`
 - added property `externalIdpSettings` to type `Project`
+- added property `taxBasis` to type `StandalonePrice`
+- added property `taxBasis` to type `StandalonePriceDraft`
 - added property `classRates` to type `TaxCategory`
 - added property `managedRates` to type `TaxCategory`
 - added property `managedRates` to type `TaxCategoryDraft`

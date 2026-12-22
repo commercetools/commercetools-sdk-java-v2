@@ -65,6 +65,14 @@ public interface ScopedPrice extends com.commercetools.api.models.Customizable<S
     public TypedMoney getCurrentValue();
 
     /**
+     *  <p>Whether the money values of this Price include tax. Copied from <code>taxBasis</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Price</a> from which this Scoped Price is derived. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @JsonProperty("taxBasis")
+    public TaxBasis getTaxBasis();
+
+    /**
      *  <p>Country code of the geographic location.</p>
      * @return country
      */
@@ -143,6 +151,13 @@ public interface ScopedPrice extends com.commercetools.api.models.Customizable<S
     public void setCurrentValue(final TypedMoney currentValue);
 
     /**
+     *  <p>Whether the money values of this Price include tax. Copied from <code>taxBasis</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Price</a> from which this Scoped Price is derived. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     */
+
+    public void setTaxBasis(final TaxBasis taxBasis);
+
+    /**
      *  <p>Country code of the geographic location.</p>
      * @param country value to be set
      */
@@ -210,6 +225,7 @@ public interface ScopedPrice extends com.commercetools.api.models.Customizable<S
         instance.setId(template.getId());
         instance.setValue(template.getValue());
         instance.setCurrentValue(template.getCurrentValue());
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(template.getCustomerGroup());
         instance.setChannel(template.getChannel());
@@ -236,6 +252,7 @@ public interface ScopedPrice extends com.commercetools.api.models.Customizable<S
         instance.setId(template.getId());
         instance.setValue(com.commercetools.api.models.common.TypedMoney.deepCopy(template.getValue()));
         instance.setCurrentValue(com.commercetools.api.models.common.TypedMoney.deepCopy(template.getCurrentValue()));
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(
             com.commercetools.api.models.customer_group.CustomerGroupReference.deepCopy(template.getCustomerGroup()));

@@ -106,6 +106,14 @@ public class StandalonePriceUpdateActionQueryBuilderDsl {
             StandalonePriceUpdateActionQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<StandalonePriceUpdateActionQueryBuilderDsl> asSetTaxBasis(
+            Function<com.commercetools.api.predicates.query.standalone_price.StandalonePriceSetTaxBasisActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.standalone_price.StandalonePriceSetTaxBasisActionQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(fn.apply(
+            com.commercetools.api.predicates.query.standalone_price.StandalonePriceSetTaxBasisActionQueryBuilderDsl
+                    .of()),
+            StandalonePriceUpdateActionQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<StandalonePriceUpdateActionQueryBuilderDsl> asSetValidFrom(
             Function<com.commercetools.api.predicates.query.standalone_price.StandalonePriceSetValidFromActionQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.standalone_price.StandalonePriceSetValidFromActionQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(fn.apply(

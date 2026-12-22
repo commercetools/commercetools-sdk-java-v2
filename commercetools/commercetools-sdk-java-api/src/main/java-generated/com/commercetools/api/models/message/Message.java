@@ -2694,6 +2694,14 @@ public interface Message extends BaseResource, com.commercetools.api.models.Doma
     }
 
     /**
+     * builder for standalonePriceTaxBasisSet subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessageBuilder standalonePriceTaxBasisSetBuilder() {
+        return com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessageBuilder.of();
+    }
+
+    /**
      * builder for standalonePriceTierAdded subtype
      * @return builder
      */

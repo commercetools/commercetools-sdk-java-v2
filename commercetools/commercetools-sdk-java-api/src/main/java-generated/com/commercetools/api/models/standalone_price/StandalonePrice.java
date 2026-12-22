@@ -15,6 +15,7 @@ import com.commercetools.api.models.common.CreatedBy;
 import com.commercetools.api.models.common.DiscountedPrice;
 import com.commercetools.api.models.common.LastModifiedBy;
 import com.commercetools.api.models.common.PriceTier;
+import com.commercetools.api.models.common.TaxBasis;
 import com.commercetools.api.models.common.TypedMoney;
 import com.commercetools.api.models.customer_group.CustomerGroupReference;
 import com.commercetools.api.models.recurrence_policy.RecurrencePolicyReference;
@@ -126,6 +127,15 @@ public interface StandalonePrice
     @Valid
     @JsonProperty("value")
     public TypedMoney getValue();
+
+    /**
+     *  <p>Whether the money values of this Price include tax. If set, it overrides <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a> applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> that uses this Price. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>The override applies only to Line Items with the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxMode" rel="nofollow">TaxMode</a> and the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItemPriceMode" rel="nofollow">LineItemPriceMode</a>. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @JsonProperty("taxBasis")
+    public TaxBasis getTaxBasis();
 
     /**
      *  <p>Country for which this Price is valid.</p>
@@ -280,6 +290,14 @@ public interface StandalonePrice
     public void setValue(final TypedMoney value);
 
     /**
+     *  <p>Whether the money values of this Price include tax. If set, it overrides <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a> applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> that uses this Price. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>The override applies only to Line Items with the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxMode" rel="nofollow">TaxMode</a> and the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItemPriceMode" rel="nofollow">LineItemPriceMode</a>. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     */
+
+    public void setTaxBasis(final TaxBasis taxBasis);
+
+    /**
      *  <p>Country for which this Price is valid.</p>
      * @param country value to be set
      */
@@ -390,6 +408,7 @@ public interface StandalonePrice
         instance.setKey(template.getKey());
         instance.setSku(template.getSku());
         instance.setValue(template.getValue());
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(template.getCustomerGroup());
         instance.setChannel(template.getChannel());
@@ -427,6 +446,7 @@ public interface StandalonePrice
         instance.setKey(template.getKey());
         instance.setSku(template.getSku());
         instance.setValue(com.commercetools.api.models.common.TypedMoney.deepCopy(template.getValue()));
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(
             com.commercetools.api.models.customer_group.CustomerGroupReference.deepCopy(template.getCustomerGroup()));

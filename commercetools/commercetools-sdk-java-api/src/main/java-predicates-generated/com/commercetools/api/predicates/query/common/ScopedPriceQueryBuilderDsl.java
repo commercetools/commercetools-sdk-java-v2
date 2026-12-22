@@ -36,6 +36,12 @@ public class ScopedPriceQueryBuilderDsl {
             ScopedPriceQueryBuilderDsl::of);
     }
 
+    public StringComparisonPredicateBuilder<ScopedPriceQueryBuilderDsl> taxBasis() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxBasis")),
+            p -> new CombinationQueryPredicate<>(p, ScopedPriceQueryBuilderDsl::of));
+    }
+
     public StringComparisonPredicateBuilder<ScopedPriceQueryBuilderDsl> country() {
         return new StringComparisonPredicateBuilder<>(
             BinaryQueryPredicate.of().left(new ConstantQueryPredicate("country")),

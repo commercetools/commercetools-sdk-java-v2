@@ -33,6 +33,9 @@ public class PriceBuilder implements Builder<Price> {
     private com.commercetools.api.models.common.TypedMoney value;
 
     @Nullable
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
+    @Nullable
     private String country;
 
     @Nullable
@@ -101,6 +104,18 @@ public class PriceBuilder implements Builder<Price> {
     public PriceBuilder value(
             Function<com.commercetools.api.models.common.TypedMoneyBuilder, Builder<? extends com.commercetools.api.models.common.TypedMoney>> builder) {
         this.value = builder.apply(com.commercetools.api.models.common.TypedMoneyBuilder.of()).build();
+        return this;
+    }
+
+    /**
+     *  <p>Whether the money values of this Price include tax. If set, it overrides <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a> applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> that uses this Price. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>The override applies only to Line Items with the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxMode" rel="nofollow">TaxMode</a> and the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItemPriceMode" rel="nofollow">LineItemPriceMode</a>. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     * @return Builder
+     */
+
+    public PriceBuilder taxBasis(@Nullable final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
         return this;
     }
 
@@ -442,6 +457,17 @@ public class PriceBuilder implements Builder<Price> {
     }
 
     /**
+     *  <p>Whether the money values of this Price include tax. If set, it overrides <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a> applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> that uses this Price. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>The override applies only to Line Items with the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxMode" rel="nofollow">TaxMode</a> and the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItemPriceMode" rel="nofollow">LineItemPriceMode</a>. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @Nullable
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
+    }
+
+    /**
      *  <p>Country for which this Price is valid.</p>
      * @return country
      */
@@ -539,8 +565,8 @@ public class PriceBuilder implements Builder<Price> {
     public Price build() {
         Objects.requireNonNull(id, Price.class + ": id is missing");
         Objects.requireNonNull(value, Price.class + ": value is missing");
-        return new PriceImpl(id, key, value, country, customerGroup, channel, validFrom, validUntil, discounted, tiers,
-            custom, recurrencePolicy);
+        return new PriceImpl(id, key, value, taxBasis, country, customerGroup, channel, validFrom, validUntil,
+            discounted, tiers, custom, recurrencePolicy);
     }
 
     /**
@@ -548,8 +574,8 @@ public class PriceBuilder implements Builder<Price> {
      * @return Price
      */
     public Price buildUnchecked() {
-        return new PriceImpl(id, key, value, country, customerGroup, channel, validFrom, validUntil, discounted, tiers,
-            custom, recurrencePolicy);
+        return new PriceImpl(id, key, value, taxBasis, country, customerGroup, channel, validFrom, validUntil,
+            discounted, tiers, custom, recurrencePolicy);
     }
 
     /**
@@ -570,6 +596,7 @@ public class PriceBuilder implements Builder<Price> {
         builder.id = template.getId();
         builder.key = template.getKey();
         builder.value = template.getValue();
+        builder.taxBasis = template.getTaxBasis();
         builder.country = template.getCountry();
         builder.customerGroup = template.getCustomerGroup();
         builder.channel = template.getChannel();

@@ -29,6 +29,8 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
 
     private com.commercetools.api.models.common.TypedMoney currentValue;
 
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
     private String country;
 
     private com.commercetools.api.models.customer_group.CustomerGroupReference customerGroup;
@@ -50,6 +52,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
     ScopedPriceImpl(@JsonProperty("id") final String id,
             @JsonProperty("value") final com.commercetools.api.models.common.TypedMoney value,
             @JsonProperty("currentValue") final com.commercetools.api.models.common.TypedMoney currentValue,
+            @JsonProperty("taxBasis") final com.commercetools.api.models.common.TaxBasis taxBasis,
             @JsonProperty("country") final String country,
             @JsonProperty("customerGroup") final com.commercetools.api.models.customer_group.CustomerGroupReference customerGroup,
             @JsonProperty("channel") final com.commercetools.api.models.channel.ChannelReference channel,
@@ -60,6 +63,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
         this.id = id;
         this.value = value;
         this.currentValue = currentValue;
+        this.taxBasis = taxBasis;
         this.country = country;
         this.customerGroup = customerGroup;
         this.channel = channel;
@@ -97,6 +101,14 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
 
     public com.commercetools.api.models.common.TypedMoney getCurrentValue() {
         return this.currentValue;
+    }
+
+    /**
+     *  <p>Whether the money values of this Price include tax. Copied from <code>taxBasis</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Price</a> from which this Scoped Price is derived. For more information, see <span>Tax basis of Prices</span>.</p>
+     */
+
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
     }
 
     /**
@@ -168,6 +180,10 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
         this.currentValue = currentValue;
     }
 
+    public void setTaxBasis(final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
+    }
+
     public void setCountry(final String country) {
         this.country = country;
     }
@@ -210,6 +226,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
         return new EqualsBuilder().append(id, that.id)
                 .append(value, that.value)
                 .append(currentValue, that.currentValue)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -220,6 +237,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
                 .append(id, that.id)
                 .append(value, that.value)
                 .append(currentValue, that.currentValue)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -235,6 +253,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
         return new HashCodeBuilder(17, 37).append(id)
                 .append(value)
                 .append(currentValue)
+                .append(taxBasis)
                 .append(country)
                 .append(customerGroup)
                 .append(channel)
@@ -250,6 +269,7 @@ public class ScopedPriceImpl implements ScopedPrice, ModelBase {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("id", id)
                 .append("value", value)
                 .append("currentValue", currentValue)
+                .append("taxBasis", taxBasis)
                 .append("country", country)
                 .append("customerGroup", customerGroup)
                 .append("channel", channel)

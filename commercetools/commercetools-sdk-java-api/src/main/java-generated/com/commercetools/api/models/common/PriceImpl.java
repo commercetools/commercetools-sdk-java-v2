@@ -29,6 +29,8 @@ public class PriceImpl implements Price, ModelBase {
 
     private com.commercetools.api.models.common.TypedMoney value;
 
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
     private String country;
 
     private com.commercetools.api.models.customer_group.CustomerGroupReference customerGroup;
@@ -53,6 +55,7 @@ public class PriceImpl implements Price, ModelBase {
     @JsonCreator
     PriceImpl(@JsonProperty("id") final String id, @JsonProperty("key") final String key,
             @JsonProperty("value") final com.commercetools.api.models.common.TypedMoney value,
+            @JsonProperty("taxBasis") final com.commercetools.api.models.common.TaxBasis taxBasis,
             @JsonProperty("country") final String country,
             @JsonProperty("customerGroup") final com.commercetools.api.models.customer_group.CustomerGroupReference customerGroup,
             @JsonProperty("channel") final com.commercetools.api.models.channel.ChannelReference channel,
@@ -65,6 +68,7 @@ public class PriceImpl implements Price, ModelBase {
         this.id = id;
         this.key = key;
         this.value = value;
+        this.taxBasis = taxBasis;
         this.country = country;
         this.customerGroup = customerGroup;
         this.channel = channel;
@@ -104,6 +108,15 @@ public class PriceImpl implements Price, ModelBase {
 
     public com.commercetools.api.models.common.TypedMoney getValue() {
         return this.value;
+    }
+
+    /**
+     *  <p>Whether the money values of this Price include tax. If set, it overrides <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a> applied to a <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItem" rel="nofollow">LineItem</a> that uses this Price. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>The override applies only to Line Items with the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxMode" rel="nofollow">TaxMode</a> and the <code>Platform</code> <a href="https://docs.commercetools.com/apis/ctp:api:type:LineItemPriceMode" rel="nofollow">LineItemPriceMode</a>. For more information, see <span>Tax basis of Prices</span>.</p>
+     */
+
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
     }
 
     /**
@@ -191,6 +204,10 @@ public class PriceImpl implements Price, ModelBase {
         this.value = value;
     }
 
+    public void setTaxBasis(final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
+    }
+
     public void setCountry(final String country) {
         this.country = country;
     }
@@ -246,6 +263,7 @@ public class PriceImpl implements Price, ModelBase {
         return new EqualsBuilder().append(id, that.id)
                 .append(key, that.key)
                 .append(value, that.value)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -258,6 +276,7 @@ public class PriceImpl implements Price, ModelBase {
                 .append(id, that.id)
                 .append(key, that.key)
                 .append(value, that.value)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -275,6 +294,7 @@ public class PriceImpl implements Price, ModelBase {
         return new HashCodeBuilder(17, 37).append(id)
                 .append(key)
                 .append(value)
+                .append(taxBasis)
                 .append(country)
                 .append(customerGroup)
                 .append(channel)
@@ -292,6 +312,7 @@ public class PriceImpl implements Price, ModelBase {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("id", id)
                 .append("key", key)
                 .append("value", value)
+                .append("taxBasis", taxBasis)
                 .append("country", country)
                 .append("customerGroup", customerGroup)
                 .append("channel", channel)

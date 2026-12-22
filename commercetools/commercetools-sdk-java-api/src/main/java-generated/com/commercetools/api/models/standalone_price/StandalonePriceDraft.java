@@ -13,6 +13,7 @@ import com.commercetools.api.models.channel.ChannelResourceIdentifier;
 import com.commercetools.api.models.common.DiscountedPriceDraft;
 import com.commercetools.api.models.common.Money;
 import com.commercetools.api.models.common.PriceTierDraft;
+import com.commercetools.api.models.common.TaxBasis;
 import com.commercetools.api.models.customer_group.CustomerGroupResourceIdentifier;
 import com.commercetools.api.models.recurrence_policy.RecurrencePolicyResourceIdentifier;
 import com.commercetools.api.models.type.CustomFieldsDraft;
@@ -69,6 +70,15 @@ public interface StandalonePriceDraft extends com.commercetools.api.models.Custo
     @Valid
     @JsonProperty("value")
     public Money getValue();
+
+    /**
+     *  <p>Sets whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @JsonProperty("taxBasis")
+    public TaxBasis getTaxBasis();
 
     /**
      *  <p>Sets the country for which this Price is valid.</p>
@@ -184,6 +194,14 @@ public interface StandalonePriceDraft extends com.commercetools.api.models.Custo
     public void setValue(final Money value);
 
     /**
+     *  <p>Sets whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     */
+
+    public void setTaxBasis(final TaxBasis taxBasis);
+
+    /**
      *  <p>Sets the country for which this Price is valid.</p>
      * @param country value to be set
      */
@@ -289,6 +307,7 @@ public interface StandalonePriceDraft extends com.commercetools.api.models.Custo
         instance.setKey(template.getKey());
         instance.setSku(template.getSku());
         instance.setValue(template.getValue());
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(template.getCustomerGroup());
         instance.setChannel(template.getChannel());
@@ -319,6 +338,7 @@ public interface StandalonePriceDraft extends com.commercetools.api.models.Custo
         instance.setKey(template.getKey());
         instance.setSku(template.getSku());
         instance.setValue(com.commercetools.api.models.common.Money.deepCopy(template.getValue()));
+        instance.setTaxBasis(template.getTaxBasis());
         instance.setCountry(template.getCountry());
         instance.setCustomerGroup(com.commercetools.api.models.customer_group.CustomerGroupResourceIdentifier
                 .deepCopy(template.getCustomerGroup()));

@@ -23,6 +23,9 @@ public class ScopedPriceTest {
                         ScopedPrice.builder().value(new com.commercetools.api.models.common.TypedMoneyImpl()) },
                 new Object[] { "currentValue",
                         ScopedPrice.builder().currentValue(new com.commercetools.api.models.common.TypedMoneyImpl()) },
+                new Object[] { "taxBasis",
+                        ScopedPrice.builder()
+                                .taxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross")) },
                 new Object[] { "country", ScopedPrice.builder().country("country") },
                 new Object[] { "customerGroup", ScopedPrice.builder()
                         .customerGroup(new com.commercetools.api.models.customer_group.CustomerGroupReferenceImpl()) },
@@ -59,6 +62,14 @@ public class ScopedPriceTest {
         value.setCurrentValue(new com.commercetools.api.models.common.TypedMoneyImpl());
         Assertions.assertThat(value.getCurrentValue())
                 .isEqualTo(new com.commercetools.api.models.common.TypedMoneyImpl());
+    }
+
+    @Test
+    public void taxBasis() {
+        ScopedPrice value = ScopedPrice.of();
+        value.setTaxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
+        Assertions.assertThat(value.getTaxBasis())
+                .isEqualTo(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
     }
 
     @Test

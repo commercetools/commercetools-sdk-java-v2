@@ -33,6 +33,9 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
     private com.commercetools.api.models.common.TypedMoney currentValue;
 
     @Nullable
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
+    @Nullable
     private String country;
 
     @Nullable
@@ -107,6 +110,17 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
     public ScopedPriceBuilder currentValue(
             Function<com.commercetools.api.models.common.TypedMoneyBuilder, Builder<? extends com.commercetools.api.models.common.TypedMoney>> builder) {
         this.currentValue = builder.apply(com.commercetools.api.models.common.TypedMoneyBuilder.of()).build();
+        return this;
+    }
+
+    /**
+     *  <p>Whether the money values of this Price include tax. Copied from <code>taxBasis</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Price</a> from which this Scoped Price is derived. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     * @return Builder
+     */
+
+    public ScopedPriceBuilder taxBasis(@Nullable final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
         return this;
     }
 
@@ -319,6 +333,16 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
     }
 
     /**
+     *  <p>Whether the money values of this Price include tax. Copied from <code>taxBasis</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:Price" rel="nofollow">Price</a> from which this Scoped Price is derived. For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @Nullable
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
+    }
+
+    /**
      *  <p>Country code of the geographic location.</p>
      * @return country
      */
@@ -397,8 +421,8 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
         Objects.requireNonNull(id, ScopedPrice.class + ": id is missing");
         Objects.requireNonNull(value, ScopedPrice.class + ": value is missing");
         Objects.requireNonNull(currentValue, ScopedPrice.class + ": currentValue is missing");
-        return new ScopedPriceImpl(id, value, currentValue, country, customerGroup, channel, validFrom, validUntil,
-            discounted, custom);
+        return new ScopedPriceImpl(id, value, currentValue, taxBasis, country, customerGroup, channel, validFrom,
+            validUntil, discounted, custom);
     }
 
     /**
@@ -406,8 +430,8 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
      * @return ScopedPrice
      */
     public ScopedPrice buildUnchecked() {
-        return new ScopedPriceImpl(id, value, currentValue, country, customerGroup, channel, validFrom, validUntil,
-            discounted, custom);
+        return new ScopedPriceImpl(id, value, currentValue, taxBasis, country, customerGroup, channel, validFrom,
+            validUntil, discounted, custom);
     }
 
     /**
@@ -428,6 +452,7 @@ public class ScopedPriceBuilder implements Builder<ScopedPrice> {
         builder.id = template.getId();
         builder.value = template.getValue();
         builder.currentValue = template.getCurrentValue();
+        builder.taxBasis = template.getTaxBasis();
         builder.country = template.getCountry();
         builder.customerGroup = template.getCustomerGroup();
         builder.channel = template.getChannel();

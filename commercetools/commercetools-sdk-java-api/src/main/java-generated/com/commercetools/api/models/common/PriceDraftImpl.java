@@ -27,6 +27,8 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
 
     private com.commercetools.api.models.common.Money value;
 
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
     private String country;
 
     private com.commercetools.api.models.customer_group.CustomerGroupResourceIdentifier customerGroup;
@@ -51,6 +53,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
     @JsonCreator
     PriceDraftImpl(@JsonProperty("key") final String key,
             @JsonProperty("value") final com.commercetools.api.models.common.Money value,
+            @JsonProperty("taxBasis") final com.commercetools.api.models.common.TaxBasis taxBasis,
             @JsonProperty("country") final String country,
             @JsonProperty("customerGroup") final com.commercetools.api.models.customer_group.CustomerGroupResourceIdentifier customerGroup,
             @JsonProperty("channel") final com.commercetools.api.models.channel.ChannelResourceIdentifier channel,
@@ -62,6 +65,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
             @JsonProperty("recurrencePolicy") final com.commercetools.api.models.recurrence_policy.RecurrencePolicyResourceIdentifier recurrencePolicy) {
         this.key = key;
         this.value = value;
+        this.taxBasis = taxBasis;
         this.country = country;
         this.customerGroup = customerGroup;
         this.channel = channel;
@@ -95,6 +99,15 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
 
     public com.commercetools.api.models.common.Money getValue() {
         return this.value;
+    }
+
+    /**
+     *  <p>Set this field to specify whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     */
+
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
     }
 
     /**
@@ -184,6 +197,10 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
         this.value = value;
     }
 
+    public void setTaxBasis(final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
+    }
+
     public void setCountry(final String country) {
         this.country = country;
     }
@@ -238,6 +255,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
 
         return new EqualsBuilder().append(key, that.key)
                 .append(value, that.value)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -249,6 +267,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
                 .append(recurrencePolicy, that.recurrencePolicy)
                 .append(key, that.key)
                 .append(value, that.value)
+                .append(taxBasis, that.taxBasis)
                 .append(country, that.country)
                 .append(customerGroup, that.customerGroup)
                 .append(channel, that.channel)
@@ -265,6 +284,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
     public int hashCode() {
         return new HashCodeBuilder(17, 37).append(key)
                 .append(value)
+                .append(taxBasis)
                 .append(country)
                 .append(customerGroup)
                 .append(channel)
@@ -281,6 +301,7 @@ public class PriceDraftImpl implements PriceDraft, ModelBase {
     public String toString() {
         return new ToStringBuilder(this, ToStringStyle.SHORT_PREFIX_STYLE).append("key", key)
                 .append("value", value)
+                .append("taxBasis", taxBasis)
                 .append("country", country)
                 .append("customerGroup", customerGroup)
                 .append("channel", channel)

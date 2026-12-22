@@ -30,6 +30,9 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
     private com.commercetools.api.models.common.Money value;
 
     @Nullable
+    private com.commercetools.api.models.common.TaxBasis taxBasis;
+
+    @Nullable
     private String country;
 
     @Nullable
@@ -103,6 +106,18 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
 
     public PriceDraftBuilder value(final com.commercetools.api.models.common.Money value) {
         this.value = value;
+        return this;
+    }
+
+    /**
+     *  <p>Set this field to specify whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @param taxBasis value to be set
+     * @return Builder
+     */
+
+    public PriceDraftBuilder taxBasis(@Nullable final com.commercetools.api.models.common.TaxBasis taxBasis) {
+        this.taxBasis = taxBasis;
         return this;
     }
 
@@ -459,6 +474,17 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
     }
 
     /**
+     *  <p>Set this field to specify whether the money values of this Price include tax, independently of <code>includedInPrice</code> of the <a href="https://docs.commercetools.com/apis/ctp:api:type:TaxRate" rel="nofollow">TaxRate</a>. If not set, <code>includedInPrice</code> of the TaxRate applies.</p>
+     *  <p>For more information, see <span>Tax basis of Prices</span>.</p>
+     * @return taxBasis
+     */
+
+    @Nullable
+    public com.commercetools.api.models.common.TaxBasis getTaxBasis() {
+        return this.taxBasis;
+    }
+
+    /**
      *  <p>Set this field if this Price is only valid for the specified country.</p>
      * @return country
      */
@@ -561,8 +587,8 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
      */
     public PriceDraft build() {
         Objects.requireNonNull(value, PriceDraft.class + ": value is missing");
-        return new PriceDraftImpl(key, value, country, customerGroup, channel, validFrom, validUntil, discounted, tiers,
-            custom, recurrencePolicy);
+        return new PriceDraftImpl(key, value, taxBasis, country, customerGroup, channel, validFrom, validUntil,
+            discounted, tiers, custom, recurrencePolicy);
     }
 
     /**
@@ -570,8 +596,8 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
      * @return PriceDraft
      */
     public PriceDraft buildUnchecked() {
-        return new PriceDraftImpl(key, value, country, customerGroup, channel, validFrom, validUntil, discounted, tiers,
-            custom, recurrencePolicy);
+        return new PriceDraftImpl(key, value, taxBasis, country, customerGroup, channel, validFrom, validUntil,
+            discounted, tiers, custom, recurrencePolicy);
     }
 
     /**
@@ -591,6 +617,7 @@ public class PriceDraftBuilder implements Builder<PriceDraft> {
         PriceDraftBuilder builder = new PriceDraftBuilder();
         builder.key = template.getKey();
         builder.value = template.getValue();
+        builder.taxBasis = template.getTaxBasis();
         builder.country = template.getCountry();
         builder.customerGroup = template.getCustomerGroup();
         builder.channel = template.getChannel();

@@ -2528,6 +2528,14 @@ public interface MessagePayload extends MessagePayloadMixin {
     }
 
     /**
+     * builder for standalonePriceTaxBasisSet subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessagePayloadBuilder standalonePriceTaxBasisSetBuilder() {
+        return com.commercetools.api.models.message.StandalonePriceTaxBasisSetMessagePayloadBuilder.of();
+    }
+
+    /**
      * builder for standalonePriceTierAdded subtype
      * @return builder
      */

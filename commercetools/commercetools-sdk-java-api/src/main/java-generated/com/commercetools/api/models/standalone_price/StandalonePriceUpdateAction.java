@@ -150,6 +150,14 @@ public interface StandalonePriceUpdateAction
     }
 
     /**
+     * builder for setTaxBasis subtype
+     * @return builder
+     */
+    public static com.commercetools.api.models.standalone_price.StandalonePriceSetTaxBasisActionBuilder setTaxBasisBuilder() {
+        return com.commercetools.api.models.standalone_price.StandalonePriceSetTaxBasisActionBuilder.of();
+    }
+
+    /**
      * builder for setValidFrom subtype
      * @return builder
      */

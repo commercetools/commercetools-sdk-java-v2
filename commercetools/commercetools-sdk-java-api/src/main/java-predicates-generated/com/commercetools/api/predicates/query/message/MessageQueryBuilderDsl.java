@@ -1955,6 +1955,14 @@ public class MessageQueryBuilderDsl {
             MessageQueryBuilderDsl::of);
     }
 
+    public CombinationQueryPredicate<MessageQueryBuilderDsl> asStandalonePriceTaxBasisSet(
+            Function<com.commercetools.api.predicates.query.message.StandalonePriceTaxBasisSetMessageQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.message.StandalonePriceTaxBasisSetMessageQueryBuilderDsl>> fn) {
+        return new CombinationQueryPredicate<>(
+            fn.apply(
+                com.commercetools.api.predicates.query.message.StandalonePriceTaxBasisSetMessageQueryBuilderDsl.of()),
+            MessageQueryBuilderDsl::of);
+    }
+
     public CombinationQueryPredicate<MessageQueryBuilderDsl> asStandalonePriceTierAdded(
             Function<com.commercetools.api.predicates.query.message.StandalonePriceTierAddedMessageQueryBuilderDsl, CombinationQueryPredicate<com.commercetools.api.predicates.query.message.StandalonePriceTierAddedMessageQueryBuilderDsl>> fn) {
         return new CombinationQueryPredicate<>(

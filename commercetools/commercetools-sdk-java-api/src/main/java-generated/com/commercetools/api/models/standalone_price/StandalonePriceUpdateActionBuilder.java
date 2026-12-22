@@ -55,6 +55,10 @@ public class StandalonePriceUpdateActionBuilder {
         return com.commercetools.api.models.standalone_price.StandalonePriceSetPriceTiersActionBuilder.of();
     }
 
+    public com.commercetools.api.models.standalone_price.StandalonePriceSetTaxBasisActionBuilder setTaxBasisBuilder() {
+        return com.commercetools.api.models.standalone_price.StandalonePriceSetTaxBasisActionBuilder.of();
+    }
+
     public com.commercetools.api.models.standalone_price.StandalonePriceSetValidFromActionBuilder setValidFromBuilder() {
         return com.commercetools.api.models.standalone_price.StandalonePriceSetValidFromActionBuilder.of();
     }

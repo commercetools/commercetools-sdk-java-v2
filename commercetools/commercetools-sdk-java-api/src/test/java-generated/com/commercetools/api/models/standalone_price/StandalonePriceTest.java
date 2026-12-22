@@ -34,6 +34,9 @@ public class StandalonePriceTest {
                 new Object[] { "sku", StandalonePrice.builder().sku("sku") },
                 new Object[] { "value",
                         StandalonePrice.builder().value(new com.commercetools.api.models.common.TypedMoneyImpl()) },
+                new Object[] { "taxBasis",
+                        StandalonePrice.builder()
+                                .taxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross")) },
                 new Object[] { "country", StandalonePrice.builder().country("country") },
                 new Object[] { "customerGroup", StandalonePrice.builder()
                         .customerGroup(new com.commercetools.api.models.customer_group.CustomerGroupReferenceImpl()) },
@@ -123,6 +126,14 @@ public class StandalonePriceTest {
         StandalonePrice value = StandalonePrice.of();
         value.setValue(new com.commercetools.api.models.common.TypedMoneyImpl());
         Assertions.assertThat(value.getValue()).isEqualTo(new com.commercetools.api.models.common.TypedMoneyImpl());
+    }
+
+    @Test
+    public void taxBasis() {
+        StandalonePrice value = StandalonePrice.of();
+        value.setTaxBasis(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
+        Assertions.assertThat(value.getTaxBasis())
+                .isEqualTo(com.commercetools.api.models.common.TaxBasis.findEnum("Gross"));
     }
 
     @Test

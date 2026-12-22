@@ -73,6 +73,12 @@ public class StandalonePriceQueryBuilderDsl {
             StandalonePriceQueryBuilderDsl::of);
     }
 
+    public StringComparisonPredicateBuilder<StandalonePriceQueryBuilderDsl> taxBasis() {
+        return new StringComparisonPredicateBuilder<>(
+            BinaryQueryPredicate.of().left(new ConstantQueryPredicate("taxBasis")),
+            p -> new CombinationQueryPredicate<>(p, StandalonePriceQueryBuilderDsl::of));
+    }
+
     public StringComparisonPredicateBuilder<StandalonePriceQueryBuilderDsl> country() {
         return new StringComparisonPredicateBuilder<>(
             BinaryQueryPredicate.of().left(new ConstantQueryPredicate("country")),
